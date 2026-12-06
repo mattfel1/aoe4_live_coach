@@ -1,6 +1,6 @@
 """Transparent, click-through, always-on-top overlay (Windows).
 
-Messages on the queue: ("alert", text), ("tip", text), ("status", text).
+Messages on the queue: ("alert", text), ("tip", text). Anything else is ignored.
 """
 import ctypes
 import queue
@@ -8,13 +8,16 @@ import sys
 import tkinter as tk
 
 TRANS = "#010101"  # this color becomes fully transparent
-RED, WHITE, YELLOW, GREY = "#ff3b30", "#ffffff", "#ffd60a", "#cfcfcf"
+RED, WHITE, YELLOW = "#ff3b30", "#ffffff", "#ffd60a"
 
 
 class Overlay:
-    W, H = 1000, 175
+    W, H = 1000, 150
+    # Top of the overlay as a fraction of screen height: below the age numeral, landmark
+    # progress bar and clock (which end around 11-12% down).
+    Y_FRAC = 0.15
 
-    def __init__(self, q: queue.Queue, y: int = 90):
+    def __init__(self, q: queue.Queue):
         self.q = q
         self.root = tk.Tk()
         self.root.overrideredirect(True)
@@ -22,14 +25,13 @@ class Overlay:
         self.root.configure(bg=TRANS)
         if sys.platform == "win32":
             self.root.attributes("-transparentcolor", TRANS)
-        sw = self.root.winfo_screenwidth()
-        self.root.geometry(f"{self.W}x{self.H}+{(sw - self.W) // 2}+{y}")
+        sw, sh = self.root.winfo_screenwidth(), self.root.winfo_screenheight()
+        self.root.geometry(f"{self.W}x{self.H}+{(sw - self.W) // 2}+{int(sh * self.Y_FRAC)}")
 
         self.c = tk.Canvas(self.root, width=self.W, height=self.H, bg=TRANS, highlightthickness=0)
         self.c.pack()
-        self.alert = self._text(50, ("Segoe UI", 34, "bold"), RED)
-        self.tip = self._text(115, ("Segoe UI", 17, "bold"), YELLOW)
-        self.status = self._text(158, ("Segoe UI", 10), GREY)
+        self.alert = self._text(40, ("Segoe UI", 34, "bold"), RED)
+        self.tip = self._text(105, ("Segoe UI", 17, "bold"), YELLOW)
         self._alert_gen = 0
         self._tip_gen = 0
 
@@ -94,8 +96,6 @@ class Overlay:
                     self.show_alert(text)
                 elif kind == "tip":
                     self.show_tip(text)
-                elif kind == "status":
-                    self._set(self.status, text)
         except queue.Empty:
             pass
         self.root.after(50, self._poll)

@@ -14,29 +14,25 @@ def keys(alerts):
     return [a.key for a in alerts]
 
 
-def test_vils():
+def test_quiet_start():
     r = Rules(PLANS["fc"])
-    assert keys(r.update(st(villagers=6), 0)) == []
-    assert keys(r.update(st(villagers=7), 20)) == []
-    assert keys(r.update(st(villagers=7), 44)) == []
-    assert "vils" in keys(r.update(st(villagers=7), 52))
-    assert "vils" not in keys(r.update(st(villagers=7), 60))  # cooldown
-    assert "vils" not in keys(r.update(st(villagers=8), 64))  # produced again
+    for t in (0, 4, 30, 60):
+        assert keys(r.update(st(pop=7, pop_cap=10, wood=900), t)) == []
 
 
 def test_house_and_idle_streak():
     r = Rules(PLANS["fc"])
-    assert keys(r.update(st(pop=8, pop_cap=10, idle_villagers=1), 0)) == ["house"]
-    assert "idle" in keys(r.update(st(pop=6, idle_villagers=1), 4))  # needs 2 reads
-    assert keys(r.update(st(pop=195, pop_cap=200), 8)) == []  # max pop
+    assert keys(r.update(st(pop=8, pop_cap=10, idle_villagers=1), 100)) == ["house"]
+    assert "idle" in keys(r.update(st(pop=6, idle_villagers=1), 104))  # needs 2 reads
+    assert keys(r.update(st(pop=195, pop_cap=200), 108)) == []  # max pop
 
 
 def test_float_ignores_age_up_savings():
     r = Rules(PLANS["fc"])
-    for t in (0, 4):
+    for t in (100, 104):
         a = r.update(st(food=650, gold=450), t)
     assert keys(a) == []  # 650F/450G is under 300 + feudal cost
-    for t in (8, 12):
+    for t in (108, 112):
         a = r.update(st(wood=900), t)
     assert keys(a) == ["float_wood"]
 

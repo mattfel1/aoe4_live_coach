@@ -3,7 +3,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-VIL_TIME = 20  # seconds per villager from one TC
+# No villager-production alert: the HUD only counts villagers that are gathering or idle
+# (garrisoned, building, walking and brand-new ones vanish), so it can't tell whether the TC
+# is producing. Checked against aoe4world's villager timestamps on 2026-12-06: Matt produced
+# nonstop all game and every QUEUE VILLAGERS alert would have been false.
 
 # Approximate standard age-up costs (a few civs differ). Saving up for the next
 # age shouldn't count as floating.
@@ -17,9 +20,10 @@ FLOAT_BASE = {1: 300, 2: 500, 3: 800, 4: 1200}
 
 # How many consecutive reads a condition must hold before it fires
 # (filters out one-off misreads from the vision model).
-NEED = {"vils": 1, "house": 1, "idle": 2, "age": 1}  # float_* default 2
-COOLDOWN = {"age": 45}  # others use Rules.cooldown
-PRIORITY = ["vils", "house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone"]
+NEED = {"house": 1, "idle": 2, "age": 1}  # float_* default 2
+COOLDOWN = {"age": 45, "house": 40}  # others use Rules.cooldown
+QUIET_START = 90  # no house/float nags in the scripted opening (game starts at 7/10 pop)
+PRIORITY = ["house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone"]
 
 
 @dataclass
@@ -62,27 +66,16 @@ class Rules:
     def reset(self):
         self.last_fired: dict[str, float] = {}
         self.streak: dict[str, int] = {}
-        self.vils: int | None = None
-        self.vils_up_at: float | None = None
 
     def check(self, s: dict, t: float) -> dict[str, str]:
         """Conditions that are true right now (before streak/cooldown filtering)."""
         found: dict[str, str] = {}
         age = _int(s.get("age")) or 1
 
-        # Villager production: count hasn't gone up for longer than one vil takes.
-        vils = _int(s.get("villagers"))
-        if vils is not None:
-            if self.vils is None or vils > self.vils:
-                self.vils_up_at = t
-            self.vils = vils
-            gap = self.plan.get("vil_gap", VIL_TIME + 10)
-            if vils < self.plan.get("vil_target", 100) and t - self.vils_up_at > gap:
-                found["vils"] = "QUEUE VILLAGERS"
-
         # About to be housed.
         pop, cap = _int(s.get("pop")), _int(s.get("pop_cap"))
-        if pop is not None and cap is not None and cap < 200 and cap - pop <= 3:
+        if (t >= QUIET_START and pop is not None and cap is not None
+                and cap < 200 and cap - pop <= 3):
             found["house"] = "BUILD HOUSE"
 
         # Idle villagers.
@@ -94,7 +87,7 @@ class Rules:
         for res in ("food", "wood", "gold", "stone"):
             v = _int(s.get(res))
             limit = FLOAT_BASE.get(age, 800) + NEXT_AGE_COST.get(age, {}).get(res, 0)
-            if v is not None and v > limit:
+            if t >= QUIET_START and v is not None and v > limit:
                 found[f"float_{res}"] = f"SPEND {res.upper()}"
 
         # Behind the plan's age-up benchmark (unless a landmark is already going up).

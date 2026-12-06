@@ -30,7 +30,9 @@ def client() -> OpenAI:
         key = os.environ.get("SAMBANOVA_API_KEY")
         if not key:
             raise SystemExit("Set SAMBANOVA_API_KEY first.")
-        _client = OpenAI(base_url=BASE_URL, api_key=key, timeout=20)
+        # A late read is useless (the next screenshot is due anyway), so fail fast and don't
+        # retry: the SDK default of 2 retries turned one slow request into a 60s+ stall.
+        _client = OpenAI(base_url=BASE_URL, api_key=key, timeout=12, max_retries=0)
     return _client
 
 
@@ -84,13 +86,20 @@ Return ONLY a JSON object, null for anything not clearly visible:
   "idle_villagers": number after the zzz icon,
   "age": the Roman numeral from the bottom-right zoom as an integer (I=1, II=2, III=3, IV=4),
   "aging_up": true if the bottom-right zoom shows a landmark progress bar under the numeral,
-  "my_civ", "enemy_civ": civilization names if identifiable (loading screen, scoreboard),
+  "my_civ", "enemy_civ": civilization names if identifiable (loading screen, scoreboard).
+    {player}Player names are not civilizations,
   "under_attack": true if there is a visible attack alert.
 Read numbers exactly; do not guess."""
 
 
+PLAYER = os.environ.get("COACH_PLAYER", "").strip()
+
+
 def read_state(composite_jpeg: bytes) -> dict | None:
-    s = _json(_ask(VISION_MODEL, [{"type": "text", "text": STATE_PROMPT}, _img(composite_jpeg)], 400))
+    who = (f'The player being coached is named "{PLAYER}": my_civ is THEIR civ, enemy_civ the '
+           "other player's. ") if PLAYER else ""
+    prompt = STATE_PROMPT.replace("{player}", who)
+    s = _json(_ask(VISION_MODEL, [{"type": "text", "text": prompt}, _img(composite_jpeg)], 400))
     if s:
         counts = [s.get(f"vils_{r}") for r in ("food", "wood", "gold", "stone")]
         if all(isinstance(c, int) for c in counts):

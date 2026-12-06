@@ -8,6 +8,7 @@
 import argparse
 import ctypes
 import json
+import os
 import sys
 import queue
 import threading
@@ -21,6 +22,7 @@ from plans import PLANS
 from rules import Rules, fmt, parse_clock
 
 GAME_OVER_SECS = 45  # this long without gameplay on screen = game ended
+TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
 
 
 class Voice:
@@ -74,8 +76,7 @@ class Coach:
 
     def post(self, kind, text):
         self.ui.put((kind, text))
-        if kind != "status":
-            print(f"[{kind}] {text}")
+        print(f"[{kind}] {text}")
 
     # ---- game lifecycle
     def start_game(self):
@@ -149,9 +150,6 @@ class Coach:
             self.post("alert", "  |  ".join(a.text for a in alerts))
             self.say(alerts[0].text.lower())
 
-        plan_name = PLANS[self.plan_key]["name"] if self.plan_key else "picking plan..."
-        self.post("status", f"{fmt(t)}  {plan_name}  vils {s.get('villagers')}  pop {s.get('pop')}/{s.get('pop_cap')}")
-
         self.check_tip(jpeg, t)
 
     def check_plan(self):
@@ -173,7 +171,7 @@ class Coach:
             self.say(msg)
 
     def check_tip(self, jpeg, t):
-        if not self.args.tip_every or t < 20:
+        if not self.args.tip_every or t < TIPS_FROM:
             return
         f = self.tip_future
         if f is not None and f.done():
@@ -208,10 +206,11 @@ def main():
     _dpi_aware()
     ap = argparse.ArgumentParser(description="AoE4 live coach")
     ap.add_argument("--plan", choices=[*PLANS, "auto"], default="auto")
-    ap.add_argument("--civ", help="your civ (otherwise read from the loading screen)")
+    ap.add_argument("--civ", default=os.environ.get("COACH_CIV") or None,
+                    help="your civ (default: COACH_CIV in .env, else read from the loading screen)")
     ap.add_argument("--vs", help="opponent civ")
     ap.add_argument("--interval", type=float, default=4.0, help="seconds between screenshots")
-    ap.add_argument("--tip-every", type=float, default=30.0, help="game seconds between strategy tips, 0=off")
+    ap.add_argument("--tip-every", type=float, default=90.0, help="game seconds between strategy tips, 0=off")
     ap.add_argument("--monitor", type=int, default=1)
     ap.add_argument("--voice", action="store_true", help="also speak alerts and tips")
     ap.add_argument("--no-overlay", action="store_true", help="console only")
