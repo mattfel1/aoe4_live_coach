@@ -53,10 +53,12 @@ def _json(text: str):
         return None
 
 
-def _ask(model: str, content, max_tokens: int) -> str:
+def _ask(model: str, content, max_tokens: int, timeout: float | None = None) -> str:
+    """timeout: None = the client's (short, for HUD reads). Background calls pass longer."""
     try:
         r = client().chat.completions.create(
             model=model, temperature=0, max_tokens=max_tokens,
+            **({"timeout": timeout} if timeout else {}),
             messages=[{"role": "user", "content": content}],
         )
     except APIStatusError as e:  # surface the server's reason, not just the code
@@ -132,7 +134,7 @@ Give ONE actionable tip for the next minute, max 14 words, imperative voice. Pri
 3. Otherwise macro: spending, production buildings, next landmark.
 Don't repeat things a simple alert covers (idle villagers, houses, floating resources).
 If everything looks on track, reply exactly: none"""
-    text = _ask(TIP_MODEL, [{"type": "text", "text": prompt}, _img(jpeg)], 120).strip().strip('"')
+    text = _ask(TIP_MODEL, [{"type": "text", "text": prompt}, _img(jpeg)], 120, timeout=30).strip().strip('"')
     return None if not text or text.lower().startswith("none") else text
 
 
@@ -153,7 +155,7 @@ Reply ONLY with JSON:
 {{"plan": "<key>",
   "why": "<why this opening fits THIS matchup, naming specific units from the facts, e.g. which of the player's Feudal units beat which of the opponent's. Max 25 words>",
   "watch_for": "<which opponent units or buildings to scout for, and the counter from the player's units. Max 15 words>"}}"""
-    d = _json(_ask(TIP_MODEL, prompt, 250))
+    d = _json(_ask(TIP_MODEL, prompt, 250, timeout=45))  # loading screen: time to spare
     if d and d.get("plan") in plans:
         parts = [str(d.get(k, "")).strip() for k in ("why", "watch_for")]
         if parts[1]:

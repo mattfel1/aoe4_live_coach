@@ -19,6 +19,14 @@ def test_jin_has_no_feudal_gunpowder():
     assert "Iron Pagoda" in feudal and "Nest of Bees" not in feudal and "Bombard" not in feudal
 
 
+def test_counter_table():
+    t = k.counter_table("Abbasid Dynasty", "Scots", 3)
+    maa = next(l for l in t.splitlines() if l.startswith("- Early Man-at-Arms"))
+    assert "Crossbowman" in maa and "Springald" in maa and "Archer" not in maa  # heavy armor
+    pike = next(l for l in t.splitlines() if l.startswith("- Pikeman"))
+    assert "Springald" in pike  # springalds have bonus vs melee infantry (patch 13+)
+
+
 def test_unknown_civ_is_flagged():
     assert "Make NO claims" in k.matchup_facts("Abbasid Dynasty", None)
 

@@ -76,6 +76,34 @@ def civ_units(name: str | None, max_age: int = 4) -> str | None:
     return "\n".join(lines)
 
 
+def _words(s: str) -> set[str]:
+    return set(re.findall(r"[a-z]+", s.lower()))
+
+
+def _targets(bonus: str) -> list[set[str]]:
+    """'+10 vs heavy' -> [{'heavy'}]; '+5 vs light melee infantry/light gunpowder' -> two sets."""
+    _, _, tgt = bonus.partition(" vs ")
+    return [_words(t) for t in tgt.split("/") if t.strip() and "animal" not in t]
+
+
+def counter_table(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -> str | None:
+    """For each enemy unit: the player's units with bonus damage against its class, and when
+    they unlock. Computed from game data so the model doesn't have to reason it out."""
+    mine, theirs = _CIVS.get(civ_code(my_civ)), _CIVS.get(civ_code(enemy_civ))
+    if not mine or not theirs:
+        return None
+    lines = []
+    for e in theirs:
+        if e["age"] > max_age or "Religious" in e["class"]:
+            continue
+        ecls = _words(e["class"])
+        hits = [f"{u['name']} ({AGES[u['age']]})" for u in mine
+                if u["age"] <= max_age and any(t and t <= ecls for b in u["bonus"] for t in _targets(b))]
+        answer = ", ".join(hits) if hits else "none with bonus damage; see counter rules"
+        lines.append(f"- {e['name']} [{e['class']}], from {AGES[e['age']]}: {answer}")
+    return "\n".join(lines)
+
+
 def matchup_facts(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -> str:
     """Everything the model may rely on for civ-specific claims."""
     out = [COUNTERS.strip(), ""]
@@ -85,6 +113,12 @@ def matchup_facts(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -
             out.append(f"{label} civ {civ}: military units, listed under the age they unlock:\n{units}")
         else:
             out.append(f"{label} civ {civ or 'unknown'}: no unit data. Make NO claims about this civ.")
+    table = counter_table(my_civ, enemy_civ, max_age)
+    if table:
+        out.append("\nCOUNTER TABLE (computed from game data): opponent unit -> player's units with "
+                   "bonus damage vs it (age they unlock). When recommending a counter, use this "
+                   "table. If the counter unlocks in a later age than the player is in, say so:\n"
+                   + table)
     return "\n".join(out)
 
 

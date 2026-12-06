@@ -1,21 +1,25 @@
-AoE4 COUNTER RULES (bonus damage numbers from game data; civ unique units follow their class)
+AoE4 COUNTER RULES
+Exact bonus damage is in each civ's unit list (generated from current game data); trust those
+numbers over anything here. Every claim below was checked against that data (patch 16.x, 2026).
+Civ unique units follow the rules for their class (e.g. Iron Pagoda = heavy melee cavalry).
 
 Core triangle:
-- Spearmen (light melee infantry, +17 vs cavalry) beat ALL cavalry, including knights. Lose to archers and men-at-arms.
-- Archers (light ranged infantry, +5 vs light melee infantry) beat spearmen and other light infantry. Lose to horsemen, mangonels, and men-at-arms (heavy armor shrugs off arrows).
-- Horsemen (light melee cavalry, +9 vs ranged, +9 vs siege) beat archers, crossbows, handcannons and siege, and raid villagers. Lose to spearmen.
+- Spearmen (light melee infantry, big bonus vs cavalry) beat cavalry, including knights. Lose to archers and men-at-arms.
+- Archers (light ranged infantry, bonus vs light melee infantry) beat spearmen and other light infantry. Lose to horsemen (which also have ranged armor), mangonels, and men-at-arms (heavy armor).
+- Horsemen (light melee cavalry, bonus vs ranged and vs siege) beat archers, crossbows, handcannons and all siege, and raid villagers. Lose to spearmen.
 
 Heavy units and their answers:
-- Men-at-arms (heavy melee infantry) tank arrows and beat spearmen and archers. Answer: crossbows (+10 vs heavy), handcannons, or knights.
-- Knights / lancers (heavy melee cavalry) beat archers, light units and siege, and raid hard. Answer: spearmen (+17 vs cavalry), crossbows (+10 vs heavy), camel riders.
-- Crossbows (light ranged infantry, +10 vs heavy) beat men-at-arms and knights. Lose to horsemen, archers in numbers, and mangonels.
+- Men-at-arms (heavy melee infantry, melee + ranged armor) beat spearmen and archers. Answer: crossbows (bonus vs heavy), springalds (bonus vs melee infantry), handcannons.
+- Knights / lancers (heavy melee cavalry, no bonus damage but high damage and armor) beat archers, light units and siege, and raid hard. Answer: spearmen, crossbows (bonus vs heavy), camel riders (bonus vs cavalry).
+- Crossbows (light ranged infantry, bonus vs heavy) beat men-at-arms and knights. Lose to horsemen and mangonels.
+- Handcannons (gunpowder infantry): very high damage, no bonus; strong vs everything but expensive and vulnerable to horsemen.
 
-Siege and special:
-- Mangonels (area damage, +10 vs ranged) beat big clumps of archers/crossbows. Lose to cavalry diving them.
-- Springalds: long-range single shots, used against enemy siege. Lose to cavalry.
-- Rams / siege towers: only hit buildings. Kill them with melee units or horsemen (+9 vs siege).
-- Camel units (Abbasid, Ayyubid): camel riders +14 vs cavalry; strong anti-cavalry.
-- Gunpowder (handcannons, culverins, bombards) is Imperial (IV) unless a civ's unit list says otherwise.
+Siege:
+- Springalds: anti-INFANTRY siege. Bonus vs melee infantry (men-at-arms, spearmen, unique melee infantry), long range, some melee armor. Use them behind your army against infantry blobs. They have NO bonus vs siege. Lose to cavalry (horsemen get bonus vs siege).
+- Mangonels: area damage with bonus vs ranged. Beat big clumps of archers/crossbows. Lose to cavalry diving them.
+- Rams / siege towers: only hit buildings/walls. Kill them with melee units; horsemen and camel riders get bonus vs siege.
+- Culverins / bombards (Imperial): bonus vs infantry and buildings.
+- Gunpowder units are only available in the age the civ's unit list shows.
 
 Strategy triangle (tendencies, not laws; execution and map matter more):
 - Aggression beats greed: early military pressure punishes a 2 TC boom or a fast castle that skipped defenses.
@@ -30,6 +34,6 @@ Composition principles:
 Scouting cues (what an enemy building means):
 - Archery ranges: ranged mass coming -> horsemen, men-at-arms, mangonels.
 - Stables: cavalry/raids coming -> spearmen, walls/towers near gold and wood.
-- Barracks: spearmen or men-at-arms -> archers vs spears, crossbows vs men-at-arms.
+- Barracks: spearmen or men-at-arms -> archers vs spears; crossbows or springalds vs men-at-arms.
 - Many farms + second TC + few military buildings: booming -> punish early with pressure.
 - Landmark under construction with stone: fast castle -> pressure before it lands, or boom yourself.
