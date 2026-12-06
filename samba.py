@@ -60,9 +60,11 @@ def _ask(model: str, content, max_tokens: int) -> str:
     return r.choices[0].message.content or ""
 
 
-STATE_PROMPT = """You are reading an Age of Empires IV game. The image has two parts:
-the TOP part is the full screen (call it the screen), and the BOTTOM part is a zoom of the
-bottom-left resource panel (call it the panel). Read all numbers from the panel.
+STATE_PROMPT = """You are reading an Age of Empires IV game from a composite image:
+- TOP: the full screen.
+- BOTTOM-LEFT: a zoom of the resource panel (call it the panel). Read all resource numbers here.
+- BOTTOM-RIGHT: a zoom of the top center of the screen, with a Roman numeral (the current age)
+  and the game clock MM:SS below it. Read age and game time here.
 
 Panel layout:
 - Ignore any small bar with a number badge and a fraction like 35/50 near the top of the
@@ -75,12 +77,13 @@ Panel layout:
 
 Return ONLY a JSON object, null for anything not clearly visible:
   "in_game": true only for live gameplay (not menus, loading screen, or score screen),
-  "game_time": in-game clock "MM:SS" shown under the Roman numeral at the top center of the screen,
+  "game_time": the clock "MM:SS" from the bottom-right zoom,
   "food", "wood", "gold", "stone": stockpile numbers (left column),
   "vils_food", "vils_wood", "vils_gold", "vils_stone": villager counts (right column),
   "pop", "pop_cap": from the POP/CAP text,
   "idle_villagers": number after the zzz icon,
-  "age": the Roman numeral at the top center of the screen as an integer (I=1 ... IV=4),
+  "age": the Roman numeral from the bottom-right zoom as an integer (I=1, II=2, III=3, IV=4),
+  "aging_up": true if the bottom-right zoom shows a landmark progress bar under the numeral,
   "my_civ", "enemy_civ": civilization names if identifiable (loading screen, scoreboard),
   "under_attack": true if there is a visible attack alert.
 Read numbers exactly; do not guess."""

@@ -46,6 +46,8 @@ def test_age_benchmark():
     assert "age" not in keys(r.update(st(), 280))
     assert "age" in keys(r.update(st(), 290))
     r = Rules(PLANS["fc"])
+    assert "age" not in keys(r.update(st(aging_up=True), 290))
+    r = Rules(PLANS["fc"])
     assert "age" not in keys(r.update(st(age=2), 400))
     assert "age" in keys(r.update(st(age=2), 530))
 

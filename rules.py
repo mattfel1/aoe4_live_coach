@@ -97,9 +97,9 @@ class Rules:
             if v is not None and v > limit:
                 found[f"float_{res}"] = f"SPEND {res.upper()}"
 
-        # Behind the plan's age-up benchmark.
+        # Behind the plan's age-up benchmark (unless a landmark is already going up).
         for target_age, by in sorted(self.plan.get("age_targets", {}).items()):
-            if by is not None and age < target_age and t > by + 15:
+            if by is not None and age < target_age and t > by + 15 and not s.get("aging_up"):
                 found["age"] = f"AGE UP (target {fmt(by)})"
                 break
 
