@@ -1,0 +1,4011 @@
+{
+ "source": "https://data.aoe4world.com/units/all.json",
+ "version": "0.0.2",
+ "civs": {
+  "ab": [
+   {
+    "name": "Battering Ram",
+    "age": 1,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Camel Archer",
+    "age": 2,
+    "class": "Light Ranged Cavalry, Camel",
+    "unique": true,
+    "bonus": [
+     "+11 vs light melee infantry",
+     "+11 vs light gunpowder infantry"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Camel Rider",
+    "age": 3,
+    "class": "Light Melee Cavalry, Camel",
+    "unique": true,
+    "bonus": [
+     "+14 vs cavalry",
+     "+10 vs siege"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Ghulam",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Imam",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "ay": [
+   {
+    "name": "Bedouin Swordsman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+3 vs melee"
+    ]
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Bedouin Skirmisher",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+8 vs infantry light"
+    ]
+   },
+   {
+    "name": "Dervish",
+    "age": 2,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Desert Raider",
+    "age": 2,
+    "class": "Light Ranged and Melee Camel",
+    "unique": true,
+    "bonus": [
+     "+13 vs cavalry"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Camel Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Ghulam",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Manjaniq",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Tower of the Sultan",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "by": [
+   {
+    "name": "Limitanei",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Camel Archer",
+    "age": 2,
+    "class": "Light Ranged Cavalry, Camel",
+    "unique": false,
+    "bonus": [
+     "+11 vs light melee infantry",
+     "+11 vs light gunpowder infantry"
+    ]
+   },
+   {
+    "name": "Desert Raider",
+    "age": 2,
+    "class": "Light Ranged and Melee Camel",
+    "unique": false,
+    "bonus": [
+     "+13 vs cavalry"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Javelin Thrower",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+4 vs ranged"
+    ]
+   },
+   {
+    "name": "Keshik",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Longbowman",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+6 vs light melee infantry",
+     "+6 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Mangudai",
+    "age": 2,
+    "class": "Light Ranged Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Musofadi Warrior",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Royal Knight",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Sipahi",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+12 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Zhuge Nu",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Arbalétrier",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Camel Rider",
+    "age": 3,
+    "class": "Light Melee Cavalry, Camel",
+    "unique": false,
+    "bonus": [
+     "+14 vs cavalry",
+     "+10 vs siege"
+    ]
+   },
+   {
+    "name": "Cataphract",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Cheirosiphon",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Ghulam",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horse Archer",
+    "age": 3,
+    "class": "Light Ranged Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Landsknecht",
+    "age": 3,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Varangian Guard",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "War Elephant",
+    "age": 3,
+    "class": "Heavy Melee Cavalry, Elephant",
+    "unique": false,
+    "bonus": [
+     "+40 vs cavalry",
+     "+6 vs war elephant"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Cannon",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Grenadier",
+    "age": 4,
+    "class": "Light Ranged Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Huihui Pao",
+    "age": 4,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Streltsy",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Tower Elephant",
+    "age": 4,
+    "class": "Ranged Cavalry, Elephant",
+    "unique": false,
+    "bonus": [
+     "+12 vs heavy"
+    ]
+   }
+  ],
+  "ch": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Zhuge Nu",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Clocktower Battering Ram",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Clocktower Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Clocktower Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Clocktower Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Fire Lancer",
+    "age": 3,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+20 vs siege"
+    ]
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Palace Guard",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Clocktower Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Grenadier",
+    "age": 4,
+    "class": "Ranged Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "de": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Ghazi Raider",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+12 vs ranged",
+     "+2 vs heavy",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Scholar",
+    "age": 2,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Sultan's Elite Tower Elephant",
+    "age": 3,
+    "class": "Ranged Cavalry, Elephant",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Tower Elephant",
+    "age": 3,
+    "class": "Ranged Cavalry, Elephant",
+    "unique": true,
+    "bonus": [
+     "+12 vs heavy"
+    ]
+   },
+   {
+    "name": "War Elephant",
+    "age": 3,
+    "class": "Heavy Melee Cavalry, Elephant",
+    "unique": true,
+    "bonus": [
+     "+40 vs cavalry",
+     "+6 vs war elephant"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "en": [
+   {
+    "name": "Vanguard Man-at-Arms",
+    "age": 1,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Hardened Spearman",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+20 vs cavalry",
+     "+4 vs war elephant"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "King",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Longbowman",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+6 vs light melee infantry",
+     "+6 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Wynguard Footman",
+    "age": 4,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+5 vs cavalry"
+    ]
+   },
+   {
+    "name": "Wynguard Ranger",
+    "age": 4,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+12 vs light melee infantry",
+     "+12 vs light gunpowder"
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Royal Knight",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Arbalétrier",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Royal Cannon",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Royal Ribauldequin",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Cannon",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "gol": [
+   {
+    "name": "Early Horseman",
+    "age": 1,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+8 vs ranged",
+     "+8 vs siege"
+    ]
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Batu Khan",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Keshik",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Kharash",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Torguud",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Kipchak Archer",
+    "age": 3,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Rus Tribute",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+3 vs cavalry"
+    ]
+   },
+   {
+    "name": "Shaman",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Traction Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "hl": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Hobelar",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+7 vs ranged",
+     "+7 vs siege"
+    ]
+   },
+   {
+    "name": "Lord of Lancaster",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Yeoman",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Earl's Guard",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Early Handcannoneer",
+    "age": 3,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Veteran Demilancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "hr": [
+   {
+    "name": "Prelate",
+    "age": 1,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Man-at-Arms",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+6 vs heavy"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Landsknecht",
+    "age": 3,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Black Rider",
+    "age": 4,
+    "class": "Heavy Ranged Gunpowder Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "ja": [
+   {
+    "name": "Samurai",
+    "age": 1,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs infantry"
+    ]
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Katana Bannerman",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Onna-Bugeisha",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Shinobi",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+5 vs melee"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Uma Bannerman",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Yumi Ashigaru",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs light melee infantry",
+     "+4 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Yumi Bannerman",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Buddhist Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Mounted Samurai",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Onna-Musha",
+    "age": 3,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": [
+     "+9 vs heavy"
+    ]
+   },
+   {
+    "name": "Shinto Priest",
+    "age": 3,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannon Ashigaru",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Ozutsu",
+    "age": 4,
+    "class": "Heavy Ranged Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "je": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Jeanne d'Arc - Hunter",
+    "age": 2,
+    "class": "Light Ranged Infantry, Hero",
+    "unique": true,
+    "bonus": [
+     "+8 vs light melee infantry",
+     "+14 vs animal huntable",
+     "+14 vs gaia",
+     "+11 vs heavy"
+    ]
+   },
+   {
+    "name": "Jeanne d'Arc - Woman-at-Arms",
+    "age": 2,
+    "class": "Heavy Melee Infantry, Hero",
+    "unique": true,
+    "bonus": [
+     "+10 vs animal huntable"
+    ]
+   },
+   {
+    "name": "Royal Knight",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Arbalétrier",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Jeanne d'Arc - Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry, Hero",
+    "unique": true,
+    "bonus": [
+     "+10 vs animal huntable"
+    ]
+   },
+   {
+    "name": "Jeanne d'Arc - Mounted Archer",
+    "age": 3,
+    "class": "Light Ranged Cavalry, Hero",
+    "unique": true,
+    "bonus": [
+     "+8 vs light melee infantry",
+     "+14 vs animal huntable",
+     "+14 vs gaia",
+     "+11 vs heavy"
+    ]
+   },
+   {
+    "name": "Jeanne's Champion",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+8 vs spearman"
+    ]
+   },
+   {
+    "name": "Jeanne's Rider",
+    "age": 3,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+7 vs crossbowman",
+     "+13 vs siege"
+    ]
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Royal Cannon",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Royal Ribauldequin",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Cannon",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Jeanne d'Arc - Blast Cannon",
+    "age": 4,
+    "class": "Heavy Siege Cavalry, Hero",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Jeanne d'Arc - Markswoman",
+    "age": 4,
+    "class": "Siege Cavalry, Hero",
+    "unique": true,
+    "bonus": [
+     "+10 vs infantry"
+    ]
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "jin": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Bed Crossbow",
+    "age": 2,
+    "class": "Siege",
+    "unique": true,
+    "bonus": [
+     "+6 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Iron Pagoda",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mohe Tribesman",
+    "age": 2,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": [
+     "+7 vs light melee infantry",
+     "+5 vs light gunpowder infantry",
+     "+1 vs ranged"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Traction Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Eruptor",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Zhanma Swordsman",
+    "age": 4,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+12 vs cavalry"
+    ]
+   }
+  ],
+  "kt": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Chevalier Confrere",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Hospitaller Knight",
+    "age": 2,
+    "class": "Heavy Melee Infantry, Healer",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Serjeant",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Genitour",
+    "age": 3,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Genoese Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+9 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Heavy Spearman",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+25 vs cavalry",
+     "+8 vs war elephant",
+     "+23 vs cavalry"
+    ]
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Templar Brother",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Condottiero",
+    "age": 4,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+16 vs gunpowder",
+     "+16 vs siege"
+    ]
+   },
+   {
+    "name": "Szlachta Cavalry",
+    "age": 4,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+8 vs infantry light"
+    ]
+   },
+   {
+    "name": "Teutonic Knight",
+    "age": 4,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   }
+  ],
+  "ma": [
+   {
+    "name": "Donso",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant",
+     "+5 vs cavalry"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Javelin Thrower",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs ranged"
+    ]
+   },
+   {
+    "name": "Mansa Javelineer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs ranged"
+    ]
+   },
+   {
+    "name": "Mansa Musofadi Warrior",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Musofadi Warrior",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Sofa",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+2 vs infantry"
+    ]
+   },
+   {
+    "name": "Warrior Scout",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+10 vs scout",
+     "+10 vs siege"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Freeborn Warrior",
+    "age": 3,
+    "class": "Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs ranged"
+    ]
+   },
+   {
+    "name": "Imam",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Musofadi Gunner",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   }
+  ],
+  "mac": [
+   {
+    "name": "Atgeirmaðr",
+    "age": 1,
+    "class": "Light Melee Varangian Infantry",
+    "unique": true,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Hippodrome Horseman",
+    "age": 1,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+13 vs ranged",
+     "+13 vs siege"
+    ]
+   },
+   {
+    "name": "Hippodrome Riddari",
+    "age": 1,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Hippodrome Scout",
+    "age": 1,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+10 vs scout",
+     "+10 vs siege"
+    ]
+   },
+   {
+    "name": "Bogmaðr",
+    "age": 2,
+    "class": "Light Ranged Varangian Infantry",
+    "unique": true,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Early Varangian Guard",
+    "age": 2,
+    "class": "Heavy Melee Varangian Infantry",
+    "unique": true,
+    "bonus": [
+     "+3 vs infantry light"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Cheirosiphon",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Riddari",
+    "age": 3,
+    "class": "Heavy Melee Varangian Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry",
+     "+13 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Cannon",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+55 vs infantry",
+     "+55 vs war elephant"
+    ]
+   },
+   {
+    "name": "Elite Cataphract",
+    "age": 4,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Huihui Pao",
+    "age": 4,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "mo": [
+   {
+    "name": "Early Horseman",
+    "age": 1,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+8 vs ranged",
+     "+8 vs siege"
+    ]
+   },
+   {
+    "name": "Khan",
+    "age": 1,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": [
+     "+1 vs animal huntable"
+    ]
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Keshik",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Khan's Hunter",
+    "age": 2,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mangudai",
+    "age": 2,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Shaman",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Traction Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Huihui Pao",
+    "age": 4,
+    "class": "Siege, Khaganate Unit",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Khaganate Elite Horse Archer",
+    "age": 4,
+    "class": "Light Ranged Cavalry, Khaganate Unit",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Khaganate Elite Knight",
+    "age": 4,
+    "class": "Heavy Melee Cavalry, Khaganate Unit",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Khaganate Elite Mangudai",
+    "age": 4,
+    "class": "Light Ranged Cavalry, Khaganate Unit",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Khaganate Elite Palace Guard",
+    "age": 4,
+    "class": "Heavy Melee Infantry, Khaganate Unit",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Khaganate Nest of Bees",
+    "age": 4,
+    "class": "Siege, Gunpowder, Khaganate Unit",
+    "unique": false,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Khaganate Warrior Monk",
+    "age": 4,
+    "class": "Religious Cavalry, Khaganate Unit",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "od": [
+   {
+    "name": "Gilded Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+34 vs cavalry",
+     "+6 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Gilded Man-at-Arms",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Gilded Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+6 vs light melee infantry",
+     "+6 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Gilded Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+15 vs ranged",
+     "+15 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Gilded Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+19 vs heavy",
+     "+20 vs siege"
+    ]
+   },
+   {
+    "name": "Gilded Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Gilded Landsknecht",
+    "age": 3,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Prelate",
+    "age": 3,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Gilded Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   }
+  ],
+  "ot": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Akinji",
+    "age": 2,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mehter",
+    "age": 2,
+    "class": "Light Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Sipahi",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+12 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Imam",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Janissary",
+    "age": 3,
+    "class": "Light Gunpowder Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs cavalry"
+    ]
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Great Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+125 vs infantry"
+    ]
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "ru": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Knight",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Militia Halberdier",
+    "age": 2,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs cavalry"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Horse Archer",
+    "age": 3,
+    "class": "Light Ranged Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Warrior Monk",
+    "age": 3,
+    "class": "Religious Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Streltsy",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   }
+  ],
+  "sco": [
+   {
+    "name": "Pikeman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Cateran",
+    "age": 2,
+    "class": "Light Melee Infantry, Highland Warrior",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Early Man-at-Arms",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+4 vs cavalry",
+     "+4 vs war elephant"
+    ]
+   },
+   {
+    "name": "Highland Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry, Highland Warrior",
+    "unique": true,
+    "bonus": [
+     "+6 vs light melee infantry",
+     "+6 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Kirkman",
+    "age": 2,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Gallowglass",
+    "age": 3,
+    "class": "Heavy Melee Infantry, Highland Warrior",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Border Reiver",
+    "age": 4,
+    "class": "Light Gunpowder Cavalry",
+    "unique": true,
+    "bonus": [
+     "+10 vs cavalry archer"
+    ]
+   },
+   {
+    "name": "Culverin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+35 vs war elephant"
+    ]
+   },
+   {
+    "name": "Ribauldequin",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Tacksman",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry, Highland Warrior",
+    "unique": true,
+    "bonus": []
+   }
+  ],
+  "sen": [
+   {
+    "name": "Naginata Samurai",
+    "age": 1,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Naginata Samurai Levy",
+    "age": 1,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+4 vs light melee infantry",
+     "+4 vs light gunpowder infantry"
+    ]
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Spearman Levy",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Yari Cavalry Levy",
+    "age": 1,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege",
+     "+2 vs cavalry"
+    ]
+   },
+   {
+    "name": "Yumi Ashigaru Levy",
+    "age": 1,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs light melee infantry",
+     "+4 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Daimyo",
+    "age": 2,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Kanabo Samurai",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Yari Cavalry",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege",
+     "+2 vs cavalry"
+    ]
+   },
+   {
+    "name": "Yumi Ashigaru",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+4 vs light melee infantry",
+     "+4 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Ozutsu",
+    "age": 3,
+    "class": "Heavy Ranged Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Ikko-ikki Monk",
+    "age": 3,
+    "class": "Religious Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Mounted Samurai",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+3 vs infantry"
+    ]
+   },
+   {
+    "name": "Mounted Samurai Levy",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+3 vs infantry"
+    ]
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Tanegashima Ashigaru",
+    "age": 3,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Tanegashima Ashigaru Levy",
+    "age": 3,
+    "class": "Medium Gunpowder Infantry",
+    "unique": true,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   }
+  ],
+  "tug": [
+   {
+    "name": "Amir Warrior",
+    "age": 1,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Healer Elephant",
+    "age": 2,
+    "class": "Heavy Melee Cavalry, Elephant",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Imam",
+    "age": 2,
+    "class": "Religious",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Raider Elephant",
+    "age": 2,
+    "class": "Light Cavalry, Elephant",
+    "unique": true,
+    "bonus": [
+     "+18 vs ranged",
+     "+18 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Ballista Elephant",
+    "age": 3,
+    "class": "Heavy Cavalry, Elephant",
+    "unique": true,
+    "bonus": [
+     "+13 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Man-at-Arms",
+    "age": 3,
+    "class": "Heavy Melee Infantry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "War Elephant",
+    "age": 3,
+    "class": "Heavy Melee Cavalry, Elephant",
+    "unique": true,
+    "bonus": [
+     "+40 vs cavalry",
+     "+6 vs war elephant"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "vik": [
+   {
+    "name": "Berserker",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Bondi",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": true,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Skåne Crossbowmen",
+    "age": 1,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": [
+     "+9 vs heavy"
+    ]
+   },
+   {
+    "name": "Archer",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+5 vs light melee infantry",
+     "+5 vs light gunpowder"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Hirdman",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Shield Maiden",
+    "age": 2,
+    "class": "Heavy Ranged Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Jylland Knight",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Mangonel",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+10 vs ranged"
+    ]
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Handcannoneer",
+    "age": 4,
+    "class": "Medium Gunpowder Infantry",
+    "unique": false,
+    "bonus": []
+   }
+  ],
+  "zx": [
+   {
+    "name": "Spearman",
+    "age": 1,
+    "class": "Light Melee Infantry",
+    "unique": false,
+    "bonus": [
+     "+17 vs cavalry",
+     "+3 vs war elephant"
+    ]
+   },
+   {
+    "name": "Battering Ram",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Early Palace Guard",
+    "age": 2,
+    "class": "Heavy Melee Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Horseman",
+    "age": 2,
+    "class": "Light Melee Cavalry",
+    "unique": false,
+    "bonus": [
+     "+9 vs ranged",
+     "+9 vs siege"
+    ]
+   },
+   {
+    "name": "Siege Tower",
+    "age": 2,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Zhuge Nu",
+    "age": 2,
+    "class": "Light Ranged Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Counterweight Trebuchet",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Crossbowman",
+    "age": 3,
+    "class": "Light Ranged Infantry",
+    "unique": false,
+    "bonus": [
+     "+10 vs heavy"
+    ]
+   },
+   {
+    "name": "Early Grenadier",
+    "age": 3,
+    "class": "Ranged Gunpowder Infantry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Lancer",
+    "age": 3,
+    "class": "Heavy Melee Cavalry",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Monk",
+    "age": 3,
+    "class": "Religious",
+    "unique": false,
+    "bonus": []
+   },
+   {
+    "name": "Nest of Bees",
+    "age": 3,
+    "class": "Siege, Gunpowder",
+    "unique": true,
+    "bonus": [
+     "+2 vs ranged"
+    ]
+   },
+   {
+    "name": "Shaolin Monk",
+    "age": 3,
+    "class": "Battle Monk",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Springald",
+    "age": 3,
+    "class": "Siege",
+    "unique": false,
+    "bonus": [
+     "+12 vs melee infantry"
+    ]
+   },
+   {
+    "name": "Bombard",
+    "age": 4,
+    "class": "Siege, Gunpowder",
+    "unique": false,
+    "bonus": [
+     "+50 vs infantry",
+     "+50 vs war elephant"
+    ]
+   },
+   {
+    "name": "Imperial Guard",
+    "age": 4,
+    "class": "Heavy Melee Cavalry",
+    "unique": true,
+    "bonus": []
+   },
+   {
+    "name": "Yuan Raider",
+    "age": 4,
+    "class": "Light Melee Cavalry",
+    "unique": true,
+    "bonus": [
+     "+10 vs siege"
+    ]
+   }
+  ]
+ }
+}

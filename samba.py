@@ -6,6 +6,8 @@ import re
 
 from openai import APIStatusError, OpenAI
 
+import knowledge
+
 def _load_dotenv(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")):
     """Minimal .env loader (KEY=value lines). .env is gitignored; never commit keys."""
     if os.path.exists(path):
@@ -107,15 +109,28 @@ def read_state(composite_jpeg: bytes) -> dict | None:
     return s
 
 
-def coaching_tip(jpeg: bytes, plan: dict, civs: str, history: list[str]) -> str | None:
-    prompt = f"""You are an Age of Empires IV coach watching a live game. {civs}
+def coaching_tip(jpeg: bytes, plan: dict, my_civ: str | None, enemy_civ: str | None,
+                 age: int | None, history: list[str]) -> str | None:
+    # Only units the player can make now or next age: keeps tips actionable and in-age.
+    facts = knowledge.matchup_facts(my_civ, enemy_civ, max_age=min(4, (age or 1) + 1))
+    prompt = f"""You are an Age of Empires IV coach watching a live game.
+Player civ: {my_civ or 'unknown'}. Opponent civ: {enemy_civ or 'unknown'}. Player's current age: {age or '?'}.
 The player's plan: {plan['name']}. {plan['desc']}
+
+FACTS:
+{facts}
+
+{knowledge.RULES}
+
 Recent state, oldest first:
 {chr(10).join(history)}
 
-Give ONE actionable tip for the next 30 seconds, max 12 words, imperative voice.
-Focus on macro: build order, production, spending, scouting, next landmark, army response
-to what's visible. Don't repeat things a simple alert would cover (idle vils, houses).
+Give ONE actionable tip for the next minute, max 14 words, imperative voice. Priorities:
+1. If enemy units are visible on screen, name the counter from the player's available units.
+2. Otherwise, if the player hasn't seen the enemy army or base recently, tell them to scout
+   and what to look for.
+3. Otherwise macro: spending, production buildings, next landmark.
+Don't repeat things a simple alert covers (idle villagers, houses, floating resources).
 If everything looks on track, reply exactly: none"""
     text = _ask(TIP_MODEL, [{"type": "text", "text": prompt}, _img(jpeg)], 120).strip().strip('"')
     return None if not text or text.lower().startswith("none") else text
@@ -124,12 +139,20 @@ If everything looks on track, reply exactly: none"""
 def recommend_plan(my_civ: str, enemy_civ: str | None, plans: dict) -> tuple[str, str] | None:
     options = "\n".join(f'- "{k}": {p["name"]}. {p["desc"]}' for k, p in plans.items())
     prompt = f"""Age of Empires IV 1v1. Player civ: {my_civ}. Opponent civ: {enemy_civ or 'unknown'}.
+
+FACTS:
+{knowledge.matchup_facts(my_civ, enemy_civ, max_age=3)}
+
+{knowledge.RULES}
+
 Choose the best opening for the player from:
 {options}
+Base the choice on the facts: which units each side has in Feudal and Castle, how they
+match up under the counter rules, and the strategy triangle.
 Reply ONLY with JSON:
 {{"plan": "<key>",
-  "why": "<why this opening beats THIS opponent civ with THIS player civ: name a concrete strength, bonus or timing of each civ, not generic advice. Max 25 words>",
-  "watch_for": "<what this opponent civ typically does early, so the player knows what to scout for, max 15 words>"}}"""
+  "why": "<why this opening fits THIS matchup, naming specific units from the facts, e.g. which of the player's Feudal units beat which of the opponent's. Max 25 words>",
+  "watch_for": "<which opponent units or buildings to scout for, and the counter from the player's units. Max 15 words>"}}"""
     d = _json(_ask(TIP_MODEL, prompt, 250))
     if d and d.get("plan") in plans:
         parts = [str(d.get(k, "")).strip() for k in ("why", "watch_for")]

@@ -69,6 +69,7 @@ class Coach:
         self.history: list[str] = []
         self.log = None
         self.plan_msg: str | None = None
+        self.age: int | None = None
 
     # ---- output helpers
     def say(self, text):
@@ -142,6 +143,8 @@ class Coach:
             self.start_game()
         self.last_t = t
         s["t"] = t
+        if isinstance(s.get("age"), int):
+            self.age = s["age"]
 
         self.log.write(json.dumps(s) + "\n")
         self.log.flush()
@@ -196,9 +199,9 @@ class Coach:
                 print("tip error:", e)
         if self.tip_future is None and t - self.last_tip_t >= self.args.tip_every:
             self.last_tip_t = t
-            civs = f"Player: {self.my_civ or '?'} vs {self.enemy_civ or '?'}."
             plan = PLANS[self.plan_key or "feudal"]
-            self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, civs, list(self.history))
+            self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, self.my_civ,
+                                               self.enemy_civ, self.age, list(self.history))
 
 
 def _dpi_aware():
@@ -237,7 +240,8 @@ def main():
         s = samba.read_state(comp)
         print(f"HUD read ({time.time() - t0:.1f}s):", json.dumps(s, indent=2))
         plan = PLANS[args.plan if args.plan != "auto" else "feudal"]
-        print("Tip:", samba.coaching_tip(jpeg, plan, "", []))
+        print("Tip:", samba.coaching_tip(jpeg, plan, args.civ or (s or {}).get("my_civ"),
+                                         args.vs or (s or {}).get("enemy_civ"), (s or {}).get("age"), []))
         return
 
     ui: queue.Queue = queue.Queue()

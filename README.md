@@ -15,6 +15,8 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
 
 **Openings** (`plans.py`): `feudal` (feudal aggression), `fc` (fast castle), `2tc`, or `auto`. With `auto`, the model reads both civs off the loading screen and picks one. The benchmark timings are rough defaults, so tune them to your own builds.
 
+**Knowledge** (`knowledge/`): the opening pick and tips get a counter cheat sheet plus a strategy triangle (`counters.md`, hand-written, edit freely) and both civs' real units by age (`civs.json`, generated from aoe4world's game data by `python -I tools/build_knowledge.py`; rerun after a patch). The model is told to make no civ claims beyond these facts.
+
 ## Setup (Windows)
 
 ```
