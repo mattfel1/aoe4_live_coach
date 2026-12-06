@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+"""AoE4 live coach: screenshot -> SambaNova vision (HUD to JSON) -> local rules -> overlay.
+
+  python coach.py --plan fc            # preload an opening
+  python coach.py --plan auto          # pick an opening from the matchup (loading screen)
+  python coach.py --image shot.png     # test the HUD read on a saved screenshot
+"""
+import argparse
+import json
+import queue
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import capture
+import samba
+from plans import PLANS
+from rules import Rules, fmt, parse_clock
+
+GAME_OVER_SECS = 45  # this long without gameplay on screen = game ended
+
+
+class Voice:
+    def __init__(self):
+        self.q = queue.Queue()
+        threading.Thread(target=self._run, daemon=True).start()
+
+    def _run(self):
+        import pyttsx3
+        eng = pyttsx3.init()
+        eng.setProperty("rate", 190)
+        while True:
+            text = self.q.get()
+            while not self.q.empty():  # only say the latest, never a stale backlog
+                text = self.q.get()
+            eng.say(text)
+            eng.runAndWait()
+
+    def say(self, text):
+        self.q.put(text)
+
+
+class Coach:
+    def __init__(self, args, ui: queue.Queue, voice: Voice | None):
+        self.args, self.ui, self.voice = args, ui, voice
+        self.pool = ThreadPoolExecutor(2)
+        self.reset()
+
+    def reset(self):
+        self.plan_key = None if self.args.plan == "auto" else self.args.plan
+        self.rules = Rules(PLANS[self.plan_key or "feudal"])
+        self.my_civ, self.enemy_civ = self.args.civ, self.args.vs
+        self.plan_future = self.tip_future = None
+        self.in_game = False
+        self.last_game_seen = 0.0
+        self.start_wall = None
+        self.last_t = 0.0
+        self.last_tip_t = 0.0
+        self.history: list[str] = []
+        self.log = None
+
+    # ---- output helpers
+    def say(self, text):
+        if self.voice:
+            self.voice.say(text)
+
+    def post(self, kind, text):
+        self.ui.put((kind, text))
+        if kind != "status":
+            print(f"[{kind}] {text}")
+
+    # ---- game lifecycle
+    def start_game(self):
+        self.in_game = True
+        self.start_wall = time.time()
+        d = Path("logs") / time.strftime("%Y%m%d-%H%M%S")
+        d.mkdir(parents=True, exist_ok=True)
+        self.log_dir = d
+        self.log = open(d / "states.jsonl", "a", encoding="utf-8")
+        print(f"Game started, logging to {d}")
+
+    def end_game(self):
+        print("Game over, resetting.")
+        if self.log:
+            self.log.close()
+        self.post("tip", "")
+        self.reset()
+
+    # ---- main loop
+    def run(self):
+        while True:
+            t0 = time.time()
+            try:
+                self.step()
+            except Exception as e:  # network hiccup, 429, bad JSON: just keep going
+                print("step error:", e)
+            time.sleep(max(0.0, self.args.interval - (time.time() - t0)))
+
+    def step(self):
+        jpeg = capture.grab(self.args.monitor)
+        s = samba.read_state(jpeg)
+        if not s:
+            return
+        if self.args.debug:
+            print(json.dumps(s))
+
+        self.my_civ = self.my_civ or s.get("my_civ")
+        self.enemy_civ = self.enemy_civ or s.get("enemy_civ")
+        self.check_plan()
+
+        if not s.get("in_game"):
+            if self.in_game and time.time() - self.last_game_seen > GAME_OVER_SECS:
+                self.end_game()
+            return
+        self.last_game_seen = time.time()
+        if not self.in_game:
+            self.start_game()
+
+        t = parse_clock(s.get("game_time"))
+        if t is None:
+            t = time.time() - self.start_wall
+        if t < self.last_t - 60:  # clock jumped backwards: a new game started
+            self.end_game()
+            self.start_game()
+        self.last_t = t
+        s["t"] = t
+
+        self.log.write(json.dumps(s) + "\n")
+        self.log.flush()
+        if self.args.save_frames:
+            (self.log_dir / f"{int(t):05d}.jpg").write_bytes(jpeg)
+
+        self.history.append(
+            f"{fmt(t)} age{s.get('age')} vils{s.get('villagers')} pop{s.get('pop')}/{s.get('pop_cap')} "
+            f"F{s.get('food')} W{s.get('wood')} G{s.get('gold')} S{s.get('stone')} idle{s.get('idle_villagers')}"
+        )
+        self.history = self.history[-10:]
+
+        alerts = self.rules.update(s, t)
+        if alerts:
+            self.post("alert", "  |  ".join(a.text for a in alerts))
+            self.say(alerts[0].text.lower())
+
+        plan_name = PLANS[self.plan_key]["name"] if self.plan_key else "picking plan..."
+        self.post("status", f"{fmt(t)}  {plan_name}  vils {s.get('villagers')}  pop {s.get('pop')}/{s.get('pop_cap')}")
+
+        self.check_tip(jpeg, t)
+
+    def check_plan(self):
+        if self.plan_key:
+            return
+        if self.plan_future is None and self.my_civ:
+            self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS)
+        elif self.plan_future is not None and self.plan_future.done():
+            res = None
+            try:
+                res = self.plan_future.result()
+            except Exception as e:
+                print("plan error:", e)
+            key, reason = res or ("feudal", "fallback")
+            self.plan_key = key
+            self.rules.plan = PLANS[key]
+            msg = f"Opening: {PLANS[key]['name']}. {reason}"
+            self.post("tip", msg)
+            self.say(msg)
+
+    def check_tip(self, jpeg, t):
+        if not self.args.tip_every or t < 20:
+            return
+        f = self.tip_future
+        if f is not None and f.done():
+            self.tip_future = None
+            try:
+                tip = f.result()
+                if tip:
+                    self.post("tip", tip)
+                    self.say(tip)
+            except Exception as e:
+                print("tip error:", e)
+        if self.tip_future is None and t - self.last_tip_t >= self.args.tip_every:
+            self.last_tip_t = t
+            civs = f"Player: {self.my_civ or '?'} vs {self.enemy_civ or '?'}."
+            plan = PLANS[self.plan_key or "feudal"]
+            self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, civs, list(self.history))
+
+
+def main():
+    ap = argparse.ArgumentParser(description="AoE4 live coach")
+    ap.add_argument("--plan", choices=[*PLANS, "auto"], default="auto")
+    ap.add_argument("--civ", help="your civ (otherwise read from the loading screen)")
+    ap.add_argument("--vs", help="opponent civ")
+    ap.add_argument("--interval", type=float, default=4.0, help="seconds between screenshots")
+    ap.add_argument("--tip-every", type=float, default=30.0, help="game seconds between strategy tips, 0=off")
+    ap.add_argument("--monitor", type=int, default=1)
+    ap.add_argument("--voice", action="store_true", help="also speak alerts and tips")
+    ap.add_argument("--no-overlay", action="store_true", help="console only")
+    ap.add_argument("--save-frames", action="store_true", help="save every screenshot to logs/")
+    ap.add_argument("--debug", action="store_true", help="print every HUD read")
+    ap.add_argument("--image", help="test mode: read one screenshot file, print, exit")
+    args = ap.parse_args()
+
+    if args.image:
+        jpeg = capture.load(args.image)
+        t0 = time.time()
+        s = samba.read_state(jpeg)
+        print(f"HUD read ({time.time() - t0:.1f}s):", json.dumps(s, indent=2))
+        plan = PLANS[args.plan if args.plan != "auto" else "feudal"]
+        print("Tip:", samba.coaching_tip(jpeg, plan, "", []))
+        return
+
+    ui: queue.Queue = queue.Queue()
+    coach = Coach(args, ui, Voice() if args.voice else None)
+    if args.no_overlay:
+        coach.run()
+    else:
+        from overlay import Overlay
+        threading.Thread(target=coach.run, daemon=True).start()
+        Overlay(ui).run()
+
+
+if __name__ == "__main__":
+    main()

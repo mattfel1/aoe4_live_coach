@@ -1,0 +1,4 @@
+openai>=1.40
+mss>=9.0
+pillow>=10.0
+pyttsx3>=2.90  # only needed for --voice
