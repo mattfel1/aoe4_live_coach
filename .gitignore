@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .venv/
 hud_debug.jpg
+*.png
