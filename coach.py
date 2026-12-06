@@ -6,7 +6,9 @@
   python coach.py --image shot.png     # test the HUD read on a saved screenshot
 """
 import argparse
+import ctypes
 import json
+import sys
 import queue
 import threading
 import time
@@ -27,6 +29,11 @@ class Voice:
         threading.Thread(target=self._run, daemon=True).start()
 
     def _run(self):
+        try:  # SAPI is COM; COM must be initialized on this (non-main) thread
+            import comtypes
+            comtypes.CoInitialize()
+        except Exception:
+            pass
         import pyttsx3
         eng = pyttsx3.init()
         eng.setProperty("rate", 190)
@@ -185,7 +192,20 @@ class Coach:
             self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, civs, list(self.history))
 
 
+def _dpi_aware():
+    """With Windows display scaling (125%/150%), make capture and overlay use real pixels."""
+    if sys.platform == "win32":
+        try:
+            ctypes.windll.shcore.SetProcessDpiAwareness(2)
+        except Exception:
+            try:
+                ctypes.windll.user32.SetProcessDPIAware()
+            except Exception:
+                pass
+
+
 def main():
+    _dpi_aware()
     ap = argparse.ArgumentParser(description="AoE4 live coach")
     ap.add_argument("--plan", choices=[*PLANS, "auto"], default="auto")
     ap.add_argument("--civ", help="your civ (otherwise read from the loading screen)")

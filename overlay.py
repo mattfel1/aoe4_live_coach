@@ -51,7 +51,10 @@ class Overlay:
         if sys.platform != "win32":
             return
         u32 = ctypes.windll.user32
-        hwnd = u32.GetParent(self.root.winfo_id())
+        try:
+            hwnd = int(self.root.wm_frame(), 16)  # the real top-level window
+        except (tk.TclError, ValueError):
+            hwnd = u32.GetParent(self.root.winfo_id())
         GWL_EXSTYLE = -20
         style = u32.GetWindowLongW(hwnd, GWL_EXSTYLE)
         # layered | click-through | no alt-tab entry | never takes focus
