@@ -105,8 +105,8 @@ class Coach:
             time.sleep(max(0.0, self.args.interval - (time.time() - t0)))
 
     def step(self):
-        jpeg = capture.grab(self.args.monitor)
-        s = samba.read_state(jpeg)
+        comp, jpeg = capture.encode(capture.grab(self.args.monitor))
+        s = samba.read_state(comp)
         if not s:
             return
         if self.args.debug:
@@ -221,9 +221,10 @@ def main():
     args = ap.parse_args()
 
     if args.image:
-        jpeg = capture.load(args.image)
+        comp, jpeg = capture.encode(capture.load(args.image))
+        Path("hud_debug.jpg").write_bytes(comp)  # what the model sees (gitignored)
         t0 = time.time()
-        s = samba.read_state(jpeg)
+        s = samba.read_state(comp)
         print(f"HUD read ({time.time() - t0:.1f}s):", json.dumps(s, indent=2))
         plan = PLANS[args.plan if args.plan != "auto" else "feudal"]
         print("Tip:", samba.coaching_tip(jpeg, plan, "", []))

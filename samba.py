@@ -4,7 +4,7 @@ import json
 import os
 import re
 
-from openai import OpenAI
+from openai import APIStatusError, OpenAI
 
 def _load_dotenv(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")):
     """Minimal .env loader (KEY=value lines). .env is gitignored; never commit keys."""
@@ -50,29 +50,49 @@ def _json(text: str):
 
 
 def _ask(model: str, content, max_tokens: int) -> str:
-    r = client().chat.completions.create(
-        model=model, temperature=0, max_tokens=max_tokens,
-        messages=[{"role": "user", "content": content}],
-    )
+    try:
+        r = client().chat.completions.create(
+            model=model, temperature=0, max_tokens=max_tokens,
+            messages=[{"role": "user", "content": content}],
+        )
+    except APIStatusError as e:  # surface the server's reason, not just the code
+        raise RuntimeError(f"{model} HTTP {e.status_code}: {e.response.text[:500]}") from None
     return r.choices[0].message.content or ""
 
 
-STATE_PROMPT = """You are reading an Age of Empires IV screenshot. Return ONLY a JSON object with
-these keys, using null for anything not clearly visible:
+STATE_PROMPT = """You are reading an Age of Empires IV game. The image has two parts:
+the TOP part is the full screen (call it the screen), and the BOTTOM part is a zoom of the
+bottom-left resource panel (call it the panel). Read all numbers from the panel.
+
+Panel layout:
+- Ignore any small bar with a number badge and a fraction like 35/50 near the top of the
+  panel: that is NOT population.
+- Population row (directly above the food row): a house icon then "POP/CAP" (e.g. 63/70), then a sleeping "zzz" villager
+  icon followed by the IDLE villager count.
+- Then four resource rows, top to bottom: food (meat), wood (log), gold (bars), stone (rocks).
+  Each row: icon, the STOCKPILE number on the left, then on the right a villager icon and the
+  number of VILLAGERS gathering that resource. Do not mix up these two columns.
+
+Return ONLY a JSON object, null for anything not clearly visible:
   "in_game": true only for live gameplay (not menus, loading screen, or score screen),
-  "game_time": in-game clock as "MM:SS",
-  "food", "wood", "gold", "stone": current stockpile integers,
-  "villagers": total villager count (integer),
-  "pop", "pop_cap": integers from the population display (e.g. 45/60),
-  "idle_villagers": number shown on the idle villager button, 0 if none,
-  "age": 1 Dark, 2 Feudal, 3 Castle, 4 Imperial,
+  "game_time": in-game clock "MM:SS" shown under the Roman numeral at the top center of the screen,
+  "food", "wood", "gold", "stone": stockpile numbers (left column),
+  "vils_food", "vils_wood", "vils_gold", "vils_stone": villager counts (right column),
+  "pop", "pop_cap": from the POP/CAP text,
+  "idle_villagers": number after the zzz icon,
+  "age": the Roman numeral at the top center of the screen as an integer (I=1 ... IV=4),
   "my_civ", "enemy_civ": civilization names if identifiable (loading screen, scoreboard),
   "under_attack": true if there is a visible attack alert.
-Read the numbers exactly; do not guess."""
+Read numbers exactly; do not guess."""
 
 
-def read_state(jpeg: bytes) -> dict | None:
-    return _json(_ask(VISION_MODEL, [{"type": "text", "text": STATE_PROMPT}, _img(jpeg)], 400))
+def read_state(composite_jpeg: bytes) -> dict | None:
+    s = _json(_ask(VISION_MODEL, [{"type": "text", "text": STATE_PROMPT}, _img(composite_jpeg)], 400))
+    if s:
+        counts = [s.get(f"vils_{r}") for r in ("food", "wood", "gold", "stone")]
+        if all(isinstance(c, int) for c in counts):
+            s["villagers"] = sum(counts) + (s.get("idle_villagers") or 0)
+    return s
 
 
 def coaching_tip(jpeg: bytes, plan: dict, civs: str, history: list[str]) -> str | None:
