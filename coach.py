@@ -68,6 +68,7 @@ class Coach:
         self.last_tip_t = 0.0
         self.history: list[str] = []
         self.log = None
+        self.plan_msg: str | None = None
 
     # ---- output helpers
     def say(self, text):
@@ -87,6 +88,14 @@ class Coach:
         self.log_dir = d
         self.log = open(d / "states.jsonl", "a", encoding="utf-8")
         print(f"Game started, logging to {d}")
+        self._log_plan()
+
+    def _log_plan(self):
+        """The opening pick usually happens on the loading screen, before the log exists."""
+        if self.log and self.plan_msg:
+            self.log.write(json.dumps({"event": "plan", "text": self.plan_msg}) + "\n")
+            self.log.flush()
+            self.plan_msg = None
 
     def end_game(self):
         print("Game over, resetting.")
@@ -167,7 +176,9 @@ class Coach:
             self.plan_key = key
             self.rules.plan = PLANS[key]
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
-            self.post("tip", msg)
+            self.plan_msg = f"{self.my_civ} vs {self.enemy_civ or '?'}: {msg}"
+            self._log_plan()
+            self.post("plan", msg)
             self.say(msg)
 
     def check_tip(self, jpeg, t):

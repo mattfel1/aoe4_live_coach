@@ -126,8 +126,14 @@ def recommend_plan(my_civ: str, enemy_civ: str | None, plans: dict) -> tuple[str
     prompt = f"""Age of Empires IV 1v1. Player civ: {my_civ}. Opponent civ: {enemy_civ or 'unknown'}.
 Choose the best opening for the player from:
 {options}
-Reply ONLY with JSON: {{"plan": "<key>", "reason": "<max 12 words>"}}"""
-    d = _json(_ask(TIP_MODEL, prompt, 150))
+Reply ONLY with JSON:
+{{"plan": "<key>",
+  "why": "<why this opening beats THIS opponent civ with THIS player civ: name a concrete strength, bonus or timing of each civ, not generic advice. Max 25 words>",
+  "watch_for": "<what this opponent civ typically does early, so the player knows what to scout for, max 15 words>"}}"""
+    d = _json(_ask(TIP_MODEL, prompt, 250))
     if d and d.get("plan") in plans:
-        return d["plan"], str(d.get("reason", ""))
+        parts = [str(d.get(k, "")).strip() for k in ("why", "watch_for")]
+        if parts[1]:
+            parts[1] = "Watch for: " + parts[1]
+        return d["plan"], " ".join(p for p in parts if p)
     return None

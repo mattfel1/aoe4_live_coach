@@ -1,6 +1,6 @@
 """Transparent, click-through, always-on-top overlay (Windows).
 
-Messages on the queue: ("alert", text), ("tip", text). Anything else is ignored.
+Messages on the queue: ("alert", text), ("tip", text), ("plan", text). Anything else is ignored.
 """
 import ctypes
 import queue
@@ -12,7 +12,7 @@ RED, WHITE, YELLOW = "#ff3b30", "#ffffff", "#ffd60a"
 
 
 class Overlay:
-    W, H = 1000, 150
+    W, H = 1000, 190  # room for a 3-line opening explanation
     # Top of the overlay as a fraction of screen height: below the age numeral, landmark
     # progress bar and clock (which end around 11-12% down).
     Y_FRAC = 0.15
@@ -96,6 +96,8 @@ class Overlay:
                     self.show_alert(text)
                 elif kind == "tip":
                     self.show_tip(text)
+                elif kind == "plan":  # opening pick on the loading screen: longer read, stays up
+                    self.show_tip(text, secs=60)
         except queue.Empty:
             pass
         self.root.after(50, self._poll)
