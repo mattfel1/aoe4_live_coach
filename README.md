@@ -21,23 +21,36 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
 
 **Post-game review** (`review.py`): when a game ends the coach waits for aoe4world's game summary (a minute or two) and prints a breakdown: age-ups vs the opponent, villager production gaps, banked resources with what to do about them, idle villagers, and both armies checked against the counter data, plus the model's "3 things to fix" (given only those numbers). Saved as `review_<game>.md` in the game's `logs/` folder. Run it yourself with `python review.py` (last game) or `python review.py --game <id>`. Needs `COACH_PROFILE_ID`; only ranked/quick match games have aoe4world summaries.
 
-## Setup (Windows)
+## Getting started (Windows)
 
-```
-pip install -r requirements.txt
-copy .env.example .env      # then put your SambaNova key in .env
-```
-
-Set AoE4 to **borderless / windowed fullscreen**. Exclusive fullscreen hides overlays.
+1. **Install Python 3.10 or newer** (python.org or the Microsoft Store), then in a terminal:
+   ```
+   git clone https://github.com/mattfel1/aoe4_live_coach
+   cd aoe4_live_coach
+   pip install -r requirements.txt
+   copy .env.example .env
+   ```
+2. **Get your own SambaNova API key** at cloud.sambanova.ai (free tier works, but slows down at busy times). Every screenshot is one API call, roughly 500-900 an hour while the coach runs.
+3. **Fill in `.env`** (open it in any text editor):
+   - `SAMBANOVA_API_KEY=` your key. Never commit or share this file.
+   - `COACH_PLAYER=` your in-game name (without emoji), so the model knows which player is you.
+   - `COACH_PROFILE_ID=` the number in your aoe4world profile URL (`aoe4world.com/players/<number>-YourName`). Use your own, not someone else's. It gives exact civs, detects team games, and powers the post-game review. Only ranked/quick match games show up there.
+4. **Set AoE4 to borderless fullscreen** (Settings > Graphics > Display Mode). Exclusive fullscreen hides the overlay.
 
 ## Run
 
+Start the coach before queueing, leave it running, press **Ctrl+C** when you're done for the day (wait for the post-game review to print first, or run `python review.py` later).
+
 ```
-python coach.py --image some_aoe4_screenshot.png   # test the HUD read first (writes hud_debug.jpg = what the model sees)
-python coach.py --plan fc
-python coach.py --plan auto --voice
-python coach.py --plan 2tc --debug --no-overlay    # console only, print every read
+python coach.py                       # 1v1: opening pick, alerts, tips, post-game review
+python coach.py --team                # team game outside ranked/QM: macro alerts only
+python coach.py --plan fc             # pick the opening yourself (feudal, fc, 2tc)
+python coach.py --debug               # also print every HUD read
+python review.py                      # breakdown of your last ranked/QM game
+python coach.py --image shot.png      # test the HUD read on a screenshot (writes hud_debug.jpg)
 ```
+
+Don't leave it running when you're not playing: it keeps sending screenshots of whatever is on screen.
 
 Options: `--interval 4` (seconds between screenshots), `--tip-every 90` (0 turns tips off), `--monitor 1`, `--save-frames`, `--civ English --vs French`.
 
@@ -48,6 +61,5 @@ Each game's HUD reads are logged to `logs/<timestamp>/states.jsonl` for post-gam
 - The model gets one composite image: the full frame plus a 3x zoom of the bottom-left resource panel. If you use a non-default UI scale and the zoom misses the panel, tune `HUD_TOP` / `HUD_WIDTH` in `capture.py`.
 - Every alert depends on the model reading the HUD correctly, so run `--image` on a few screenshots first. If the model misreads things, try `COACH_VISION_MODEL=MiniMax-M3.1-Flash`.
 - No villager-production alert: the HUD only counts gathering and idle villagers (garrisoned, building and walking ones vanish), so it can't tell whether your TC is producing.
-- Put `COACH_PLAYER=<your in-game name>` in `.env` so the model knows which civ is yours.
 - AGE UP keeps nagging (on a 45s cooldown) while your landmark is under construction.
 - `python test_rules.py` runs offline tests of the alert logic.
