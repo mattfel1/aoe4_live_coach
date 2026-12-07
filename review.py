@@ -126,8 +126,9 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
     me = next(p for p in summary["players"] if str(p["profile_id"]) == str(pid))
     foes = [p for p in summary["players"] if p.get("team") != me.get("team")]
     L = []
-    civs = " + ".join(f["civilization"] for f in foes)
-    L.append(f"# {me['civilization']} vs {civs}: {me.get('result', '?').upper()}")
+    civ = lambda p: p["civilization"].replace("_", " ").title()
+    civs = " + ".join(civ(f) for f in foes)
+    L.append(f"# {civ(me)} vs {civs}: {me.get('result', '?').upper()}")
     L.append(f"{summary.get('map_name', '?')}, {fmt(summary.get('duration', 0))}, game {summary['game_id']}")
 
     # Ages
