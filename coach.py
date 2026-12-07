@@ -17,12 +17,14 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import capture
+import knowledge
 import samba
 from plans import PLANS
 from rules import Rules, fmt, parse_clock
 
 GAME_OVER_SECS = 45  # this long without gameplay on screen = game ended
 TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
+PLAN_WAIT_SECS = 30  # if the loading screen was missed, pick the opening this far into the game
 
 
 class Voice:
@@ -123,8 +125,11 @@ class Coach:
         if self.args.debug:
             print(json.dumps(s))
 
-        self.my_civ = self.my_civ or s.get("my_civ")
-        self.enemy_civ = self.enemy_civ or s.get("enemy_civ")
+        # Only real civ names count (the model sometimes fills these from menus or guesses).
+        if not self.my_civ and knowledge.civ_code(s.get("my_civ")):
+            self.my_civ = s["my_civ"]
+        if not self.enemy_civ and knowledge.civ_code(s.get("enemy_civ")):
+            self.enemy_civ = s["enemy_civ"]
         self.check_plan()
 
         if not s.get("in_game"):
@@ -167,15 +172,27 @@ class Coach:
     def check_plan(self):
         if self.plan_key:
             return
-        if self.plan_future is None and self.my_civ:
-            self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS)
-        elif self.plan_future is not None and self.plan_future.done():
+        if self.plan_future is None:
+            # Wait for both civs (loading screen). If that was missed, go with what we have
+            # once the game is 30s in; with no civ at all, skip the pick silently.
+            late = self.in_game and self.last_t >= PLAN_WAIT_SECS
+            if self.my_civ and (self.enemy_civ or late):
+                self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS)
+            elif late and not self.my_civ:
+                self.plan_key = "feudal"  # benchmarks only; nothing announced
+                self.rules.plan = PLANS["feudal"]
+                print("No civs read; skipping the opening pick.")
+        elif self.plan_future.done():
             res = None
             try:
                 res = self.plan_future.result()
             except Exception as e:
                 print("plan error:", e)
-            key, reason = res or ("feudal", "fallback")
+            if not res:  # don't announce a made-up "fallback" opening
+                self.plan_key = "feudal"
+                self.rules.plan = PLANS["feudal"]
+                return
+            key, reason = res
             self.plan_key = key
             self.rules.plan = PLANS[key]
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
