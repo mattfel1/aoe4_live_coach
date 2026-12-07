@@ -24,6 +24,34 @@ NEED = {"house": 1, "idle": 2, "age": 1}  # float_* default 2
 COOLDOWN = {"age": 45, "house": 40}  # others use Rules.cooldown
 QUIET_START = 90  # no house/float nags in the scripted opening (game starts at 7/10 pop)
 PRIORITY = ["house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone"]
+IDLE_ONE_NEED = 4  # reads a single idle villager must persist (~16s) before alerting
+BACKOFF_MAX = 2  # cooldown doubles per repeat of a still-true alert, up to 4x
+
+
+def spend_advice(res: str, s: dict, age: int) -> str:
+    """What to do about a floating resource, from the villager split on the HUD.
+
+    The HUD shows villagers per resource but not buildings, so this is about where villagers
+    are and whether pop is maxed; production is the fallback answer."""
+    vils = {r: _int(s.get(f"vils_{r}")) or 0 for r in ("food", "wood", "gold", "stone")}
+    stock = {r: _int(s.get(r)) for r in ("food", "wood", "gold", "stone")}
+    total = sum(vils.values())
+    R = res.upper()
+    # Wood piling up while food income is thin and the food bank is empty: farm transition.
+    if (res == "wood" and age >= 2 and total and vils["food"] < 0.35 * total
+            and (stock["food"] or 0) < 400):
+        return "SPEND WOOD: BUILD FARMS, MOVE VILS TO FOOD"
+    # Many gatherers on the floating resource while another eco resource has few. (Judged by
+    # villagers, not stockpile: 0 food with 50 on food just means the food is being spent.)
+    if vils[res] >= 8 and total:
+        starved = [r for r in ("food", "wood", "gold") if r != res and vils[r] < 0.15 * total]
+        if starved:
+            to = min(starved, key=lambda r: vils[r])
+            return f"{R} BANKED: MOVE ~{max(3, vils[res] // 3)} {R} VILS TO {to.upper()}"
+    pop, cap = _int(s.get("pop")), _int(s.get("pop_cap"))
+    if pop is not None and cap is not None and cap >= 200 and pop >= cap - 5:
+        return f"MAXED POP: SPEND {R} ON UPGRADES"
+    return f"SPEND {R}: ADD PRODUCTION"
 
 
 @dataclass
@@ -66,6 +94,8 @@ class Rules:
     def reset(self):
         self.last_fired: dict[str, float] = {}
         self.streak: dict[str, int] = {}
+        self.repeats: dict[str, int] = {}  # times fired while the condition stayed true
+        self.idle_now = 0
 
     def check(self, s: dict, t: float) -> dict[str, str]:
         """Conditions that are true right now (before streak/cooldown filtering)."""
@@ -80,15 +110,16 @@ class Rules:
 
         # Idle villagers.
         idle = _int(s.get("idle_villagers")) or 0
+        self.idle_now = idle
         if idle > 0:
             found["idle"] = f"IDLE VILLAGER x{idle}"
 
-        # Floating resources (beyond what the next age-up needs).
+        # Floating resources (beyond what the next age-up needs), with a concrete fix.
         for res in ("food", "wood", "gold", "stone"):
             v = _int(s.get(res))
             limit = FLOAT_BASE.get(age, 800) + NEXT_AGE_COST.get(age, {}).get(res, 0)
             if t >= QUIET_START and v is not None and v > limit:
-                found[f"float_{res}"] = f"SPEND {res.upper()}"
+                found[f"float_{res}"] = spend_advice(res, s, age)
 
         # Behind the plan's age-up benchmark (unless a landmark is already going up).
         for target_age, by in sorted(self.plan.get("age_targets", {}).items()):
@@ -103,12 +134,18 @@ class Rules:
         for key in list(self.streak):
             if key not in found:
                 self.streak[key] = 0
+                self.repeats[key] = 0
         out = []
         for key, text in found.items():
             self.streak[key] = self.streak.get(key, 0) + 1
-            cd = COOLDOWN.get(key, self.cooldown)
-            if self.streak[key] >= NEED.get(key, 2) and t - self.last_fired.get(key, -1e9) >= cd:
+            need = NEED.get(key, 2)
+            if key == "idle" and self.idle_now == 1:
+                need = IDLE_ONE_NEED  # one idle villager is often just between tasks
+            # Same alert still true: back off (20s, 40s, 80s...) instead of nagging every 20s.
+            cd = COOLDOWN.get(key, self.cooldown) * 2 ** min(self.repeats.get(key, 0), BACKOFF_MAX)
+            if self.streak[key] >= need and t - self.last_fired.get(key, -1e9) >= cd:
                 self.last_fired[key] = t
+                self.repeats[key] = self.repeats.get(key, 0) + 1
                 out.append(Alert(key, text))
         out.sort(key=lambda a: PRIORITY.index(a.key) if a.key in PRIORITY else 99)
         return out

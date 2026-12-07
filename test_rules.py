@@ -22,8 +22,8 @@ def test_quiet_start():
 
 def test_house_and_idle_streak():
     r = Rules(PLANS["fc"])
-    assert keys(r.update(st(pop=8, pop_cap=10, idle_villagers=1), 100)) == ["house"]
-    assert "idle" in keys(r.update(st(pop=6, idle_villagers=1), 104))  # needs 2 reads
+    assert keys(r.update(st(pop=8, pop_cap=10, idle_villagers=2), 100)) == ["house"]
+    assert "idle" in keys(r.update(st(pop=6, idle_villagers=2), 104))  # needs 2 reads
     assert keys(r.update(st(pop=195, pop_cap=200), 108)) == []  # max pop
 
 
@@ -35,6 +35,40 @@ def test_float_ignores_age_up_savings():
     for t in (108, 112):
         a = r.update(st(wood=900), t)
     assert keys(a) == ["float_wood"]
+
+
+def advice(**kw):
+    from rules import spend_advice
+    return spend_advice(kw.pop("res"), st(**kw), kw.get("age", 3))
+
+
+def test_spend_advice():
+    # Matt's examples: 2k wood, 20 on wood. 50 on food + 0 food = food is being spent, no farms.
+    a = advice(res="wood", wood=2000, food=0, vils_food=50, vils_wood=20, vils_gold=15, age=3)
+    assert "FARMS" not in a and "PRODUCTION" in a, a
+    # ...but only 5 on food = farm transition.
+    a = advice(res="wood", wood=2000, food=0, vils_food=5, vils_wood=20, vils_gold=15, age=3)
+    assert "FARMS" in a, a
+    # Game 2, 23:01: 1785 wood, 28 on wood, nobody on gold.
+    a = advice(res="wood", wood=1785, food=455, vils_food=34, vils_wood=28, vils_gold=0, age=3)
+    assert a == "WOOD BANKED: MOVE ~9 WOOD VILS TO GOLD", a
+    # Game 2, 33:00: 3843 food at 200/200, 46 on food, 7 on wood.
+    a = advice(res="food", food=3843, wood=187, vils_food=46, vils_wood=7, vils_gold=34,
+               pop=200, pop_cap=200, age=4)
+    assert a == "FOOD BANKED: MOVE ~15 FOOD VILS TO WOOD", a
+    # Balanced eco at max pop: upgrades.
+    a = advice(res="food", food=3000, vils_food=40, vils_wood=25, vils_gold=30, pop=198,
+               pop_cap=200, age=4)
+    assert "UPGRADES" in a, a
+
+
+def test_backoff_and_single_idle():
+    r = Rules(PLANS["fc"])
+    fired = [t for t in range(100, 400, 4) if "float_wood" in keys(r.update(st(wood=5000), t))]
+    assert fired == [104, 144, 224, 304, 384], fired  # then 40s, 80s, capped at 80s
+    r = Rules(PLANS["fc"])
+    one = [t for t in range(100, 120, 4) if r.update(st(idle_villagers=1), t)]
+    assert one == [112], one  # needs 4 reads for a single idle villager
 
 
 def test_age_benchmark():
