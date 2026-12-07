@@ -2,6 +2,18 @@
 
 Watches your screen while you play Age of Empires IV, flashes an overlay when you need to act, and gives short strategy tips.
 
+## TL;DR
+
+Once installed ([Getting started](#getting-started-windows)), open a terminal in this folder before you queue:
+
+```
+python coach.py            # 1v1 (team games in ranked/QM are detected automatically)
+python coach.py --team     # team game vs AI or in a custom lobby: macro alerts only
+python coach.py --voice    # also read alerts out loud
+```
+
+Press **Ctrl+C** when you're done playing. Missed the post-game review? Run `python review.py`.
+
 ```
 screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> local rules ──> flashing overlay (+ optional voice)
                                        └──> every ~90 s (from 3:00): strategy tip from screenshot + recent history
