@@ -15,6 +15,8 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
 
 **Openings** (`plans.py`): `feudal` (feudal aggression), `fc` (fast castle), `2tc`, or `auto`. With `auto`, the model reads both civs off the loading screen and picks one. The benchmark timings are rough defaults, so tune them to your own builds.
 
+**Team games**: detected from aoe4world (ranked/quick match), or forced with `--team`. The coach runs macro alerts only (house, idle, spend): no opening pick, no AGE UP benchmark, no strategy tips.
+
 **Knowledge** (`knowledge/`): the opening pick and tips get a counter cheat sheet plus a strategy triangle (`counters.md`, hand-written, edit freely) and both civs' real units by age (`civs.json`, generated from aoe4world's game data by `python -I tools/build_knowledge.py`; rerun after a patch). The model is told to make no civ claims beyond these facts.
 
 **Post-game review** (`review.py`): when a game ends the coach waits for aoe4world's game summary (a minute or two) and prints a breakdown: age-ups vs the opponent, villager production gaps, banked resources with what to do about them, idle villagers, and both armies checked against the counter data, plus the model's "3 things to fix" (given only those numbers). Saved as `review_<game>.md` in the game's `logs/` folder. Run it yourself with `python review.py` (last game) or `python review.py --game <id>`. Needs `COACH_PROFILE_ID`; only ranked/quick match games have aoe4world summaries.

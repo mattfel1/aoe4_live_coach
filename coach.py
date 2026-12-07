@@ -83,6 +83,7 @@ class Coach:
         self.api_future = None
         self.api_next = 0.0
         self.api_game: dict | None = None
+        self.team = self.args.team  # team game: macro alerts only
 
     # ---- output helpers
     def say(self, text):
@@ -223,6 +224,7 @@ class Coach:
                 self.my_civ = g["me"]
                 es = g["enemies"]
                 self.enemy_civ = es[0] if len(es) == 1 else (" + ".join(es) or None)
+                self.team = self.team or bool(g["allies"])
                 allies = f" (allies: {', '.join(g['allies'])})" if g["allies"] else ""
                 print(f"aoe4world: {g['kind']} {self.my_civ} vs {self.enemy_civ}{allies}")
         if self.api_future is None and time.time() >= self.api_next:
@@ -230,6 +232,12 @@ class Coach:
             self.api_future = self.api_pool.submit(aoe4world.current_game, PROFILE_ID)
 
     def check_plan(self):
+        if self.team:  # openings, benchmarks and matchup tips are 1v1 ideas
+            if self.plan_key != "macro":
+                self.plan_key, self.plan_future = "macro", None
+                self.rules.plan = {}  # no AGE UP benchmark
+                self.post("plan", "Team game: macro alerts only")
+            return
         if self.plan_key:
             return
         if self.plan_future is None:
@@ -262,7 +270,7 @@ class Coach:
             self.say(msg)
 
     def check_tip(self, jpeg, t):
-        if not self.args.tip_every or t < TIPS_FROM:
+        if self.team or not self.args.tip_every or t < TIPS_FROM:
             return
         f = self.tip_future
         if f is not None and f.done():
@@ -302,6 +310,8 @@ def main():
     ap.add_argument("--civ", default=os.environ.get("COACH_CIV") or None,
                     help="your civ (default: COACH_CIV in .env, else read from the loading screen)")
     ap.add_argument("--vs", help="opponent civ")
+    ap.add_argument("--team", action="store_true",
+                    help="macro alerts only (automatic for ranked/quick match team games)")
     ap.add_argument("--interval", type=float, default=4.0, help="seconds between screenshots")
     ap.add_argument("--tip-every", type=float, default=90.0, help="game seconds between strategy tips, 0=off")
     ap.add_argument("--monitor", type=int, default=1)
