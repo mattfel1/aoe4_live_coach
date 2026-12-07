@@ -16,6 +16,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import aoe4world
 import capture
 import knowledge
 import samba
@@ -25,6 +26,9 @@ from rules import Rules, fmt, parse_clock
 GAME_OVER_SECS = 45  # this long without gameplay on screen = game ended
 TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
 PLAN_WAIT_SECS = 30  # if the loading screen was missed, pick the opening this far into the game
+API_POLL_SECS = 15  # how often to ask aoe4world for the ongoing game while waiting for one
+# aoe4world profile id (the number in aoe4world.com/players/<id>-Name). .env is loaded by samba.
+PROFILE_ID = os.environ.get("COACH_PROFILE_ID", "").strip() or None
 
 
 class Voice:
@@ -56,6 +60,8 @@ class Coach:
     def __init__(self, args, ui: queue.Queue, voice: Voice | None):
         self.args, self.ui, self.voice = args, ui, voice
         self.pool = ThreadPoolExecutor(2)
+        self.api_pool = ThreadPoolExecutor(1)
+        self.done_games: set = set()  # aoe4world game ids already coached (API can lag the end)
         self.reset()
 
     def reset(self):
@@ -72,6 +78,9 @@ class Coach:
         self.log = None
         self.plan_msg: str | None = None
         self.age: int | None = None
+        self.api_future = None
+        self.api_next = 0.0
+        self.api_game: dict | None = None
 
     # ---- output helpers
     def say(self, text):
@@ -102,6 +111,8 @@ class Coach:
 
     def end_game(self):
         print("Game over, resetting.")
+        if self.api_game:
+            self.done_games.add(self.api_game["game_id"])
         if self.log:
             self.log.close()
         self.post("tip", "")
@@ -125,11 +136,14 @@ class Coach:
         if self.args.debug:
             print(json.dumps(s))
 
-        # Only real civ names count (the model sometimes fills these from menus or guesses).
-        if not self.my_civ and knowledge.civ_code(s.get("my_civ")):
-            self.my_civ = s["my_civ"]
-        if not self.enemy_civ and knowledge.civ_code(s.get("enemy_civ")):
-            self.enemy_civ = s["enemy_civ"]
+        self.poll_api()
+        # Screen-read civs are a fallback: with a profile id, only once aoe4world has had 30
+        # game seconds to show the game. Only real civ names count (the model misreads/guesses).
+        if not PROFILE_ID or (self.in_game and self.last_t >= PLAN_WAIT_SECS and not self.api_game):
+            if not self.my_civ and knowledge.civ_code(s.get("my_civ")):
+                self.my_civ = s["my_civ"]
+            if not self.enemy_civ and knowledge.civ_code(s.get("enemy_civ")):
+                self.enemy_civ = s["enemy_civ"]
         self.check_plan()
 
         if not s.get("in_game"):
@@ -168,6 +182,29 @@ class Coach:
             self.say(alerts[0].text.lower())
 
         self.check_tip(jpeg, t)
+
+    def poll_api(self):
+        """Ask aoe4world (every API_POLL_SECS, in the background) for the ongoing game's civs."""
+        if not PROFILE_ID or self.api_game:
+            return
+        f = self.api_future
+        if f is not None and f.done():
+            self.api_future = None
+            try:
+                g = f.result()
+            except Exception as e:
+                print("aoe4world:", e)
+                g = None
+            if g and g["game_id"] not in self.done_games:
+                self.api_game = g
+                self.my_civ = g["me"]
+                es = g["enemies"]
+                self.enemy_civ = es[0] if len(es) == 1 else (" + ".join(es) or None)
+                allies = f" (allies: {', '.join(g['allies'])})" if g["allies"] else ""
+                print(f"aoe4world: {g['kind']} {self.my_civ} vs {self.enemy_civ}{allies}")
+        if self.api_future is None and time.time() >= self.api_next:
+            self.api_next = time.time() + API_POLL_SECS
+            self.api_future = self.api_pool.submit(aoe4world.current_game, PROFILE_ID)
 
     def check_plan(self):
         if self.plan_key:
