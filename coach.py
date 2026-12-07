@@ -19,6 +19,7 @@ from pathlib import Path
 import aoe4world
 import capture
 import knowledge
+import review
 import samba
 from plans import PLANS
 from rules import Rules, fmt, parse_clock
@@ -27,6 +28,7 @@ GAME_OVER_SECS = 45  # this long without gameplay on screen = game ended
 TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
 PLAN_WAIT_SECS = 30  # if the loading screen was missed, pick the opening this far into the game
 API_POLL_SECS = 15  # how often to ask aoe4world for the ongoing game while waiting for one
+REVIEW_WAIT_SECS = 300  # how long to wait for aoe4world's post-game summary
 # aoe4world profile id (the number in aoe4world.com/players/<id>-Name). .env is loaded by samba.
 PROFILE_ID = os.environ.get("COACH_PROFILE_ID", "").strip() or None
 
@@ -115,8 +117,29 @@ class Coach:
             self.done_games.add(self.api_game["game_id"])
         if self.log:
             self.log.close()
+            if PROFILE_ID and not self.args.no_review:
+                self.start_review()
         self.post("tip", "")
         self.reset()
+
+    def start_review(self):
+        """Post-game breakdown in the background: aoe4world needs a minute or two to publish
+        the game summary, so review.run waits for it (up to REVIEW_WAIT_SECS)."""
+        gid = self.api_game["game_id"] if self.api_game else None
+        dirs = [self.log_dir]
+
+        def job():
+            try:
+                if gid is None:  # no live lookup this game: use the last game if it's this one
+                    time.sleep(60)
+                path = review.run(PROFILE_ID, gid, dirs, wait=REVIEW_WAIT_SECS)
+                if path:
+                    self.post("tip", "Post-game review is in the terminal")
+            except Exception as e:
+                print("review failed:", e, "(rerun with: python review.py)")
+
+        print("Post-game review coming in a minute or two (or run: python review.py)")
+        threading.Thread(target=job, daemon=True).start()
 
     # ---- main loop
     def run(self):
@@ -272,6 +295,8 @@ def _dpi_aware():
 
 def main():
     _dpi_aware()
+    if hasattr(sys.stdout, "reconfigure"):  # odd characters in names/maps must not crash prints
+        sys.stdout.reconfigure(errors="replace")
     ap = argparse.ArgumentParser(description="AoE4 live coach")
     ap.add_argument("--plan", choices=[*PLANS, "auto"], default="auto")
     ap.add_argument("--civ", default=os.environ.get("COACH_CIV") or None,
@@ -284,6 +309,7 @@ def main():
     ap.add_argument("--no-overlay", action="store_true", help="console only")
     ap.add_argument("--save-frames", action="store_true", help="save every screenshot to logs/")
     ap.add_argument("--debug", action="store_true", help="print every HUD read")
+    ap.add_argument("--no-review", action="store_true", help="no automatic post-game review")
     ap.add_argument("--image", help="test mode: read one screenshot file, print, exit")
     args = ap.parse_args()
 

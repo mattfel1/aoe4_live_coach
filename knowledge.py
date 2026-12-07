@@ -86,19 +86,32 @@ def _targets(bonus: str) -> list[set[str]]:
     return [_words(t) for t in tgt.split("/") if t.strip() and "animal" not in t]
 
 
+def beats(attacker: dict, target: dict) -> bool:
+    """attacker has bonus damage against target's class (units as in civs.json)."""
+    tcls = _words(target["class"])
+    return any(t and t <= tcls for b in attacker["bonus"] for t in _targets(b))
+
+
+def units(civ: str | None) -> list[dict]:
+    return _CIVS.get(civ_code(civ), [])
+
+
+def unit_by_pbgid(civ: str | None) -> dict[int, dict]:
+    """Game id -> unit, for one civ (to read aoe4world game summaries)."""
+    return {p: u for u in units(civ) for p in u.get("pbgids", [])}
+
+
 def counter_table(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -> str | None:
     """For each enemy unit: the player's units with bonus damage against its class, and when
     they unlock. Computed from game data so the model doesn't have to reason it out."""
-    mine, theirs = _CIVS.get(civ_code(my_civ)), _CIVS.get(civ_code(enemy_civ))
+    mine, theirs = units(my_civ), units(enemy_civ)
     if not mine or not theirs:
         return None
     lines = []
     for e in theirs:
         if e["age"] > max_age or "Religious" in e["class"]:
             continue
-        ecls = _words(e["class"])
-        hits = [f"{u['name']} ({AGES[u['age']]})" for u in mine
-                if u["age"] <= max_age and any(t and t <= ecls for b in u["bonus"] for t in _targets(b))]
+        hits = [f"{u['name']} ({AGES[u['age']]})" for u in mine if u["age"] <= max_age and beats(u, e)]
         answer = ", ".join(hits) if hits else "none with bonus damage; see counter rules"
         lines.append(f"- {e['name']} [{e['class']}], from {AGES[e['age']]}: {answer}")
     return "\n".join(lines)

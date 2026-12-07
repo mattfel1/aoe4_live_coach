@@ -4,13 +4,18 @@
  "civs": {
   "ab": [
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 1,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108168
+    ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -18,9 +23,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     199736,
+     199738,
+     199740,
+     199742
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -28,9 +40,15 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     199706,
+     199707,
+     199708
     ]
    },
    {
+    "id": "camel-archer",
     "name": "Camel Archer",
     "age": 2,
     "class": "Light Ranged Cavalry, Camel",
@@ -38,9 +56,15 @@
     "bonus": [
      "+11 vs light melee infantry",
      "+11 vs light gunpowder infantry"
+    ],
+    "pbgids": [
+     199999,
+     200000,
+     200001
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -48,9 +72,15 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     199715,
+     199716,
+     199717
     ]
    },
    {
+    "id": "camel-rider",
     "name": "Camel Rider",
     "age": 3,
     "class": "Light Melee Cavalry, Camel",
@@ -58,64 +88,100 @@
     "bonus": [
      "+14 vs cavalry",
      "+10 vs siege"
+    ],
+    "pbgids": [
+     200051,
+     200052
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     199745
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     199711,
+     199712
     ]
    },
    {
+    "id": "ghulam",
     "name": "Ghulam",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     199721,
+     199722
+    ]
    },
    {
+    "id": "imam",
     "name": "Imam",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     200107
+    ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     199719,
+     199720
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     199723
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     199743
     ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -123,27 +189,39 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     199713
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     199714
+    ]
    }
   ],
   "ay": [
    {
+    "id": "bedouin-swordsman",
     "name": "Bedouin Swordsman",
     "age": 1,
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [
      "+3 vs melee"
+    ],
+    "pbgids": [
+     2146044
     ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -151,9 +229,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     2191193,
+     5864359,
+     6832042,
+     8681000
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -161,41 +246,65 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     3600109,
+     4326724,
+     4667268
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2145221
+    ]
    },
    {
+    "id": "bedouin-skirmisher",
     "name": "Bedouin Skirmisher",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+8 vs infantry light"
+    ],
+    "pbgids": [
+     2146020
     ]
    },
    {
+    "id": "dervish",
     "name": "Dervish",
     "age": 2,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2528652
+    ]
    },
    {
+    "id": "desert-raider",
     "name": "Desert Raider",
     "age": 2,
     "class": "Light Ranged and Melee Camel",
     "unique": true,
     "bonus": [
      "+13 vs cavalry"
+    ],
+    "pbgids": [
+     6946920,
+     7844054,
+     8731241
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -203,64 +312,101 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     3677103,
+     4128483,
+     5340402
     ]
    },
    {
+    "id": "camel-lancer",
     "name": "Camel Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3260271,
+     8987181
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3961697
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     3802575,
+     7892137
     ]
    },
    {
+    "id": "ghulam",
     "name": "Ghulam",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3255471,
+     7313360
+    ]
    },
    {
+    "id": "manjaniq",
     "name": "Manjaniq",
     "age": 3,
     "class": "Siege",
     "unique": true,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     2890619
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2539420
     ]
    },
    {
+    "id": "tower-of-the-sultan",
     "name": "Tower of the Sultan",
     "age": 3,
     "class": "Siege",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2141356
+    ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -268,18 +414,26 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     3302284
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3891093
+    ]
    }
   ],
   "by": [
    {
+    "id": "limitanei",
     "name": "Limitanei",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -287,9 +441,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     4820556,
+     5995641,
+     6911610,
+     8162420
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -297,9 +458,15 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     4097251,
+     4797287,
+     5669457
     ]
    },
    {
+    "id": "camel-archer",
     "name": "Camel Archer",
     "age": 2,
     "class": "Light Ranged Cavalry, Camel",
@@ -307,18 +474,30 @@
     "bonus": [
      "+11 vs light melee infantry",
      "+11 vs light gunpowder infantry"
+    ],
+    "pbgids": [
+     2104155,
+     2104156,
+     2104157
     ]
    },
    {
+    "id": "desert-raider",
     "name": "Desert Raider",
     "age": 2,
     "class": "Light Ranged and Melee Camel",
     "unique": false,
     "bonus": [
      "+13 vs cavalry"
+    ],
+    "pbgids": [
+     2136950,
+     2136951,
+     2136952
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -326,25 +505,43 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     2986328,
+     3096230,
+     7576265
     ]
    },
    {
+    "id": "javelin-thrower",
     "name": "Javelin Thrower",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+4 vs ranged"
+    ],
+    "pbgids": [
+     2104194,
+     2104195,
+     2104196
     ]
    },
    {
+    "id": "keshik",
     "name": "Keshik",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2136775,
+     2136776,
+     2136777
+    ]
    },
    {
+    "id": "longbowman",
     "name": "Longbowman",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -352,39 +549,67 @@
     "bonus": [
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
+    ],
+    "pbgids": [
+     2104168,
+     2104169,
+     2104170
     ]
    },
    {
+    "id": "mangudai",
     "name": "Mangudai",
     "age": 2,
     "class": "Light Ranged Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104176,
+     2104177,
+     2104178
+    ]
    },
    {
+    "id": "musofadi-warrior",
     "name": "Musofadi Warrior",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2104190,
+     2104191,
+     2104192
     ]
    },
    {
+    "id": "royal-knight",
     "name": "Royal Knight",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104171,
+     2104172,
+     2104173
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8185573
+    ]
    },
    {
+    "id": "sipahi",
     "name": "Sipahi",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -392,25 +617,42 @@
     "bonus": [
      "+12 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     2136769,
+     2136770,
+     2136771
     ]
    },
    {
+    "id": "zhuge-nu",
     "name": "Zhuge Nu",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104165,
+     2104166,
+     2104167
+    ]
    },
    {
+    "id": "arbaletrier",
     "name": "Arbalétrier",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2121101,
+     2121102
     ]
    },
    {
+    "id": "camel-rider",
     "name": "Camel Rider",
     "age": 3,
     "class": "Light Melee Cavalry, Camel",
@@ -418,101 +660,160 @@
     "bonus": [
      "+14 vs cavalry",
      "+10 vs siege"
+    ],
+    "pbgids": [
+     2104158,
+     2104159
     ]
    },
    {
+    "id": "cataphract",
     "name": "Cataphract",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5598691,
+     6027069
+    ]
    },
    {
+    "id": "cheirosiphon",
     "name": "Cheirosiphon",
     "age": 3,
     "class": "Siege",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2140764
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2190555
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     4075376,
+     7735570
     ]
    },
    {
+    "id": "ghulam",
     "name": "Ghulam",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2136963,
+     2136964
+    ]
    },
    {
+    "id": "horse-archer",
     "name": "Horse Archer",
     "age": 3,
     "class": "Light Ranged Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2136965,
+     2136966
+    ]
    },
    {
+    "id": "landsknecht",
     "name": "Landsknecht",
     "age": 3,
     "class": "Light Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104174,
+     2104175
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     3602537
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6782850
+    ]
    },
    {
+    "id": "nest-of-bees",
     "name": "Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     2124175
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2129716
     ]
    },
    {
+    "id": "varangian-guard",
     "name": "Varangian Guard",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7621527,
+     8390959
+    ]
    },
    {
+    "id": "war-elephant",
     "name": "War Elephant",
     "age": 3,
     "class": "Heavy Melee Cavalry, Elephant",
@@ -520,9 +821,13 @@
     "bonus": [
      "+40 vs cavalry",
      "+6 vs war elephant"
+    ],
+    "pbgids": [
+     2104183
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -530,9 +835,13 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     8552218
     ]
    },
    {
+    "id": "cannon",
     "name": "Cannon",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -540,48 +849,72 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     2138874
     ]
    },
    {
+    "id": "grenadier",
     "name": "Grenadier",
     "age": 4,
     "class": "Light Ranged Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104164
+    ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7157228
+    ]
    },
    {
+    "id": "huihui-pao",
     "name": "Huihui Pao",
     "age": 4,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2138873
+    ]
    },
    {
+    "id": "streltsy",
     "name": "Streltsy",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104181
+    ]
    },
    {
+    "id": "tower-elephant",
     "name": "Tower Elephant",
     "age": 4,
     "class": "Ranged Cavalry, Elephant",
     "unique": false,
     "bonus": [
      "+12 vs heavy"
+    ],
+    "pbgids": [
+     2104184
     ]
    }
   ],
   "ch": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -589,9 +922,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     143708,
+     143710,
+     143712,
+     143714
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -599,16 +939,26 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     137526,
+     137553,
+     137554
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108169
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -616,119 +966,187 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     137564,
+     137565,
+     137567
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137529
+    ]
    },
    {
+    "id": "zhuge-nu",
     "name": "Zhuge Nu",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166629,
+     166630,
+     166631
+    ]
    },
    {
+    "id": "clocktower-battering-ram",
     "name": "Clocktower Battering Ram",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2120982
+    ]
    },
    {
+    "id": "clocktower-counterweight-trebuchet",
     "name": "Clocktower Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2034340
+    ]
    },
    {
+    "id": "clocktower-nest-of-bees",
     "name": "Clocktower Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     206827
     ]
    },
    {
+    "id": "clocktower-springald",
     "name": "Clocktower Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     206828
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137549
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     137560,
+     137561
     ]
    },
    {
+    "id": "fire-lancer",
     "name": "Fire Lancer",
     "age": 3,
     "class": "Light Melee Cavalry",
     "unique": true,
     "bonus": [
      "+20 vs siege"
+    ],
+    "pbgids": [
+     156312,
+     156313
     ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137568,
+     137569
+    ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     142042
+    ]
    },
    {
+    "id": "nest-of-bees",
     "name": "Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     166611
     ]
    },
    {
+    "id": "palace-guard",
     "name": "Palace Guard",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137570,
+     137574
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     142047
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -736,9 +1154,13 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     137559
     ]
    },
    {
+    "id": "clocktower-bombard",
     "name": "Clocktower Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -746,25 +1168,37 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     206825
     ]
    },
    {
+    "id": "grenadier",
     "name": "Grenadier",
     "age": 4,
     "class": "Ranged Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     156416
+    ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137562
+    ]
    }
   ],
   "de": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -772,9 +1206,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     136069,
+     136071,
+     136073,
+     136075
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -782,16 +1223,26 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     136040,
+     136041,
+     136042
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108177
+    ]
    },
    {
+    "id": "ghazi-raider",
     "name": "Ghazi Raider",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -800,87 +1251,136 @@
      "+12 vs ranged",
      "+2 vs heavy",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     136047,
+     136048,
+     136049
     ]
    },
    {
+    "id": "scholar",
     "name": "Scholar",
     "age": 2,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136056
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     135953
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136168
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     136044,
+     136045
     ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136050,
+     136051
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136052,
+     136053
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     136054
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     136061
     ]
    },
    {
+    "id": "sultans-elite-tower-elephant",
     "name": "Sultan's Elite Tower Elephant",
     "age": 3,
     "class": "Ranged Cavalry, Elephant",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104689
+    ]
    },
    {
+    "id": "tower-elephant",
     "name": "Tower Elephant",
     "age": 3,
     "class": "Ranged Cavalry, Elephant",
     "unique": true,
     "bonus": [
      "+12 vs heavy"
+    ],
+    "pbgids": [
+     136091
     ]
    },
    {
+    "id": "war-elephant",
     "name": "War Elephant",
     "age": 3,
     "class": "Heavy Melee Cavalry, Elephant",
@@ -888,9 +1388,13 @@
     "bonus": [
      "+40 vs cavalry",
      "+6 vs war elephant"
+    ],
+    "pbgids": [
+     136090
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -898,32 +1402,51 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     136043
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136046
+    ]
    }
   ],
   "en": [
    {
+    "id": "man-at-arms",
     "name": "Vanguard Man-at-Arms",
     "age": 1,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166403,
+     166404,
+     166405,
+     166406
+    ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108170
+    ]
    },
    {
+    "id": "spearman",
     "name": "Hardened Spearman",
     "age": 2,
     "class": "Light Melee Infantry",
@@ -931,9 +1454,15 @@
     "bonus": [
      "+20 vs cavalry",
      "+4 vs war elephant"
+    ],
+    "pbgids": [
+     166417,
+     166419,
+     166421
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -941,16 +1470,26 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     166398,
+     166399,
+     166400
     ]
    },
    {
+    "id": "king",
     "name": "King",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104832
+    ]
    },
    {
+    "id": "longbowman",
     "name": "Longbowman",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -958,64 +1497,100 @@
     "bonus": [
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
+    ],
+    "pbgids": [
+     166389,
+     166390,
+     166391
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     128524
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166423
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     166394,
+     166395
     ]
    },
    {
+    "id": "knight",
     "name": "Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166401,
+     166402
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     166407
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166408
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     166411
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1023,32 +1598,48 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     166392
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166397
+    ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     166410
+    ]
    },
    {
+    "id": "wynguard-footman",
     "name": "Wynguard Footman",
     "age": 4,
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [
      "+5 vs cavalry"
+    ],
+    "pbgids": [
+     2122350
     ]
    },
    {
+    "id": "wynguard-ranger",
     "name": "Wynguard Ranger",
     "age": 4,
     "class": "Light Ranged Infantry",
@@ -1056,11 +1647,15 @@
     "bonus": [
      "+12 vs light melee infantry",
      "+12 vs light gunpowder"
+    ],
+    "pbgids": [
+     2122538
     ]
    }
   ],
   "fr": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1068,9 +1663,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     132299,
+     132301,
+     132303,
+     132305
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1078,16 +1680,26 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     132269,
+     132270,
+     132271
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108171
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -1095,62 +1707,100 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     132276,
+     132277,
+     132278
     ]
    },
    {
+    "id": "royal-knight",
     "name": "Royal Knight",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132279,
+     132280,
+     133147
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132290
+    ]
    },
    {
+    "id": "arbaletrier",
     "name": "Arbalétrier",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     132231,
+     132273
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132307
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132282,
+     132283
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     132284
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132286
+    ]
    },
    {
+    "id": "royal-cannon",
     "name": "Royal Cannon",
     "age": 3,
     "class": "Siege, Gunpowder",
@@ -1158,25 +1808,37 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     1907351
     ]
    },
    {
+    "id": "royal-ribauldequin",
     "name": "Royal Ribauldequin",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     1905982
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     132292
     ]
    },
    {
+    "id": "cannon",
     "name": "Cannon",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1184,25 +1846,37 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     165175
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132274
+    ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132291
+    ]
    }
   ],
   "gol": [
    {
+    "id": "horseman",
     "name": "Early Horseman",
     "age": 1,
     "class": "Light Melee Cavalry",
@@ -1210,9 +1884,16 @@
     "bonus": [
      "+8 vs ranged",
      "+8 vs siege"
+    ],
+    "pbgids": [
+     5167713,
+     6017151,
+     6111940,
+     6285016
     ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1220,9 +1901,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     2272343,
+     4618916,
+     7478510,
+     8136891
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1230,115 +1918,187 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     2319209,
+     5053861,
+     6289546
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6684475
+    ]
    },
    {
+    "id": "batu-khan",
     "name": "Batu Khan",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5069738,
+     6151739,
+     7207297
+    ]
    },
    {
+    "id": "keshik",
     "name": "Keshik",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9002143,
+     9002144,
+     9002145
+    ]
    },
    {
+    "id": "kharash",
     "name": "Kharash",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9002140
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8432239
+    ]
    },
    {
+    "id": "torguud",
     "name": "Torguud",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001189,
+     9001190,
+     9001191
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2233442,
+     5730234
     ]
    },
    {
+    "id": "kipchak-archer",
     "name": "Kipchak Archer",
     "age": 3,
     "class": "Light Ranged Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9004775,
+     9004776
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3443807,
+     5174785
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     5117293
     ]
    },
    {
+    "id": "rus-tribute",
     "name": "Rus Tribute",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [
      "+3 vs cavalry"
+    ],
+    "pbgids": [
+     9004747,
+     9004749
     ]
    },
    {
+    "id": "shaman",
     "name": "Shaman",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8610159
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2574905
     ]
    },
    {
+    "id": "traction-trebuchet",
     "name": "Traction Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6195268
+    ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1346,18 +2106,26 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     7965830
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2824028
+    ]
    }
   ],
   "hl": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1365,16 +2133,27 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     5000076,
+     5000077,
+     5000078,
+     5000079
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000111
+    ]
    },
    {
+    "id": "hobelar",
     "name": "Hobelar",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -1382,23 +2161,37 @@
     "bonus": [
      "+7 vs ranged",
      "+7 vs siege"
+    ],
+    "pbgids": [
+     5000087,
+     5000088,
+     5000089
     ]
    },
    {
+    "id": "lord-of-lancaster",
     "name": "Lord of Lancaster",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000070
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     128524
+    ]
    },
    {
+    "id": "yeoman",
     "name": "Yeoman",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1406,78 +2199,125 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     500060,
+     5000059,
+     5000061
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000107
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     500064,
+     5000065
     ]
    },
    {
+    "id": "earls-guard",
     "name": "Earl's Guard",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000080,
+     5000081
+    ]
    },
    {
+    "id": "handcannoneer",
     "name": "Early Handcannoneer",
     "age": 3,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000067,
+     9001958
+    ]
    },
    {
+    "id": "knight",
     "name": "Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000092,
+     5000093
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     5000113
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000097
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     5000115
     ]
    },
    {
+    "id": "demilancer",
     "name": "Veteran Demilancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000283,
+     5000284
+    ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1485,25 +2325,37 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     5000108
     ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5000109
+    ]
    }
   ],
   "hr": [
    {
+    "id": "prelate",
     "name": "Prelate",
     "age": 1,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136918
+    ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1511,9 +2363,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     134743,
+     134745,
+     134747,
+     134749
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1521,25 +2380,41 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     134713,
+     134714,
+     134715
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108172
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Early Man-at-Arms",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [
      "+6 vs heavy"
+    ],
+    "pbgids": [
+     134727,
+     134728,
+     168040
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -1547,71 +2422,112 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     134721,
+     134722,
+     134724
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     134700
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     134751
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     134717,
+     134719
     ]
    },
    {
+    "id": "knight",
     "name": "Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     134725,
+     134726
+    ]
    },
    {
+    "id": "landsknecht",
     "name": "Landsknecht",
     "age": 3,
     "class": "Light Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     136941,
+     168401
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     134729
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     134735
     ]
    },
    {
+    "id": "black-rider",
     "name": "Black Rider",
     "age": 4,
     "class": "Heavy Ranged Gunpowder Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9002002
+    ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1619,27 +2535,42 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     165170
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     134720
+    ]
    }
   ],
   "ja": [
    {
+    "id": "samurai",
     "name": "Samurai",
     "age": 1,
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [
      "+4 vs infantry"
+    ],
+    "pbgids": [
+     2121967,
+     2121968,
+     2124176,
+     2124177
     ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1647,16 +2578,27 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     3688536,
+     4830033,
+     6201479,
+     6816972
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2140594
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -1664,46 +2606,74 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     2314729,
+     2691843,
+     6769486
     ]
    },
    {
+    "id": "katana-bannerman",
     "name": "Katana Bannerman",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2143512
+    ]
    },
    {
+    "id": "onna-bugeisha",
     "name": "Onna-Bugeisha",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2127199,
+     2127200,
+     2127201
+    ]
    },
    {
+    "id": "shinobi",
     "name": "Shinobi",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [
      "+5 vs melee"
+    ],
+    "pbgids": [
+     2151449
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5450004
+    ]
    },
    {
+    "id": "uma-bannerman",
     "name": "Uma Bannerman",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2127064
+    ]
    },
    {
+    "id": "yumi-ashigaru",
     "name": "Yumi Ashigaru",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1711,9 +2681,15 @@
     "bonus": [
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
+    ],
+    "pbgids": [
+     3427645,
+     7635493,
+     8329353
     ]
    },
    {
+    "id": "yumi-bannerman",
     "name": "Yumi Bannerman",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1721,64 +2697,98 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     2127061
     ]
    },
    {
+    "id": "buddhist-monk",
     "name": "Buddhist Monk",
     "age": 3,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6891673
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3600511
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     8461993
     ]
    },
    {
+    "id": "mounted-samurai",
     "name": "Mounted Samurai",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4489795,
+     6119866
+    ]
    },
    {
+    "id": "onna-musha",
     "name": "Onna-Musha",
     "age": 3,
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [
      "+9 vs heavy"
+    ],
+    "pbgids": [
+     2121972,
+     2121980
     ]
    },
    {
+    "id": "shinto-priest",
     "name": "Shinto Priest",
     "age": 3,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2124341
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     4856887
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1786,32 +2796,48 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     7319578
     ]
    },
    {
+    "id": "handcannon-ashigaru",
     "name": "Handcannon Ashigaru",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4137773
+    ]
    },
    {
+    "id": "ozutsu",
     "name": "Ozutsu",
     "age": 4,
     "class": "Heavy Ranged Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2124339
+    ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2143534
+    ]
    }
   ],
   "je": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -1819,9 +2845,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     3058724,
+     3508858,
+     4774695,
+     7226937
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -1829,16 +2862,26 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     4220886,
+     7079577,
+     7276370
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2145246
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -1846,9 +2889,15 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     5028115,
+     5400180,
+     8137971
     ]
    },
    {
+    "id": "jeanne-darc-hunter",
     "name": "Jeanne d'Arc - Hunter",
     "age": 2,
     "class": "Light Ranged Infantry, Hero",
@@ -1858,57 +2907,88 @@
      "+14 vs animal huntable",
      "+14 vs gaia",
      "+11 vs heavy"
+    ],
+    "pbgids": [
+     2136265
     ]
    },
    {
+    "id": "jeanne-darc-woman-at-arms",
     "name": "Jeanne d'Arc - Woman-at-Arms",
     "age": 2,
     "class": "Heavy Melee Infantry, Hero",
     "unique": true,
     "bonus": [
      "+10 vs animal huntable"
+    ],
+    "pbgids": [
+     2136262
     ]
    },
    {
+    "id": "royal-knight",
     "name": "Royal Knight",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2681511,
+     2955885,
+     7075678
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     132290
+    ]
    },
    {
+    "id": "arbaletrier",
     "name": "Arbalétrier",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2775102,
+     3411385
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5678117
+    ]
    },
    {
+    "id": "jeanne-darc-knight",
     "name": "Jeanne d'Arc - Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry, Hero",
     "unique": true,
     "bonus": [
      "+10 vs animal huntable"
+    ],
+    "pbgids": [
+     2136358
     ]
    },
    {
+    "id": "jeanne-darc-mounted-archer",
     "name": "Jeanne d'Arc - Mounted Archer",
     "age": 3,
     "class": "Light Ranged Cavalry, Hero",
@@ -1918,18 +2998,27 @@
      "+14 vs animal huntable",
      "+14 vs gaia",
      "+11 vs heavy"
+    ],
+    "pbgids": [
+     2136359
     ]
    },
    {
+    "id": "jeannes-champion",
     "name": "Jeanne's Champion",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [
      "+8 vs spearman"
+    ],
+    "pbgids": [
+     2143628,
+     2143629
     ]
    },
    {
+    "id": "jeannes-rider",
     "name": "Jeanne's Rider",
     "age": 3,
     "class": "Light Melee Cavalry",
@@ -1937,32 +3026,50 @@
     "bonus": [
      "+7 vs crossbowman",
      "+13 vs siege"
+    ],
+    "pbgids": [
+     2143835,
+     2143836
     ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3372074,
+     5634655
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     7879044
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7704205
+    ]
    },
    {
+    "id": "royal-cannon",
     "name": "Royal Cannon",
     "age": 3,
     "class": "Siege, Gunpowder",
@@ -1970,25 +3077,37 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     6131332
     ]
    },
    {
+    "id": "royal-ribauldequin",
     "name": "Royal Ribauldequin",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6779101
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2991967
     ]
    },
    {
+    "id": "cannon",
     "name": "Cannon",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -1996,41 +3115,61 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     7585237
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8743649
+    ]
    },
    {
+    "id": "jeanne-darc-blast-cannon",
     "name": "Jeanne d'Arc - Blast Cannon",
     "age": 4,
     "class": "Heavy Siege Cavalry, Hero",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2136361
+    ]
    },
    {
+    "id": "jeanne-darc-markswoman",
     "name": "Jeanne d'Arc - Markswoman",
     "age": 4,
     "class": "Siege Cavalry, Hero",
     "unique": true,
     "bonus": [
      "+10 vs infantry"
+    ],
+    "pbgids": [
+     2136360
     ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8752136
+    ]
    }
   ],
   "jin": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2038,25 +3177,42 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     9003949,
+     9003952,
+     9003955,
+     9003958
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003965
+    ]
    },
    {
+    "id": "bed-crossbow",
     "name": "Bed Crossbow",
     "age": 2,
     "class": "Siege",
     "unique": true,
     "bonus": [
      "+6 vs melee infantry"
+    ],
+    "pbgids": [
+     9003960,
+     9003968,
+     9003969
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -2064,16 +3220,28 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     9004160,
+     9004164,
+     9004165
     ]
    },
    {
+    "id": "iron-pagoda",
     "name": "Iron Pagoda",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9004191,
+     9004192,
+     9004734
+    ]
    },
    {
+    "id": "mohe-tribesman",
     "name": "Mohe Tribesman",
     "age": 2,
     "class": "Light Ranged Cavalry",
@@ -2082,55 +3250,87 @@
      "+7 vs light melee infantry",
      "+5 vs light gunpowder infantry",
      "+1 vs ranged"
+    ],
+    "pbgids": [
+     9004188,
+     9004189,
+     9004190
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9004017
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     9003913,
+     9003914
     ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003928,
+     9003929
+    ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003931
+    ]
    },
    {
+    "id": "nest-of-bees",
     "name": "Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     9003940
     ]
    },
    {
+    "id": "traction-trebuchet",
     "name": "Traction Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003963
+    ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2138,27 +3338,39 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     9003911
     ]
    },
    {
+    "id": "eruptor",
     "name": "Eruptor",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003921
+    ]
    },
    {
+    "id": "zhanma-swordsman",
     "name": "Zhanma Swordsman",
     "age": 4,
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [
      "+12 vs cavalry"
+    ],
+    "pbgids": [
+     9003967
     ]
    }
   ],
   "kt": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2166,9 +3378,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     8999940,
+     8999941,
+     8999942,
+     8999943
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -2176,23 +3395,39 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     8999866,
+     8999930,
+     8999949
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999947
+    ]
    },
    {
+    "id": "chevalier-confrere",
     "name": "Chevalier Confrere",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999895,
+     8999896,
+     8999897
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -2200,64 +3435,105 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     8999933,
+     8999934,
+     8999935
     ]
    },
    {
+    "id": "hospitaller-knight",
     "name": "Hospitaller Knight",
     "age": 2,
     "class": "Heavy Melee Infantry, Healer",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999898,
+     8999899,
+     8999902
+    ]
    },
    {
+    "id": "serjeant",
     "name": "Serjeant",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999870,
+     8999903,
+     8999906
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999980
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999928
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     8999931,
+     8999932
     ]
    },
    {
+    "id": "genitour",
     "name": "Genitour",
     "age": 3,
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     8999907,
+     8999908
     ]
    },
    {
+    "id": "genoese-crossbowman",
     "name": "Genoese Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+9 vs melee infantry"
+    ],
+    "pbgids": [
+     8999869,
+     8999944
     ]
    },
    {
+    "id": "heavy-spearman",
     "name": "Heavy Spearman",
     "age": 3,
     "class": "Heavy Melee Infantry",
@@ -2266,48 +3542,75 @@
      "+25 vs cavalry",
      "+8 vs war elephant",
      "+23 vs cavalry"
+    ],
+    "pbgids": [
+     8999909,
+     8999948
     ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999939,
+     8999951
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     8999924
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999946
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     8999927
     ]
    },
    {
+    "id": "templar-brother",
     "name": "Templar Brother",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999936,
+     8999950
+    ]
    },
    {
+    "id": "condottiero",
     "name": "Condottiero",
     "age": 4,
     "class": "Heavy Melee Infantry",
@@ -2315,27 +3618,39 @@
     "bonus": [
      "+16 vs gunpowder",
      "+16 vs siege"
+    ],
+    "pbgids": [
+     8999910
     ]
    },
    {
+    "id": "szlachta-cavalry",
     "name": "Szlachta Cavalry",
     "age": 4,
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [
      "+8 vs infantry light"
+    ],
+    "pbgids": [
+     8999912
     ]
    },
    {
+    "id": "teutonic-knight",
     "name": "Teutonic Knight",
     "age": 4,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8999913
+    ]
    }
   ],
   "ma": [
    {
+    "id": "donso",
     "name": "Donso",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2344,9 +3659,16 @@
      "+17 vs cavalry",
      "+3 vs war elephant",
      "+5 vs cavalry"
+    ],
+    "pbgids": [
+     2299118,
+     2304555,
+     2851821,
+     2959907
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -2354,68 +3676,112 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     2284776,
+     2678898,
+     2687089
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108173
+    ]
    },
    {
+    "id": "javelin-thrower",
     "name": "Javelin Thrower",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+4 vs ranged"
+    ],
+    "pbgids": [
+     2062104,
+     2062105,
+     2062109
     ]
    },
    {
+    "id": "mansa-javelineer",
     "name": "Mansa Javelineer",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+4 vs ranged"
+    ],
+    "pbgids": [
+     9000342,
+     9000343,
+     9000344
     ]
    },
    {
+    "id": "mansa-musofadi-warrior",
     "name": "Mansa Musofadi Warrior",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     9000337,
+     9000338,
+     9000339
     ]
    },
    {
+    "id": "musofadi-warrior",
     "name": "Musofadi Warrior",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2059654,
+     2059655,
+     2059656
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2350796
+    ]
    },
    {
+    "id": "sofa",
     "name": "Sofa",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [
      "+2 vs infantry"
+    ],
+    "pbgids": [
+     2106325,
+     2705913,
+     2748913
     ]
    },
    {
+    "id": "warrior-scout",
     "name": "Warrior Scout",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -2423,50 +3789,77 @@
     "bonus": [
      "+10 vs scout",
      "+10 vs siege"
+    ],
+    "pbgids": [
+     2073403,
+     2073646,
+     2073647
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2751274
+    ]
    },
    {
+    "id": "freeborn-warrior",
     "name": "Freeborn Warrior",
     "age": 3,
     "class": "Melee Infantry",
     "unique": true,
     "bonus": [
      "+4 vs ranged"
+    ],
+    "pbgids": [
+     9000340,
+     9000341
     ]
    },
    {
+    "id": "imam",
     "name": "Imam",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2059001
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     2589711
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2618732
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2474,18 +3867,26 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     2356081
     ]
    },
    {
+    "id": "musofadi-gunner",
     "name": "Musofadi Gunner",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2810898
+    ]
    }
   ],
   "mac": [
    {
+    "id": "atgeirmadr",
     "name": "Atgeirmaðr",
     "age": 1,
     "class": "Light Melee Varangian Infantry",
@@ -2493,9 +3894,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     9001037,
+     9001039,
+     9001041,
+     9001043
     ]
    },
    {
+    "id": "hippodrome-horseman",
     "name": "Hippodrome Horseman",
     "age": 1,
     "class": "Light Melee Cavalry",
@@ -2503,16 +3911,24 @@
     "bonus": [
      "+13 vs ranged",
      "+13 vs siege"
+    ],
+    "pbgids": [
+     9004208
     ]
    },
    {
+    "id": "hippodrome-riddari",
     "name": "Hippodrome Riddari",
     "age": 1,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9004207
+    ]
    },
    {
+    "id": "hippodrome-scout",
     "name": "Hippodrome Scout",
     "age": 1,
     "class": "Light Melee Cavalry",
@@ -2520,9 +3936,13 @@
     "bonus": [
      "+10 vs scout",
      "+10 vs siege"
+    ],
+    "pbgids": [
+     9004206
     ]
    },
    {
+    "id": "bogmadr",
     "name": "Bogmaðr",
     "age": 2,
     "class": "Light Ranged Varangian Infantry",
@@ -2530,18 +3950,30 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     9001003,
+     9001004,
+     9001005
     ]
    },
    {
+    "id": "varangian-guard",
     "name": "Early Varangian Guard",
     "age": 2,
     "class": "Heavy Melee Varangian Infantry",
     "unique": true,
     "bonus": [
      "+3 vs infantry light"
+    ],
+    "pbgids": [
+     9001018,
+     9001019,
+     9001736
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -2549,71 +3981,111 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     9001012,
+     9001013,
+     9001014
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9000990
+    ]
    },
    {
+    "id": "cheirosiphon",
     "name": "Cheirosiphon",
     "age": 3,
     "class": "Siege",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001048
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001046
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     9001008,
+     9001009
     ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     9001020
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001021
+    ]
    },
    {
+    "id": "nest-of-bees",
     "name": "Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     9003232
     ]
    },
    {
+    "id": "riddari",
     "name": "Riddari",
     "age": 3,
     "class": "Heavy Melee Varangian Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001016,
+     9001017
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
@@ -2621,9 +4093,13 @@
     "bonus": [
      "+12 vs melee infantry",
      "+13 vs melee infantry"
+    ],
+    "pbgids": [
+     9001044
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2631,9 +4107,13 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     9001006
     ]
    },
    {
+    "id": "cannon",
     "name": "Cannon",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2641,32 +4121,48 @@
     "bonus": [
      "+55 vs infantry",
      "+55 vs war elephant"
+    ],
+    "pbgids": [
+     9003231
     ]
    },
    {
+    "id": "cataphract",
     "name": "Elite Cataphract",
     "age": 4,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9004244
+    ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001011
+    ]
    },
    {
+    "id": "huihui-pao",
     "name": "Huihui Pao",
     "age": 4,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003230
+    ]
    }
   ],
   "mo": [
    {
+    "id": "horseman",
     "name": "Early Horseman",
     "age": 1,
     "class": "Light Melee Cavalry",
@@ -2674,18 +4170,32 @@
     "bonus": [
      "+8 vs ranged",
      "+8 vs siege"
+    ],
+    "pbgids": [
+     129569,
+     129570,
+     129575,
+     136251
     ]
    },
    {
+    "id": "khan",
     "name": "Khan",
     "age": 1,
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [
      "+1 vs animal huntable"
+    ],
+    "pbgids": [
+     129651,
+     130820,
+     130821,
+     1261685
     ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2693,9 +4203,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     129597,
+     129598,
+     136239,
+     136261
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -2703,92 +4220,150 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     129582,
+     129583,
+     136247
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108174
+    ]
    },
    {
+    "id": "keshik",
     "name": "Keshik",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     129609,
+     129610,
+     136254
+    ]
    },
    {
+    "id": "khans-hunter",
     "name": "Khan's Hunter",
     "age": 2,
     "class": "Light Ranged Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9000100,
+     9000102,
+     9000104
+    ]
    },
    {
+    "id": "mangudai",
     "name": "Mangudai",
     "age": 2,
     "class": "Light Ranged Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     129666,
+     129667,
+     136250
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     129972
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     163621,
+     163623
     ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     129619,
+     136255
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     129969
     ]
    },
    {
+    "id": "shaman",
     "name": "Shaman",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     137169
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     129971
     ]
    },
    {
+    "id": "traction-trebuchet",
     "name": "Traction Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     171143
+    ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2796,69 +4371,105 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     130773
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     129634
+    ]
    },
    {
+    "id": "huihui-pao",
     "name": "Huihui Pao",
     "age": 4,
     "class": "Siege, Khaganate Unit",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2117335
+    ]
    },
    {
+    "id": "khaganate-horse-archer",
     "name": "Khaganate Elite Horse Archer",
     "age": 4,
     "class": "Light Ranged Cavalry, Khaganate Unit",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104798
+    ]
    },
    {
+    "id": "khaganate-knight",
     "name": "Khaganate Elite Knight",
     "age": 4,
     "class": "Heavy Melee Cavalry, Khaganate Unit",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2117332
+    ]
    },
    {
+    "id": "khaganate-mangudai",
     "name": "Khaganate Elite Mangudai",
     "age": 4,
     "class": "Light Ranged Cavalry, Khaganate Unit",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2122464
+    ]
    },
    {
+    "id": "khaganate-palace-guard",
     "name": "Khaganate Elite Palace Guard",
     "age": 4,
     "class": "Heavy Melee Infantry, Khaganate Unit",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104796
+    ]
    },
    {
+    "id": "khaganate-nest-of-bees",
     "name": "Khaganate Nest of Bees",
     "age": 4,
     "class": "Siege, Gunpowder, Khaganate Unit",
     "unique": false,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     2104797
     ]
    },
    {
+    "id": "khaganate-warrior-monk",
     "name": "Khaganate Warrior Monk",
     "age": 4,
     "class": "Religious Cavalry, Khaganate Unit",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2104799
+    ]
    }
   ],
   "od": [
    {
+    "id": "gilded-spearman",
     "name": "Gilded Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2866,23 +4477,40 @@
     "bonus": [
      "+34 vs cavalry",
      "+6 vs war elephant"
+    ],
+    "pbgids": [
+     3735944,
+     3834129,
+     4502609,
+     7605490
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2145247
+    ]
    },
    {
+    "id": "gilded-man-at-arms",
     "name": "Early Gilded Man-at-Arms",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4252958,
+     6291367,
+     8377303
+    ]
    },
    {
+    "id": "gilded-archer",
     "name": "Gilded Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -2890,9 +4518,15 @@
     "bonus": [
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
+    ],
+    "pbgids": [
+     3407191,
+     3838492,
+     7608893
     ]
    },
    {
+    "id": "gilded-horseman",
     "name": "Gilded Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -2900,23 +4534,37 @@
     "bonus": [
      "+15 vs ranged",
      "+15 vs siege"
+    ],
+    "pbgids": [
+     3581644,
+     6249668,
+     8642669
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2367445
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4857694
+    ]
    },
    {
+    "id": "gilded-crossbowman",
     "name": "Gilded Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
@@ -2924,48 +4572,75 @@
     "bonus": [
      "+19 vs heavy",
      "+20 vs siege"
+    ],
+    "pbgids": [
+     4526942,
+     6903464
     ]
    },
    {
+    "id": "gilded-knight",
     "name": "Gilded Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4832700,
+     7628156
+    ]
    },
    {
+    "id": "gilded-landsknecht",
     "name": "Gilded Landsknecht",
     "age": 3,
     "class": "Light Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2670797,
+     4625630
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     6182386
     ]
    },
    {
+    "id": "prelate",
     "name": "Prelate",
     "age": 3,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5982677
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2998550
     ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -2973,18 +4648,26 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     7541634
     ]
    },
    {
+    "id": "gilded-handcannoneer",
     "name": "Gilded Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6642514
+    ]
    }
   ],
   "ot": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -2992,16 +4675,29 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     2046458,
+     2046460,
+     2046462,
+     2046464
     ]
    },
    {
+    "id": "akinji",
     "name": "Akinji",
     "age": 2,
     "class": "Light Ranged Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9000522,
+     9000523,
+     9000524
+    ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -3009,30 +4705,48 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     2046427,
+     2046428,
+     2046429
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108175
+    ]
    },
    {
+    "id": "mehter",
     "name": "Mehter",
     "age": 2,
     "class": "Light Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2059263
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2034654
+    ]
    },
    {
+    "id": "sipahi",
     "name": "Sipahi",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3040,91 +4754,141 @@
     "bonus": [
      "+12 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     2046436,
+     2046437,
+     2046438
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2046467
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2046432,
+     2046433
     ]
    },
    {
+    "id": "imam",
     "name": "Imam",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2046445
+    ]
    },
    {
+    "id": "janissary",
     "name": "Janissary",
     "age": 3,
     "class": "Light Gunpowder Infantry",
     "unique": true,
     "bonus": [
      "+10 vs cavalry"
+    ],
+    "pbgids": [
+     2046435,
+     2059265
     ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2046440,
+     2046441
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2046442,
+     2046443
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     2046444
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2046465
     ]
    },
    {
+    "id": "great-bombard",
     "name": "Great Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [
      "+125 vs infantry"
+    ],
+    "pbgids": [
+     2058832
     ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2046454
+    ]
    }
   ],
   "ru": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3132,9 +4896,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     133481,
+     133483,
+     133485,
+     133487
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -3142,23 +4913,39 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     133452,
+     133453,
+     133454
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2108176
+    ]
    },
    {
+    "id": "knight",
     "name": "Early Knight",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133462,
+     133463,
+     133509
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3166,80 +4953,125 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     133459,
+     133460,
+     133461
     ]
    },
    {
+    "id": "militia-halberdier",
     "name": "Militia Halberdier",
     "age": 2,
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [
      "+4 vs cavalry"
+    ],
+    "pbgids": [
+     2104839
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133340
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133489
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     133456,
+     133457
     ]
    },
    {
+    "id": "horse-archer",
     "name": "Horse Archer",
     "age": 3,
     "class": "Light Ranged Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133493,
+     133494
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133465,
+     133466
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     133467
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     133473
     ]
    },
    {
+    "id": "warrior-monk",
     "name": "Warrior Monk",
     "age": 3,
     "class": "Religious Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133469
+    ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3247,18 +5079,26 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     133455
     ]
    },
    {
+    "id": "streltsy",
     "name": "Streltsy",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     133458
+    ]
    }
   ],
   "sco": [
    {
+    "id": "pikeman",
     "name": "Pikeman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3266,23 +5106,40 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     3726284,
+     4491915,
+     4878059,
+     9006848
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4322760
+    ]
    },
    {
+    "id": "cateran",
     "name": "Cateran",
     "age": 2,
     "class": "Light Melee Infantry, Highland Warrior",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9006761,
+     9006762,
+     9006763
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Early Man-at-Arms",
     "age": 2,
     "class": "Heavy Melee Infantry",
@@ -3290,9 +5147,15 @@
     "bonus": [
      "+4 vs cavalry",
      "+4 vs war elephant"
+    ],
+    "pbgids": [
+     3298418,
+     4042720,
+     7161837
     ]
    },
    {
+    "id": "highland-archer",
     "name": "Highland Archer",
     "age": 2,
     "class": "Light Ranged Infantry, Highland Warrior",
@@ -3300,9 +5163,15 @@
     "bonus": [
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
+    ],
+    "pbgids": [
+     4656796,
+     6940417,
+     7555077
     ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3310,80 +5179,126 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     2899278,
+     3845616,
+     4630172
     ]
    },
    {
+    "id": "kirkman",
     "name": "Kirkman",
     "age": 2,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5210201,
+     9007715
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4205569
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7144073
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2738475,
+     7203317
     ]
    },
    {
+    "id": "gallowglass",
     "name": "Gallowglass",
     "age": 3,
     "class": "Heavy Melee Infantry, Highland Warrior",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9006798,
+     9006799
+    ]
    },
    {
+    "id": "knight",
     "name": "Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3978599,
+     5064057
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     5703101
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     2158373
     ]
    },
    {
+    "id": "border-reiver",
     "name": "Border Reiver",
     "age": 4,
     "class": "Light Gunpowder Cavalry",
     "unique": true,
     "bonus": [
      "+10 vs cavalry archer"
+    ],
+    "pbgids": [
+     9006867
     ]
    },
    {
+    "id": "culverin",
     "name": "Culverin",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3391,32 +5306,51 @@
     "bonus": [
      "+50 vs infantry",
      "+35 vs war elephant"
+    ],
+    "pbgids": [
+     2447323
     ]
    },
    {
+    "id": "ribauldequin",
     "name": "Ribauldequin",
     "age": 4,
     "class": "Siege, Gunpowder",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     8044486
+    ]
    },
    {
+    "id": "tacksman",
     "name": "Tacksman",
     "age": 4,
     "class": "Medium Gunpowder Infantry, Highland Warrior",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3555959
+    ]
    }
   ],
   "sen": [
    {
+    "id": "naginata-samurai",
     "name": "Naginata Samurai",
     "age": 1,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3280142,
+     3524307,
+     4667917,
+     7917906
+    ]
    },
    {
+    "id": "naginata-samurai-levy",
     "name": "Naginata Samurai Levy",
     "age": 1,
     "class": "Heavy Melee Infantry",
@@ -3424,9 +5358,13 @@
     "bonus": [
      "+4 vs light melee infantry",
      "+4 vs light gunpowder infantry"
+    ],
+    "pbgids": [
+     9003840
     ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3434,9 +5372,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     3241548,
+     6399512,
+     7244753,
+     7702892
     ]
    },
    {
+    "id": "spearman-levy",
     "name": "Spearman Levy",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3444,9 +5389,13 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     9003842
     ]
    },
    {
+    "id": "yari-cavalry-levy",
     "name": "Yari Cavalry Levy",
     "age": 1,
     "class": "Light Melee Cavalry",
@@ -3455,9 +5404,13 @@
      "+9 vs ranged",
      "+9 vs siege",
      "+2 vs cavalry"
+    ],
+    "pbgids": [
+     9003838
     ]
    },
    {
+    "id": "yumi-ashigaru-levy",
     "name": "Yumi Ashigaru Levy",
     "age": 1,
     "class": "Light Ranged Infantry",
@@ -3465,37 +5418,59 @@
     "bonus": [
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
+    ],
+    "pbgids": [
+     9003836
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5037877
+    ]
    },
    {
+    "id": "daimyo",
     "name": "Daimyo",
     "age": 2,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001369
+    ]
    },
    {
+    "id": "kanabo-samurai",
     "name": "Kanabo Samurai",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9001235,
+     9001239,
+     9001240
+    ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2848165
+    ]
    },
    {
+    "id": "yari-cavalry",
     "name": "Yari Cavalry",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3504,9 +5479,15 @@
      "+9 vs ranged",
      "+9 vs siege",
      "+2 vs cavalry"
+    ],
+    "pbgids": [
+     5206708,
+     5853796,
+     6279242
     ]
    },
    {
+    "id": "yumi-ashigaru",
     "name": "Yumi Ashigaru",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -3514,84 +5495,129 @@
     "bonus": [
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
+    ],
+    "pbgids": [
+     5166019,
+     7148051,
+     7775331
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4122988
+    ]
    },
    {
+    "id": "ozutsu",
     "name": "Early Ozutsu",
     "age": 3,
     "class": "Heavy Ranged Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4841179,
+     9001372
+    ]
    },
    {
+    "id": "ikko-ikki-monk",
     "name": "Ikko-ikki Monk",
     "age": 3,
     "class": "Religious Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4457354
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     3407399
     ]
    },
    {
+    "id": "mounted-samurai",
     "name": "Mounted Samurai",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [
      "+3 vs infantry"
+    ],
+    "pbgids": [
+     2271023,
+     4961531
     ]
    },
    {
+    "id": "mounted-samurai-levy",
     "name": "Mounted Samurai Levy",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [
      "+3 vs infantry"
+    ],
+    "pbgids": [
+     9003839
     ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     7687757
     ]
    },
    {
+    "id": "tanegashima-ashigaru",
     "name": "Tanegashima Ashigaru",
     "age": 3,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     5216335,
+     9001233
     ]
    },
    {
+    "id": "tanegashima-ashigaru-levy",
     "name": "Tanegashima Ashigaru Levy",
     "age": 3,
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     9003837
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3599,18 +5625,26 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     6474220
     ]
    }
   ],
   "tug": [
    {
+    "id": "amir-warrior",
     "name": "Amir Warrior",
     "age": 1,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003589
+    ]
    },
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3618,9 +5652,16 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     3047260,
+     3084582,
+     6458746,
+     8486447
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -3628,30 +5669,49 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     3300311,
+     5516069,
+     7771100
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5076870
+    ]
    },
    {
+    "id": "healer-elephant",
     "name": "Healer Elephant",
     "age": 2,
     "class": "Heavy Melee Cavalry, Elephant",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9003431,
+     9004622
+    ]
    },
    {
+    "id": "imam",
     "name": "Imam",
     "age": 2,
     "class": "Religious",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     5709822
+    ]
    },
    {
+    "id": "raider-elephant",
     "name": "Raider Elephant",
     "age": 2,
     "class": "Light Cavalry, Elephant",
@@ -3659,64 +5719,102 @@
     "bonus": [
      "+18 vs ranged",
      "+18 vs siege"
+    ],
+    "pbgids": [
+     9001261,
+     9001278,
+     9001279
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3993669
+    ]
    },
    {
+    "id": "ballista-elephant",
     "name": "Ballista Elephant",
     "age": 3,
     "class": "Heavy Cavalry, Elephant",
     "unique": true,
     "bonus": [
      "+13 vs melee infantry"
+    ],
+    "pbgids": [
+     9001223,
+     9001225
     ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7408284
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     4649570,
+     5676717
     ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7613348,
+     7704105
+    ]
    },
    {
+    "id": "man-at-arms",
     "name": "Man-at-Arms",
     "age": 3,
     "class": "Heavy Melee Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3610285,
+     4147332
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     3021599
     ]
    },
    {
+    "id": "war-elephant",
     "name": "War Elephant",
     "age": 3,
     "class": "Heavy Melee Cavalry, Elephant",
@@ -3724,9 +5822,13 @@
     "bonus": [
      "+40 vs cavalry",
      "+6 vs war elephant"
+    ],
+    "pbgids": [
+     3577856
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3734,25 +5836,40 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     3673961
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7618580
+    ]
    }
   ],
   "vik": [
    {
+    "id": "berserker",
     "name": "Berserker",
     "age": 1,
     "class": "Light Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9005964,
+     9005966,
+     9005968,
+     9005970
+    ]
    },
    {
+    "id": "bondi",
     "name": "Bondi",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3760,18 +5877,31 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     2862844,
+     2927304,
+     5254985,
+     7167331
     ]
    },
    {
+    "id": "sk-ne-crossbowmen",
     "name": "Skåne Crossbowmen",
     "age": 1,
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [
      "+9 vs heavy"
+    ],
+    "pbgids": [
+     9005959,
+     9005960,
+     9008223
     ]
    },
    {
+    "id": "archer",
     "name": "Archer",
     "age": 2,
     "class": "Light Ranged Infantry",
@@ -3779,23 +5909,39 @@
     "bonus": [
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
+    ],
+    "pbgids": [
+     6779031,
+     7301063,
+     7576152
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6019071
+    ]
    },
    {
+    "id": "hirdman",
     "name": "Early Hirdman",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4750147,
+     6759637,
+     6770961
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3803,55 +5949,86 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     4173222,
+     6293137,
+     7457014
     ]
    },
    {
+    "id": "shield-maiden",
     "name": "Shield Maiden",
     "age": 2,
     "class": "Heavy Ranged Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     9005987
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3449388
+    ]
    },
    {
+    "id": "jylland-knight",
     "name": "Jylland Knight",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2571933,
+     3451455
+    ]
    },
    {
+    "id": "mangonel",
     "name": "Mangonel",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+10 vs ranged"
+    ],
+    "pbgids": [
+     3117628
     ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3346193
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     3991877
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3859,18 +6036,26 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     2965169
     ]
    },
    {
+    "id": "handcannoneer",
     "name": "Handcannoneer",
     "age": 4,
     "class": "Medium Gunpowder Infantry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     7693534
+    ]
    }
   ],
   "zx": [
    {
+    "id": "spearman",
     "name": "Spearman",
     "age": 1,
     "class": "Light Melee Infantry",
@@ -3878,23 +6063,40 @@
     "bonus": [
      "+17 vs cavalry",
      "+3 vs war elephant"
+    ],
+    "pbgids": [
+     4109073,
+     5551219,
+     6749113,
+     8693055
     ]
    },
    {
+    "id": "battering-ram",
     "name": "Battering Ram",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2145222
+    ]
    },
    {
+    "id": "palace-guard",
     "name": "Early Palace Guard",
     "age": 2,
     "class": "Heavy Melee Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2138270,
+     2320449,
+     4841125
+    ]
    },
    {
+    "id": "horseman",
     "name": "Horseman",
     "age": 2,
     "class": "Light Melee Cavalry",
@@ -3902,85 +6104,136 @@
     "bonus": [
      "+9 vs ranged",
      "+9 vs siege"
+    ],
+    "pbgids": [
+     5013470,
+     5308342,
+     5825703
     ]
    },
    {
+    "id": "siege-tower",
     "name": "Siege Tower",
     "age": 2,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     128524
+    ]
    },
    {
+    "id": "zhuge-nu",
     "name": "Zhuge Nu",
     "age": 2,
     "class": "Light Ranged Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2555054,
+     7079241,
+     8111470
+    ]
    },
    {
+    "id": "counterweight-trebuchet",
     "name": "Counterweight Trebuchet",
     "age": 3,
     "class": "Siege",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     6588234
+    ]
    },
    {
+    "id": "crossbowman",
     "name": "Crossbowman",
     "age": 3,
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [
      "+10 vs heavy"
+    ],
+    "pbgids": [
+     2947175,
+     5031957
     ]
    },
    {
+    "id": "grenadier",
     "name": "Early Grenadier",
     "age": 3,
     "class": "Ranged Gunpowder Infantry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     3416523,
+     7123292
+    ]
    },
    {
+    "id": "lancer",
     "name": "Lancer",
     "age": 3,
     "class": "Heavy Melee Cavalry",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     4272248,
+     8427199
+    ]
    },
    {
+    "id": "monk",
     "name": "Monk",
     "age": 3,
     "class": "Religious",
     "unique": false,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2874147
+    ]
    },
    {
+    "id": "nest-of-bees",
     "name": "Nest of Bees",
     "age": 3,
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [
      "+2 vs ranged"
+    ],
+    "pbgids": [
+     4524503
     ]
    },
    {
+    "id": "shaolin-monk",
     "name": "Shaolin Monk",
     "age": 3,
     "class": "Battle Monk",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2127467
+    ]
    },
    {
+    "id": "springald",
     "name": "Springald",
     "age": 3,
     "class": "Siege",
     "unique": false,
     "bonus": [
      "+12 vs melee infantry"
+    ],
+    "pbgids": [
+     4458259
     ]
    },
    {
+    "id": "bombard",
     "name": "Bombard",
     "age": 4,
     "class": "Siege, Gunpowder",
@@ -3988,22 +6241,33 @@
     "bonus": [
      "+50 vs infantry",
      "+50 vs war elephant"
+    ],
+    "pbgids": [
+     2946683
     ]
    },
    {
+    "id": "imperial-guard",
     "name": "Imperial Guard",
     "age": 4,
     "class": "Heavy Melee Cavalry",
     "unique": true,
-    "bonus": []
+    "bonus": [],
+    "pbgids": [
+     2143642
+    ]
    },
    {
+    "id": "yuan-raider",
     "name": "Yuan Raider",
     "age": 4,
     "class": "Light Melee Cavalry",
     "unique": true,
     "bonus": [
      "+10 vs siege"
+    ],
+    "pbgids": [
+     2143640
     ]
    }
   ]

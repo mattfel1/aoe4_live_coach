@@ -43,14 +43,19 @@ def main():
         for civ in u.get("civs", []):
             base = civs.setdefault(civ, {})
             cur = base.get(u["baseId"])
+            pbgids = sorted(set((cur or {}).get("pbgids", [])) | {u["pbgid"]})
             if cur is None or u["age"] < cur["age"]:
-                base[u["baseId"]] = {
+                base[u["baseId"]] = cur = {
+                    "id": u["baseId"],
                     "name": u["name"],
                     "age": u["age"],
                     "class": ", ".join(u.get("displayClasses", [])),
                     "unique": bool(u.get("unique")),
                     "bonus": bonuses(u),
                 }
+            # Every age/civ variant's game id, so aoe4world game summaries (which list units by
+            # pbgid) map to the right unit: their icon names mislead (Ottoman "knight_3" = Lancer).
+            cur["pbgids"] = pbgids
 
     out = {civ: sorted(us.values(), key=lambda x: (x["age"], x["name"])) for civ, us in sorted(civs.items())}
     OUT.parent.mkdir(exist_ok=True)
