@@ -94,6 +94,7 @@ class Coach:
         self.api_next = 0.0
         self.api_game: dict | None = None
         self.team = self.args.team  # team game: macro alerts only
+        self.split_shown = False
 
     def plan(self, key: str) -> dict:
         """The plan, plus a Castle Age deadline if a late Castle keeps showing up in reviews."""
@@ -258,6 +259,13 @@ class Coach:
                 self.post("plan", "Team game: macro alerts only")
             return
         if self.plan_key:
+            # Opening chosen with --plan: still show the villager split once the civ is known.
+            if (not self.split_shown and self.args.plan != "auto" and self.my_civ
+                    and not (self.in_game and self.last_t > LATE_PLAN_SECS)):
+                self.split_shown = True
+                split = knowledge.opening_split(self.my_civ, self.plan_key)
+                if split:
+                    self.post("plan", f"{PLANS[self.plan_key]['name']}. {split}")
             return
         if self.plan_future is None:
             # Wait for both civs (loading screen). If that was missed, go with what we have
@@ -286,6 +294,9 @@ class Coach:
                 print(f"(opening pick {PLANS[key]['name']} not shown: game already underway)")
                 return
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
+            split = knowledge.opening_split(self.my_civ, key)
+            if split:
+                msg += f"\n{split}"
             self.plan_msg = f"{self.my_civ} vs {self.enemy_civ or '?'}: {msg}"
             self._log_plan()
             self.post("plan", msg)

@@ -12,7 +12,7 @@ RED, WHITE, YELLOW = "#ff3b30", "#ffffff", "#ffd60a"
 
 
 class Overlay:
-    W, H = 1000, 190  # room for a 3-line opening explanation
+    W, H = 1000, 270  # room for the opening explanation plus villager splits (~6 lines)
     # Top of the overlay as a fraction of screen height: below the age numeral, landmark
     # progress bar and clock (which end around 11-12% down).
     Y_FRAC = 0.15
@@ -31,18 +31,19 @@ class Overlay:
         self.c = tk.Canvas(self.root, width=self.W, height=self.H, bg=TRANS, highlightthickness=0)
         self.c.pack()
         self.alert = self._text(40, ("Segoe UI", 34, "bold"), RED)
-        self.tip = self._text(105, ("Segoe UI", 17, "bold"), YELLOW)
+        self.tip = self._text(78, ("Segoe UI", 17, "bold"), YELLOW, anchor="n")  # grows downwards
         self._alert_gen = 0
         self._tip_gen = 0
 
         self.root.after(100, self._win_setup)
         self.root.after(50, self._poll)
 
-    def _text(self, y, font, color):
+    def _text(self, y, font, color, anchor="center"):
         x, w = self.W // 2, self.W - 20
-        ids = [self.c.create_text(x + dx, y + dy, text="", font=font, fill="#000000", width=w)
+        kw = dict(text="", font=font, width=w, anchor=anchor, justify="center")
+        ids = [self.c.create_text(x + dx, y + dy, fill="#000000", **kw)
                for dx, dy in ((2, 2), (-2, -2), (2, -2), (-2, 2))]
-        ids.append(self.c.create_text(x, y, text="", font=font, fill=color, width=w))
+        ids.append(self.c.create_text(x, y, fill=color, **kw))
         return ids
 
     def _set(self, ids, text):

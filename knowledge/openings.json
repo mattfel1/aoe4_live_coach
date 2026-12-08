@@ -1,0 +1,1452 @@
+{
+ "source": "aoe4guides.com community build orders",
+ "civs": {
+  "ab": {
+   "feudal": {
+    "title": "Abbasid 1TC Feudal Aggression",
+    "author": "Valdemar1902",
+    "season": "Season 9",
+    "feudal_click": {
+     "time": 180,
+     "vils": 15,
+     "food": 6,
+     "wood": 6,
+     "gold": 2,
+     "stone": 0,
+     "builder": 1
+    },
+    "feudal_end": {
+     "time": 310,
+     "vils": 21,
+     "food": 7,
+     "wood": 11,
+     "gold": 2,
+     "stone": 0,
+     "builder": 1
+    }
+   },
+   "fc": {
+    "title": "ABBs-ACID Archer Spam \"Fast Castle\"",
+    "author": "ßlàçk",
+    "season": "Season 8",
+    "feudal_click": {
+     "time": 245,
+     "vils": 18,
+     "food": 4,
+     "wood": 11,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 39,
+     "food": 20,
+     "wood": 12,
+     "gold": 7,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Eco Wing 2TC (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 140,
+     "vils": 13,
+     "food": 5,
+     "wood": 5,
+     "gold": 2,
+     "stone": 1,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 19,
+     "food": 5,
+     "wood": 8,
+     "gold": 2,
+     "stone": 4,
+     "builder": 0
+    }
+   }
+  },
+  "ay": {
+   "fc": {
+    "title": "[Swaggy Professor] Stables Only into FC",
+    "author": "MattBigg",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 230,
+     "vils": 17,
+     "food": 6,
+     "wood": 7,
+     "gold": 3,
+     "stone": 0,
+     "builder": 1
+    },
+    "feudal_end": {
+     "time": 680,
+     "vils": 39,
+     "food": 18,
+     "wood": 11,
+     "gold": 10,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Ayyubids 6mins 3TC",
+    "author": "Skimsh",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 19,
+     "food": 7,
+     "wood": 8,
+     "gold": 0,
+     "stone": 4,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 29,
+     "food": 10,
+     "wood": 14,
+     "gold": 5,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "by": {
+   "feudal": {
+    "title": "Grand Winery Timing Attack (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 240,
+     "vils": 18,
+     "food": 4,
+     "wood": 6,
+     "gold": 2,
+     "stone": 2,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 390,
+     "vils": 25,
+     "food": 13,
+     "wood": 8,
+     "gold": 2,
+     "stone": 2,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Hippodrome Mill Opener Into 12 Min Castle",
+    "author": "Valdemar1902",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 160,
+     "vils": 14,
+     "food": 6,
+     "wood": 3,
+     "gold": 0,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 41,
+     "food": 23,
+     "wood": 3,
+     "gold": 15,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Byzantine 5 Cistern 2TC at 6:34",
+    "author": "Mrblingblong",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 270,
+     "vils": 17,
+     "food": 4,
+     "wood": 5,
+     "gold": 1,
+     "stone": 3,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 394,
+     "vils": 24,
+     "food": 11,
+     "wood": 11,
+     "gold": 1,
+     "stone": 1,
+     "builder": 0
+    }
+   }
+  },
+  "ch": {
+   "feudal": {
+    "title": "1TC Feudal Aggression",
+    "author": "Jitterbug",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 14,
+     "food": 7,
+     "wood": 0,
+     "gold": 2,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 32,
+     "food": 16,
+     "wood": 16,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Chinese - PRO SCOUT - B.O",
+    "author": "nini",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 190,
+     "vils": 14,
+     "food": 5,
+     "wood": 5,
+     "gold": 2,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 440,
+     "vils": 27,
+     "food": 19,
+     "wood": 0,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "china 2TC",
+    "author": "siberian_wolf",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 16,
+     "food": 6,
+     "wood": 3,
+     "gold": 2,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": 390,
+     "vils": 26,
+     "food": 18,
+     "wood": 8,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "de": {
+   "feudal": {
+    "title": "Delhi | Feudal tempo (ToV)",
+    "author": "Jockxtar",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 280,
+     "vils": 19,
+     "food": 6,
+     "wood": 8,
+     "gold": 3,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 24,
+     "food": 8,
+     "wood": 0,
+     "gold": 4,
+     "stone": 0,
+     "builder": 12
+    }
+   },
+   "fc": {
+    "title": "Delhi Fast Ghazi into Age 3 (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": null,
+     "vils": 18,
+     "food": 10,
+     "wood": 5,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 385,
+     "vils": 24,
+     "food": 12,
+     "wood": 9,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Delhi 2TC",
+    "author": "Neirnik",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": null,
+     "vils": 19,
+     "food": 5,
+     "wood": 9,
+     "gold": 0,
+     "stone": 1,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 440,
+     "vils": 26,
+     "food": 13,
+     "wood": 13,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "en": {
+   "feudal": {
+    "title": "3:58 Feudal Rush English | 40 units at minute 10",
+    "author": "Valdemar1902",
+    "season": "Season 5",
+    "feudal_click": {
+     "time": 215,
+     "vils": 16,
+     "food": 6,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    }
+   },
+   "fc": {
+    "title": "Longbow Rush Into Age 3 Timing (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 215,
+     "vils": 16,
+     "food": 6,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 340,
+     "vils": 22,
+     "food": 11,
+     "wood": 11,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "2TC White Tower (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 170,
+     "vils": 15,
+     "food": 4,
+     "wood": 4,
+     "gold": 0,
+     "stone": 4,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": 550,
+     "vils": 26,
+     "food": 8,
+     "wood": 10,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "fr": {
+   "feudal": {
+    "title": "French feudal aggression",
+    "author": "JampiX",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 135,
+     "vils": 13,
+     "food": 10,
+     "wood": 0,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 42,
+     "food": 18,
+     "wood": 4,
+     "gold": 20,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "French 3:38 Feudal All-in/Castle Timing",
+    "author": "Valdemar1902",
+    "season": "Season 6",
+    "feudal_click": {
+     "time": 36,
+     "vils": 10,
+     "food": 7,
+     "wood": 0,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 245,
+     "vils": 19,
+     "food": 11,
+     "wood": 5,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "French 2TC Boom (Beastyqt Masterclass III - July 2026)",
+    "author": "Moeshken",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 288,
+     "vils": 22,
+     "food": 6,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 10
+    },
+    "feudal_end": {
+     "time": 486,
+     "vils": 41,
+     "food": 28,
+     "wood": 5,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "gol": {
+   "feudal": {
+    "title": "What to do with golden Horde (remix)",
+    "author": "KingJWEn",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 177,
+     "vils": 13,
+     "food": 11,
+     "wood": 0,
+     "gold": 2,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 25,
+     "food": 11,
+     "wood": 8,
+     "gold": 6,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "(2026) Fast Keshik + Torguuds Into Aggro/FC",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 265,
+     "vils": 19,
+     "food": 9,
+     "wood": 8,
+     "gold": 2,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 335,
+     "vils": 23,
+     "food": 8,
+     "wood": 8,
+     "gold": 2,
+     "stone": 0,
+     "builder": 5
+    }
+   },
+   "2tc": {
+    "title": "Golden Horde best 2TC in 6min",
+    "author": "Skimsh",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 13,
+     "food": 11,
+     "wood": 2,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 23,
+     "food": 13,
+     "wood": 5,
+     "gold": 5,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "hr": {
+   "feudal": {
+    "title": "Meinwerk All-In HRE I Valdemar_AoE Builds",
+    "author": "Valdemar1902",
+    "season": "Season 7",
+    "feudal_click": {
+     "time": 210,
+     "vils": 15,
+     "food": 5,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 26,
+     "food": 13,
+     "wood": 11,
+     "gold": 2,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "HRE Feudal Aggro Into Castle (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 160,
+     "vils": 14,
+     "food": 4,
+     "wood": 7,
+     "gold": 0,
+     "stone": 0,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": 245,
+     "vils": 18,
+     "food": 8,
+     "wood": 7,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "hl": {
+   "feudal": {
+    "title": "Abbey + 3 Manors - Season 12",
+    "author": "Ubercorndog",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": null,
+     "vils": 14,
+     "food": 3,
+     "wood": 8,
+     "gold": 0,
+     "stone": 3,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 36,
+     "food": 18,
+     "wood": 12,
+     "gold": 6,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Lancaster double TC-Fast Castle",
+    "author": "Dreallix",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 18,
+     "food": 3,
+     "wood": 8,
+     "gold": 0,
+     "stone": 5,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 480,
+     "vils": 34,
+     "food": 22,
+     "wood": 0,
+     "gold": 12,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Lancaster 2 TC boom - Swaggy Professor",
+    "author": "JampiX",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 14,
+     "food": 3,
+     "wood": 4,
+     "gold": 0,
+     "stone": 4,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 28,
+     "food": 14,
+     "wood": 6,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "ja": {
+   "feudal": {
+    "title": "Beasty Japanese Dark Aggression into Mass Archers",
+    "author": "cyberperson",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": null,
+     "vils": 17,
+     "food": 5,
+     "wood": 5,
+     "gold": 3,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 22,
+     "food": 9,
+     "wood": 10,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Fast Castle (Valdy)",
+    "author": "Skol",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 295,
+     "vils": 20,
+     "food": 15,
+     "wood": 0,
+     "gold": 3,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 435,
+     "vils": 24,
+     "food": 6,
+     "wood": 8,
+     "gold": 5,
+     "stone": 0,
+     "builder": 5
+    }
+   },
+   "2tc": {
+    "title": "Beasty 2 TC Mass Onna-Samurai (inspired by DeMu and VortiX?) [detailed]",
+    "author": null,
+    "season": "Season 6",
+    "feudal_click": {
+     "time": 313,
+     "vils": 21,
+     "food": 3,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 12
+    },
+    "feudal_end": {
+     "time": 663,
+     "vils": 52,
+     "food": 16,
+     "wood": 9,
+     "gold": 11,
+     "stone": 3,
+     "builder": 13
+    }
+   }
+  },
+  "je": {
+   "feudal": {
+    "title": "(2026) JD Aggression",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 200,
+     "vils": 16,
+     "food": 5,
+     "wood": 3,
+     "gold": 4,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 390,
+     "vils": 25,
+     "food": 9,
+     "wood": 8,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "2 TC Jeanne d'arc",
+    "author": "Dandylion",
+    "season": "Season 6",
+    "feudal_click": {
+     "time": 140,
+     "vils": 13,
+     "food": 10,
+     "wood": 0,
+     "gold": 0,
+     "stone": 0,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": 420,
+     "vils": 26,
+     "food": 10,
+     "wood": 7,
+     "gold": 3,
+     "stone": 0,
+     "builder": 6
+    }
+   }
+  },
+  "jin": {
+   "feudal": {
+    "title": "4 Min Knight Rush",
+    "author": "Jitterbug",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 10,
+     "food": 6,
+     "wood": 0,
+     "gold": 2,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 20,
+     "food": 11,
+     "wood": 5,
+     "gold": 4,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Jin Dinasty | 2 TC (with transitions)",
+    "author": "Jockxtar",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 220,
+     "vils": 11,
+     "food": 4,
+     "wood": 4,
+     "gold": 0,
+     "stone": 2,
+     "builder": 1
+    },
+    "feudal_end": {
+     "time": 330,
+     "vils": 15,
+     "food": 6,
+     "wood": 1,
+     "gold": 8,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "kt": {
+   "feudal": {
+    "title": "(2026) 1TC Fast 2x Pilgrim Into Aggro",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 140,
+     "vils": 13,
+     "food": 3,
+     "wood": 10,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Fast Feudal, 2TC",
+    "author": "Ginngerninja07",
+    "season": "Season 14",
+    "feudal_click": {
+     "time": 140,
+     "vils": 13,
+     "food": 0,
+     "wood": 8,
+     "gold": 0,
+     "stone": 5,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 33,
+     "food": 10,
+     "wood": 10,
+     "gold": 3,
+     "stone": 10,
+     "builder": 0
+    }
+   }
+  },
+  "mac": {
+   "feudal": {
+    "title": "Aggro macedonians, deer opener",
+    "author": "Piepet",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 165,
+     "vils": 14,
+     "food": 5,
+     "wood": 2,
+     "gold": 3,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 645,
+     "vils": 38,
+     "food": 15,
+     "wood": 0,
+     "gold": 11,
+     "stone": 0,
+     "builder": 12
+    }
+   },
+   "fc": {
+    "title": "S13 Beasty Feudal Pressure / Castle Rush",
+    "author": "siberian_wolf",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 143,
+     "vils": 17,
+     "food": 5,
+     "wood": 6,
+     "gold": 2,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 41,
+     "food": 15,
+     "wood": 6,
+     "gold": 10,
+     "stone": 0,
+     "builder": 10
+    }
+   }
+  },
+  "ma": {
+   "feudal": {
+    "title": "2 Stable Sofa Archer Opening",
+    "author": "Valdemar1902",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 240,
+     "vils": 16,
+     "food": 4,
+     "wood": 9,
+     "gold": 0,
+     "stone": 0,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": 420,
+     "vils": 27,
+     "food": 19,
+     "wood": 8,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Vortix's Feudal Aggro with Sofas into Cow Boom",
+    "author": "Eldritch",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 240,
+     "vils": 18,
+     "food": 4,
+     "wood": 8,
+     "gold": 0,
+     "stone": 0,
+     "builder": 6
+    },
+    "feudal_end": {
+     "time": 360,
+     "vils": 24,
+     "food": 8,
+     "wood": 9,
+     "gold": 5,
+     "stone": 0,
+     "builder": 2
+    }
+   }
+  },
+  "mo": {
+   "feudal": {
+    "title": "Mongol Tower Rush (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 243,
+     "vils": 17,
+     "food": 7,
+     "wood": 5,
+     "gold": 0,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 21,
+     "food": 11,
+     "wood": 5,
+     "gold": 0,
+     "stone": 0,
+     "builder": 5
+    }
+   },
+   "2tc": {
+    "title": "Mongol 2TC Cheese",
+    "author": "Skimsh",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 14,
+     "food": 4,
+     "wood": 4,
+     "gold": 4,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 360,
+     "vils": 24,
+     "food": 12,
+     "wood": 8,
+     "gold": 4,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "od": {
+   "feudal": {
+    "title": "Ootd feudal rush proxy barracks",
+    "author": "psilocybee",
+    "season": "Season 14",
+    "feudal_click": {
+     "time": null,
+     "vils": 11,
+     "food": 5,
+     "wood": 3,
+     "gold": 1,
+     "stone": 0,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 370,
+     "vils": 21,
+     "food": 8,
+     "wood": 8,
+     "gold": 5,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "OOTD fast castle relics",
+    "author": "JampiX",
+    "season": "Season 14",
+    "feudal_click": {
+     "time": null,
+     "vils": 16,
+     "food": 8,
+     "wood": 2,
+     "gold": 5,
+     "stone": 0,
+     "builder": 1
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 20,
+     "food": 12,
+     "wood": 3,
+     "gold": 5,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "2TC (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 188,
+     "vils": 13,
+     "food": 4,
+     "wood": 4,
+     "gold": 0,
+     "stone": 4,
+     "builder": 1
+    }
+   }
+  },
+  "ot": {
+   "feudal": {
+    "title": "Ottoman 1-3-1-1",
+    "author": "Robinouse",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": null,
+     "vils": 18,
+     "food": 4,
+     "wood": 8,
+     "gold": 2,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 34,
+     "food": 10,
+     "wood": 10,
+     "gold": 14,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Beasty Ottoman Fast Castle",
+    "author": "TyrusLunarspear",
+    "season": "Season 10",
+    "feudal_click": {
+     "time": 185,
+     "vils": 15,
+     "food": 4,
+     "wood": 5,
+     "gold": 2,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 340,
+     "vils": 24,
+     "food": 10,
+     "wood": 12,
+     "gold": 2,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "OTTO 2 TC",
+    "author": "Bastos",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 280,
+     "vils": 20,
+     "food": 4,
+     "wood": 9,
+     "gold": 0,
+     "stone": 5,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 620,
+     "vils": 52,
+     "food": 13,
+     "wood": 7,
+     "gold": 16,
+     "stone": 1,
+     "builder": 15
+    }
+   }
+  },
+  "ru": {
+   "feudal": {
+    "title": "Rus Feudal Aggression (S10)",
+    "author": "Valdemar1902",
+    "season": "Season 10",
+    "feudal_click": {
+     "time": 200,
+     "vils": 15,
+     "food": 6,
+     "wood": 5,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 600,
+     "vils": 36,
+     "food": 21,
+     "wood": 15,
+     "gold": 0,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "1TC FC Kremlin",
+    "author": "Ehounds",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 12,
+     "food": 4,
+     "wood": 3,
+     "gold": 0,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 29,
+     "food": 6,
+     "wood": 6,
+     "gold": 7,
+     "stone": 0,
+     "builder": 10
+    }
+   },
+   "2tc": {
+    "title": "Standard Rus 2TC",
+    "author": "Munchy",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 210,
+     "vils": 16,
+     "food": 4,
+     "wood": 0,
+     "gold": 0,
+     "stone": 10,
+     "builder": 2
+    },
+    "feudal_end": {
+     "time": 565,
+     "vils": 39,
+     "food": 12,
+     "wood": 8,
+     "gold": 9,
+     "stone": 0,
+     "builder": 10
+    }
+   }
+  },
+  "sco": {
+   "2tc": {
+    "title": "The Only SCOTS Build You'll Need To Get Conqueror - Swaggy Professor",
+    "author": "Niki45nk",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 210,
+     "vils": 17,
+     "food": 14,
+     "wood": 0,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 360,
+     "vils": 30,
+     "food": 14,
+     "wood": 13,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "sen": {
+   "feudal": {
+    "title": "3 Yatai Opener -> Feudal Aggression [VortiX]",
+    "author": "skiv",
+    "season": "Season 14",
+    "feudal_click": {
+     "time": 231,
+     "vils": 17,
+     "food": 2,
+     "wood": 6,
+     "gold": 4,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": 510,
+     "vils": 31,
+     "food": 8,
+     "wood": 16,
+     "gold": 4,
+     "stone": 0,
+     "builder": 3
+    }
+   },
+   "fc": {
+    "title": "Beasty's NEW Sengoku Build Order - Belkins",
+    "author": "Belkins",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 240,
+     "vils": 18,
+     "food": 0,
+     "wood": 10,
+     "gold": 3,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": 810,
+     "vils": 43,
+     "food": 8,
+     "wood": 6,
+     "gold": 15,
+     "stone": 0,
+     "builder": 14
+    }
+   },
+   "2tc": {
+    "title": "3Yatai + 2TC + 2Mill ups",
+    "author": "Skimsh",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 19,
+     "food": 0,
+     "wood": 10,
+     "gold": 0,
+     "stone": 5,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": null,
+     "vils": 22,
+     "food": 5,
+     "wood": 12,
+     "gold": 5,
+     "stone": 0,
+     "builder": 0
+    }
+   }
+  },
+  "tug": {
+   "feudal": {
+    "title": "Feudal Aggro with Raider and Healer Elephants",
+    "author": "Eldritch",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 200,
+     "vils": 16,
+     "food": 6,
+     "wood": 4,
+     "gold": 1,
+     "stone": 0,
+     "builder": 5
+    },
+    "feudal_end": {
+     "time": 430,
+     "vils": 27,
+     "food": 16,
+     "wood": 8,
+     "gold": 2,
+     "stone": 0,
+     "builder": 1
+    }
+   },
+   "fc": {
+    "title": "Tughlaq Fast Castle (DLC RELEASE VERSION)",
+    "author": "Valdemar1902",
+    "season": "Season 11",
+    "feudal_click": {
+     "time": 220,
+     "vils": 15,
+     "food": 11,
+     "wood": 0,
+     "gold": 4,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 435,
+     "vils": 19,
+     "food": 6,
+     "wood": 9,
+     "gold": 4,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "2tc": {
+    "title": "Tughlaq fort boom into raider elephants",
+    "author": "JampiX",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": null,
+     "vils": 13,
+     "food": 3,
+     "wood": 0,
+     "gold": 0,
+     "stone": 7,
+     "builder": 3
+    },
+    "feudal_end": {
+     "time": 660,
+     "vils": 28,
+     "food": 5,
+     "wood": 0,
+     "gold": 12,
+     "stone": 0,
+     "builder": 11
+    }
+   }
+  },
+  "zx": {
+   "feudal": {
+    "title": "Zhu XI Feudal Agro - Beastyqt",
+    "author": "Krayt",
+    "season": "Season 13",
+    "feudal_click": {
+     "time": 150,
+     "vils": 11,
+     "food": 8,
+     "wood": 0,
+     "gold": 3,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 250,
+     "vils": 20,
+     "food": 8,
+     "wood": 10,
+     "gold": 2,
+     "stone": 0,
+     "builder": 0
+    }
+   },
+   "fc": {
+    "title": "Superfast Castle (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 160,
+     "vils": 12,
+     "food": 8,
+     "wood": 0,
+     "gold": 4,
+     "stone": 0,
+     "builder": 0
+    },
+    "feudal_end": {
+     "time": 320,
+     "vils": 21,
+     "food": 12,
+     "wood": 5,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    }
+   },
+   "2tc": {
+    "title": "Song 2TC (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "feudal_click": {
+     "time": 240,
+     "vils": 17,
+     "food": 4,
+     "wood": 5,
+     "gold": 0,
+     "stone": 4,
+     "builder": 4
+    },
+    "feudal_end": {
+     "time": 330,
+     "vils": 21,
+     "food": 7,
+     "wood": 10,
+     "gold": 0,
+     "stone": 4,
+     "builder": 0
+    }
+   }
+  }
+ }
+}

@@ -31,6 +31,24 @@ def test_unknown_civ_is_flagged():
     assert "Make NO claims" in k.matchup_facts("Abbasid Dynasty", None)
 
 
+def test_opening_split():
+    saved = dict(k._OPENINGS)
+    k._OPENINGS.clear()
+    k._OPENINGS["ru"] = {"fc": {"title": "1TC FC", "author": "X", "season": "Season 13",
+                                "feudal_click": {"time": 245, "vils": 20, "food": 12, "wood": 3, "gold": 0,
+                                                 "stone": 0, "builder": 5},
+                                "feudal_end": {"time": 500, "vils": 30, "food": 14, "wood": 8, "gold": 8,
+                                               "stone": 0, "builder": 0}}}
+    try:
+        s = k.opening_split("Rus", "fc")
+        assert s.startswith("Clicking Feudal: 20 vils at 4:05 = 12 food / 3 wood / 5 building."), s
+        assert "End of Feudal: 30 vils at 8:20 = 14 food / 8 wood / 8 gold." in s and '"1TC FC" by X' in s
+        assert k.opening_split("Rus", "2tc") is None and k.opening_split("Unknown", "fc") is None
+    finally:
+        k._OPENINGS.clear()
+        k._OPENINGS.update(saved)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
