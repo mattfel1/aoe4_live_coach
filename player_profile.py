@@ -39,9 +39,12 @@ def _fmt(s) -> str:
 # key -> (applies to this game?, did it happen?, short label, coaching instruction)
 CHECKS = {
     "counter": (
-        lambda g: g.get("counter") is not None,
-        lambda g: g["counter"]["made"] < 0.5 * g["counter"]["count"],
-        "Didn't build the counter to their main unit",
+        # Only games with fights once their main unit was out: no fights, no evidence.
+        lambda g: bool((g.get("counter") or {}).get("fights")),
+        # Too few counters AND it cost you: lost more than you killed in those fights.
+        lambda g: (g["counter"]["made"] < 0.5 * g["counter"]["count"]
+                   and g["counter"]["fight_lost"] > g["counter"]["fight_killed"]),
+        "Didn't build the counter to their main unit, and lost fights to it",
         "This player keeps NOT building the counter to the opponent's main unit. As soon as "
         "enemy units are visible, name the counter from the player's units and tell them to "
         "switch production to it now; repeat it until they have.",
@@ -121,7 +124,10 @@ def details(g: dict) -> str:
         their = _fmt(g["their_castle"]) if g.get("their_castle") is not None else "-"
         bits.append(f"Castle {_fmt(g['castle'])} vs {their}")
     if c:
-        bits.append(f"{c['count']} {c['unit']} vs {c['made']} of your counters")
+        bit = f"{c['count']} {c['unit']} vs {c['made']} of your counters"
+        if c.get("fights"):
+            bit += f" (fights after: lost {c['fight_lost']}, killed {c['fight_killed']})"
+        bits.append(bit)
     return "; ".join(bits)
 
 

@@ -29,13 +29,18 @@ def test_only_recent_games_count():
 
 
 def test_counter_and_notes():
-    miss = dict(counter={"unit": "Keshik", "count": 89, "answers": ["Spearman"], "made": 0})
-    ok = dict(counter={"unit": "Keshik", "count": 89, "answers": ["Spearman"], "made": 60})
-    p = prof(game(1, **miss), game(2), game(3, **miss), game(4, **ok))
+    def c(made, lost, killed, fights=3):
+        return dict(counter={"unit": "Keshik", "count": 89, "answers": ["Spearman"], "made": made,
+                             "fights": fights, "fight_lost": lost, "fight_killed": killed})
+    miss = c(0, 3000, 1000)
+    won_anyway = c(0, 1000, 3000)   # no counters, but won the fights: not a weakness
+    built = c(60, 3000, 1000)       # built them, still lost: not this weakness
+    no_fights = c(0, 0, 0, fights=0)
+    p = prof(game(1, **miss), game(2, **won_anyway), game(3, **miss), game(4, **built), game(5, **no_fights))
     ws = pp.weaknesses(p)
-    assert ws[0]["key"] == "counter" and (ws[0]["hits"], ws[0]["games"]) == (2, 3)
+    assert ws[0]["key"] == "counter" and (ws[0]["hits"], ws[0]["games"]) == (2, 4), ws
     notes = pp.coach_notes(p)
-    assert "counter to the opponent's main unit" in notes and "2 of last 3" in notes
+    assert "counter to the opponent's main unit" in notes and "2 of last 4" in notes
 
 
 def test_alert_covered_weaknesses_stay_out_of_prompts():

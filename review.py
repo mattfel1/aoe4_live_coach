@@ -332,16 +332,25 @@ def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
         for k, (n, u) in army(f).items():
             theirs.setdefault(k, [0, u])[0] += n
     my_total, their_total = sum(n for n, _ in mine.values()), sum(n for n, _ in theirs.values())
+    fs = fights(me, foes)
     counter = None
     if their_total:
         n, e = max(theirs.values(), key=lambda x: x[0])
         if n >= 15 and n / their_total >= 0.25 and e["class"]:
             answers = [u for u in knowledge.units(me["civilization"]) if knowledge.beats(u, e)]
+            # How the fights went once their main unit was on the field: not building the
+            # counter only matters if it cost you.
+            first = min((t for f in foes for b in f["build_order"]
+                         if knowledge.unit_by_pbgid(f["civilization"]).get(b.get("pbgid"), {}).get("id") == e["id"]
+                         for t in b.get("finished", [])), default=0)
+            later = [f for f in fs if f["end"] >= first]
             counter = {"unit": nice(e), "count": n,
                        "answers": [nice(u) for u in answers],
-                       "made": sum(mine.get(u["id"], [0])[0] for u in answers)}
+                       "made": sum(mine.get(u["id"], [0])[0] for u in answers),
+                       "fights": len(later),
+                       "fight_lost": sum(f["me"]["value"] for f in later),
+                       "fight_killed": sum(f["them"]["value"] for f in later)}
 
-    fs = fights(me, foes)
     return {
         "game_id": summary["game_id"],
         "started": summary.get("started_at"),
