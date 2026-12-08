@@ -30,6 +30,7 @@ TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
 PLAN_WAIT_SECS = 30  # if the loading screen was missed, pick the opening this far into the game
 API_POLL_SECS = 15  # how often to ask aoe4world for the ongoing game while waiting for one
 REVIEW_WAIT_SECS = 300  # how long to wait for aoe4world's post-game summary
+LATE_PLAN_SECS = 90  # after a mid-game restart, don't announce an opening this late
 LATE_CASTLE_TARGET = 600  # AGE UP nag for Castle by 10:00 when reviews keep showing a late Castle
 # aoe4world profile id (the number in aoe4world.com/players/<id>-Name). .env is loaded by samba.
 PROFILE_ID = os.environ.get("COACH_PROFILE_ID", "").strip() or None
@@ -143,7 +144,9 @@ class Coach:
         """Post-game breakdown in the background: aoe4world needs a minute or two to publish
         the game summary, so review.run waits for it (up to REVIEW_WAIT_SECS)."""
         gid = self.api_game["game_id"] if self.api_game else None
-        dirs = [self.log_dir]
+        # With a game id, let the review find every log folder of this game by time (a
+        # mid-game restart splits one game over two folders).
+        dirs = None if gid else [self.log_dir]
 
         def job():
             try:
@@ -279,6 +282,9 @@ class Coach:
             key, reason = res
             self.plan_key = key
             self.rules.plan = self.plan(key)
+            if self.in_game and self.last_t > LATE_PLAN_SECS:  # coach restarted mid-game
+                print(f"(opening pick {PLANS[key]['name']} not shown: game already underway)")
+                return
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
             self.plan_msg = f"{self.my_civ} vs {self.enemy_civ or '?'}: {msg}"
             self._log_plan()
