@@ -154,6 +154,22 @@ def fights(me: dict, foes: list[dict], gap: float = 25, min_deaths: int = 6) -> 
     return out
 
 
+def alive_at(p: dict, t: float) -> tuple[int, int]:
+    """(army value in resources, villagers) this player had alive at time t."""
+    idx = knowledge.unit_by_pbgid(p["civilization"])
+    value = vils = 0
+    for b in p["build_order"]:
+        icon = b.get("icon", "")
+        if b.get("type") != "Unit":
+            continue
+        n = sum(x <= t for x in b.get("finished", [])) - sum(x <= t for x in b.get("destroyed", []))
+        if "villager" in icon:
+            vils += n
+        elif not EXCLUDE.search(icon):
+            value += n * (idx.get(b.get("pbgid")) or {}).get("cost", 0)
+    return max(value, 0), max(vils, 0)
+
+
 def _losses(s: dict) -> str:
     parts = [f"{n} {u}" for u, n in s["units"].most_common(3)]
     if s["vils"]:
@@ -189,6 +205,14 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         mine = fmt(my_ages[n]) if n in my_ages else "-"
         theirs = ", ".join(fmt(ages(f)[n]) if n in ages(f) else "-" for f in foes)
         L.append(f"- {label}: you {mine}, them {theirs}")
+        # Context: a later age-up is fine if you used the time to get ahead somewhere else.
+        times = sorted({x for x in [my_ages.get(n)] + [ages(f).get(n) for f in foes] if x})
+        if n >= 3 and len(times) >= 2:
+            for t in (times[0], times[-1]):
+                mv, mvil = alive_at(me, t)
+                tv = sum(alive_at(f, t)[0] for f in foes)
+                tvil = sum(alive_at(f, t)[1] for f in foes)
+                L.append(f"  - at {fmt(t)}: army value you {mv} vs them {tv}; villagers you {mvil} vs them {tvil}")
 
     # Villagers
     vil = [b for b in me["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")]
@@ -375,11 +399,14 @@ def ai_fixes(report: str) -> str | None:
 game data. Using ONLY facts in this report (no outside claims about civs or balance), give the
 3 most impactful things for the player to fix next game, most important first. Each one line,
 max 25 words, concrete (times, unit names, numbers). No praise, no intro.
-Weigh every section: age-up timing vs the opponent, army composition vs the counter lists
+Weigh every section: age-up timing vs the opponent (a later age-up is only a mistake if it was
+over a minute later AND the player wasn't ahead in army value or villagers at those times; then
+it was a trade, not a mistake), army composition vs the counter lists
 (making a unit the opponent massed counters for, or too few of the units that counter their
 main army, is usually the most costly mistake), fights lost on trade, banked resources, idle
-villagers, production gaps. If a Trends section is present, a problem that also happened in
-this game AND keeps recurring there comes first; say it is recurring.
+villagers, production gaps. Every fix must be about something that happened in THIS game.
+Only the problems listed after "Recurring problems that happened again this game" may be called
+recurring, and those come first; ignore the rest of the Trends section.
 
 {report}"""
     try:
@@ -389,16 +416,18 @@ this game AND keeps recurring there comes first; say it is recurring.
         return None
 
 
-def with_trends(report: str) -> str:
+def with_trends(report: str, gid) -> str:
     """Insert the recent-games trend section after the 2-line header."""
     p = player_profile.load()
     lines = player_profile.trend_lines(p)
     if len(player_profile.recent(p)) < 2 or not lines:
         return report
     games = [f"  {i + 1}. {player_profile.details(g)}" for i, g in enumerate(player_profile.recent(p))]
+    again = player_profile.repeated_in(gid, p)
+    again_line = "Recurring problems that happened again this game: " + ("; ".join(again) if again else "none")
     head, _, rest = report.partition("\n\n")
     return (f"{head}\n\n## Trends (last {len(games)} games, oldest first; x = happened)\n"
-            + "\n".join(lines) + "\n" + "\n".join(games) + f"\n\n{rest}")
+            + "\n".join(lines) + "\n" + "\n".join(games) + f"\n**{again_line}**\n\n{rest}")
 
 
 def rebuild_profile(pid: str) -> None:
@@ -436,7 +465,7 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
     reads = load_reads(dirs)
     report = build(summary, pid, reads)
     player_profile.add(metrics(summary, pid, reads))
-    report = with_trends(report)
+    report = with_trends(report, gid)
     if ai:
         fixes = ai_fixes(report)
         if fixes:  # after the 2-line header

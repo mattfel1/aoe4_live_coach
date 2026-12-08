@@ -103,6 +103,20 @@ def weaknesses(p: dict | None = None) -> list[dict]:
     return sorted(out, key=lambda w: -w["hits"] / w["games"])
 
 
+def repeated_in(game_id, p: dict | None = None) -> list[str]:
+    """Labels of recurring weaknesses that also happened in this game."""
+    p = p or load()
+    g = p["games"].get(str(game_id))
+    if not g:
+        return []
+    out = []
+    for w in weaknesses(p):
+        applies, hit = CHECKS[w["key"]][:2]
+        if applies(g) and hit(g):
+            out.append(f"{w['label']} ({w['hits']} of last {w['games']})")
+    return out
+
+
 def trend_lines(p: dict | None = None) -> list[str]:
     """Every check over recent games, for the top of the review."""
     lines = []
