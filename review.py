@@ -170,6 +170,38 @@ def alive_at(p: dict, t: float) -> tuple[int, int]:
     return max(value, 0), max(vils, 0)
 
 
+def age_trade(me: dict, foes: list[dict], n: int, end: float, step: float = 20) -> dict | None:
+    """Was being later to age n than the opponent a good trade? While you're the age behind,
+    your army should be at least as big as theirs: you spent the resources on units instead.
+    Returns None if you weren't late, else {late_s, from, to, behind_at, you, them} where
+    behind_at is the first moment your army fell clearly behind (None = it never did)."""
+    mine = ages(me).get(n)
+    theirs = min((ages(f)[n] for f in foes if n in ages(f)), default=None)
+    if theirs is None or (mine is not None and mine - theirs <= 30):
+        return None
+    to = mine if mine is not None else end
+    out = {"late_s": round(to - theirs), "from": theirs, "to": to, "behind_at": None,
+           "never": mine is None, "you": 0, "them": 0}
+    t = theirs
+    while t <= to:
+        you = alive_at(me, t)[0]
+        them = sum(alive_at(f, t)[0] for f in foes)
+        if them - you > 200 and you < 0.9 * them:  # clearly behind, not noise
+            out.update(behind_at=t, you=you, them=them)
+            break
+        t += step
+    return out
+
+
+def age_trade_line(label: str, a: dict) -> str:
+    late = f"{a['late_s']}s" if not a["never"] else "never reached it"
+    if a["behind_at"] is None:
+        return (f"  - Later {label} ({late}) was a fair trade: your army stayed at least even "
+                f"with theirs until you aged up.")
+    return (f"  - Later {label} ({late}) cost you: at {fmt(a['behind_at'])}, still an age behind, your army "
+            f"was {a['you']} vs their {a['them']}. Those resources should have gone into aging up.")
+
+
 def _losses(s: dict) -> str:
     parts = [f"{n} {u}" for u, n in s["units"].most_common(3)]
     if s["vils"]:
@@ -205,14 +237,9 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         mine = fmt(my_ages[n]) if n in my_ages else "-"
         theirs = ", ".join(fmt(ages(f)[n]) if n in ages(f) else "-" for f in foes)
         L.append(f"- {label}: you {mine}, them {theirs}")
-        # Context: a later age-up is fine if you used the time to get ahead somewhere else.
-        times = sorted({x for x in [my_ages.get(n)] + [ages(f).get(n) for f in foes] if x})
-        if n >= 3 and len(times) >= 2:
-            for t in (times[0], times[-1]):
-                mv, mvil = alive_at(me, t)
-                tv = sum(alive_at(f, t)[0] for f in foes)
-                tvil = sum(alive_at(f, t)[1] for f in foes)
-                L.append(f"  - at {fmt(t)}: army value you {mv} vs them {tv}; villagers you {mvil} vs them {tvil}")
+        a = age_trade(me, foes, n, summary.get("duration", 0))
+        if a:
+            L.append(age_trade_line(label, a))
 
     # Villagers
     vil = [b for b in me["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")]
@@ -383,6 +410,8 @@ def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
         "team": len(summary["players"]) > 2,
         "result": me.get("result"),
         "castle": my_ages.get(3), "their_castle": their_castle,
+        "castle_trade": (lambda a: None if a is None else ("bad" if a["behind_at"] is not None else "fair"))(
+            age_trade(me, foes, 3, summary.get("duration", 0))),
         "vil_gap_s": round(gaps), "vils_lost": sum(len(b.get("destroyed", [])) for b in me["build_order"]
                                                     if b.get("type") == "Unit" and "villager" in b.get("icon", "")),
         "float_min": round(over * 20 / 60, 1),
@@ -399,9 +428,8 @@ def ai_fixes(report: str) -> str | None:
 game data. Using ONLY facts in this report (no outside claims about civs or balance), give the
 3 most impactful things for the player to fix next game, most important first. Each one line,
 max 25 words, concrete (times, unit names, numbers). No praise, no intro.
-Weigh every section: age-up timing vs the opponent (a later age-up is only a mistake if it was
-over a minute later AND the player wasn't ahead in army value or villagers at those times; then
-it was a trade, not a mistake), army composition vs the counter lists
+Weigh every section: age-up timing vs the opponent (a later age-up is only a mistake when the
+report says it "cost you"; "a fair trade" is NOT a mistake, don't mention it), army composition vs the counter lists
 (making a unit the opponent massed counters for, or too few of the units that counter their
 main army, is usually the most costly mistake), fights lost on trade, banked resources, idle
 villagers, production gaps. Every fix must be about something that happened in THIS game.

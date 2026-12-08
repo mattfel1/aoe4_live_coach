@@ -15,7 +15,7 @@ def prof(*games):
 
 
 def test_needs_two_hits_and_half():
-    late = dict(castle=700, their_castle=500)
+    late = dict(castle=700, their_castle=500, castle_trade="bad")
     assert not pp.weaknesses(prof(game(1, **late)))                       # one game: not a pattern
     assert [w["key"] for w in pp.weaknesses(prof(game(1, **late), game(2, **late)))] == ["late_castle"]
     ws = pp.weaknesses(prof(game(1, **late), game(2, **late), game(3), game(4), game(5)))
@@ -23,7 +23,7 @@ def test_needs_two_hits_and_half():
 
 
 def test_only_recent_games_count():
-    late = dict(castle=700, their_castle=500)
+    late = dict(castle=700, their_castle=500, castle_trade="bad")
     p = prof(game(1, **late), game(2, **late), *(game(i) for i in range(3, 8)))
     assert not pp.weaknesses(p)                                            # old habit, fixed since
 

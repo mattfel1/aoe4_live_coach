@@ -50,12 +50,13 @@ CHECKS = {
         "switch production to it now; repeat it until they have.",
     ),
     "late_castle": (
-        lambda g: g.get("their_castle") is not None or g.get("castle") is not None,
-        lambda g: g.get("castle") is None or (g.get("their_castle") is not None
-                                              and g["castle"] - g["their_castle"] > 60),
-        "Castle Age over a minute behind the opponent",
-        "This player usually reaches Castle Age late. From the mid-Feudal on, push them to "
-        "save for and click Castle.",
+        # Late is fine while your army stays even with theirs; it's a mistake once you fall
+        # behind in army while still in Feudal (review.age_trade).
+        lambda g: g.get("their_castle") is not None,
+        lambda g: g.get("castle_trade") == "bad",
+        "Late to Castle and fell behind in army while still in Feudal",
+        "This player goes Castle late and falls behind in army while doing it. Once the "
+        "opponent is in Castle Age, push them to click Castle instead of adding more Feudal units.",
     ),
     "spread_army": (
         lambda g: True,
