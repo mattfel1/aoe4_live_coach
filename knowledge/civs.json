@@ -10,6 +10,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108168
     ]
@@ -24,6 +25,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      199736,
      199738,
@@ -41,6 +43,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      199706,
      199707,
@@ -55,8 +58,9 @@
     "unique": true,
     "bonus": [
      "+11 vs light melee infantry",
-     "+11 vs light gunpowder infantry"
+     "+11 vs light gunpowder"
     ],
+    "cost": 230,
     "pbgids": [
      199999,
      200000,
@@ -73,6 +77,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      199715,
      199716,
@@ -89,6 +94,7 @@
      "+14 vs cavalry",
      "+10 vs siege"
     ],
+    "cost": 220,
     "pbgids": [
      200051,
      200052
@@ -101,6 +107,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      199745
     ]
@@ -114,6 +121,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      199711,
      199712
@@ -126,6 +134,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 140,
     "pbgids": [
      199721,
      199722
@@ -138,6 +147,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      200107
     ]
@@ -149,6 +159,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      199719,
      199720
@@ -163,6 +174,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      199723
     ]
@@ -176,6 +188,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      199743
     ]
@@ -190,6 +203,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      199713
     ]
@@ -201,6 +215,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      199714
     ]
@@ -216,6 +231,7 @@
     "bonus": [
      "+3 vs melee"
     ],
+    "cost": 60,
     "pbgids": [
      2146044
     ]
@@ -230,6 +246,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      2191193,
      5864359,
@@ -247,6 +264,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      3600109,
      4326724,
@@ -260,6 +278,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2145221
     ]
@@ -273,6 +292,7 @@
     "bonus": [
      "+8 vs infantry light"
     ],
+    "cost": 120,
     "pbgids": [
      2146020
     ]
@@ -284,6 +304,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2528652
     ]
@@ -297,6 +318,7 @@
     "bonus": [
      "+13 vs cavalry"
     ],
+    "cost": 180,
     "pbgids": [
      6946920,
      7844054,
@@ -313,6 +335,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      3677103,
      4128483,
@@ -326,6 +349,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      3260271,
      8987181
@@ -338,6 +362,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      3961697
     ]
@@ -351,6 +376,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      3802575,
      7892137
@@ -363,6 +389,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 140,
     "pbgids": [
      3255471,
      7313360
@@ -377,6 +404,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      2890619
     ]
@@ -390,6 +418,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2539420
     ]
@@ -401,6 +430,7 @@
     "class": "Siege",
     "unique": true,
     "bonus": [],
+    "cost": 1000,
     "pbgids": [
      2141356
     ]
@@ -415,6 +445,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      3302284
     ]
@@ -426,6 +457,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      3891093
     ]
@@ -442,6 +474,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 90,
     "pbgids": [
      4820556,
      5995641,
@@ -459,6 +492,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      4097251,
      4797287,
@@ -473,8 +507,9 @@
     "unique": false,
     "bonus": [
      "+11 vs light melee infantry",
-     "+11 vs light gunpowder infantry"
+     "+11 vs light gunpowder"
     ],
+    "cost": 220,
     "pbgids": [
      2104155,
      2104156,
@@ -490,6 +525,7 @@
     "bonus": [
      "+13 vs cavalry"
     ],
+    "cost": 165,
     "pbgids": [
      2136950,
      2136951,
@@ -506,6 +542,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      2986328,
      3096230,
@@ -521,6 +558,7 @@
     "bonus": [
      "+4 vs ranged"
     ],
+    "cost": 115,
     "pbgids": [
      2104194,
      2104195,
@@ -534,6 +572,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 190,
     "pbgids": [
      2136775,
      2136776,
@@ -550,6 +589,7 @@
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
     ],
+    "cost": 105,
     "pbgids": [
      2104168,
      2104169,
@@ -563,6 +603,7 @@
     "class": "Light Ranged Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 145,
     "pbgids": [
      2104176,
      2104177,
@@ -578,6 +619,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 72,
     "pbgids": [
      2104190,
      2104191,
@@ -591,6 +633,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 230,
     "pbgids": [
      2104171,
      2104172,
@@ -604,6 +647,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      8185573
     ]
@@ -618,6 +662,7 @@
      "+12 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 155,
     "pbgids": [
      2136769,
      2136770,
@@ -631,6 +676,7 @@
     "class": "Light Ranged Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 72,
     "pbgids": [
      2104165,
      2104166,
@@ -646,6 +692,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 110,
     "pbgids": [
      2121101,
      2121102
@@ -661,6 +708,7 @@
      "+14 vs cavalry",
      "+10 vs siege"
     ],
+    "cost": 240,
     "pbgids": [
      2104158,
      2104159
@@ -673,6 +721,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 330,
     "pbgids": [
      5598691,
      6027069
@@ -685,6 +734,7 @@
     "class": "Siege",
     "unique": true,
     "bonus": [],
+    "cost": 260,
     "pbgids": [
      2140764
     ]
@@ -696,6 +746,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      2190555
     ]
@@ -709,6 +760,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      4075376,
      7735570
@@ -721,6 +773,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 140,
     "pbgids": [
      2136963,
      2136964
@@ -733,6 +786,7 @@
     "class": "Light Ranged Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      2136965,
      2136966
@@ -745,6 +799,7 @@
     "class": "Light Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      2104174,
      2104175
@@ -759,6 +814,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      3602537
     ]
@@ -770,6 +826,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      6782850
     ]
@@ -783,6 +840,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      2124175
     ]
@@ -796,6 +854,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2129716
     ]
@@ -807,6 +866,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      7621527,
      8390959
@@ -822,6 +882,7 @@
      "+40 vs cavalry",
      "+6 vs war elephant"
     ],
+    "cost": 680,
     "pbgids": [
      2104183
     ]
@@ -836,6 +897,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      8552218
     ]
@@ -850,6 +912,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 900,
     "pbgids": [
      2138874
     ]
@@ -861,6 +924,7 @@
     "class": "Light Ranged Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2104164
     ]
@@ -872,6 +936,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      7157228
     ]
@@ -883,6 +948,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 1000,
     "pbgids": [
      2138873
     ]
@@ -894,6 +960,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2104181
     ]
@@ -907,6 +974,7 @@
     "bonus": [
      "+12 vs heavy"
     ],
+    "cost": 1000,
     "pbgids": [
      2104184
     ]
@@ -923,6 +991,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      143708,
      143710,
@@ -940,6 +1009,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      137526,
      137553,
@@ -953,6 +1023,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108169
     ]
@@ -967,6 +1038,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      137564,
      137565,
@@ -980,6 +1052,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      137529
     ]
@@ -991,6 +1064,7 @@
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 80,
     "pbgids": [
      166629,
      166630,
@@ -1004,6 +1078,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2120982
     ]
@@ -1015,6 +1090,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      2034340
     ]
@@ -1028,6 +1104,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      206827
     ]
@@ -1041,6 +1118,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      206828
     ]
@@ -1052,6 +1130,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      137549
     ]
@@ -1065,6 +1144,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      137560,
      137561
@@ -1079,6 +1159,7 @@
     "bonus": [
      "+20 vs siege"
     ],
+    "cost": 160,
     "pbgids": [
      156312,
      156313
@@ -1091,6 +1172,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      137568,
      137569
@@ -1103,6 +1185,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      142042
     ]
@@ -1116,6 +1199,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      166611
     ]
@@ -1127,6 +1211,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 115,
     "pbgids": [
      137570,
      137574
@@ -1141,6 +1226,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      142047
     ]
@@ -1155,6 +1241,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      137559
     ]
@@ -1169,6 +1256,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      206825
     ]
@@ -1180,6 +1268,7 @@
     "class": "Ranged Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 220,
     "pbgids": [
      156416
     ]
@@ -1191,6 +1280,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      137562
     ]
@@ -1207,6 +1297,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      136069,
      136071,
@@ -1224,6 +1315,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      136040,
      136041,
@@ -1237,6 +1329,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108177
     ]
@@ -1252,6 +1345,7 @@
      "+2 vs heavy",
      "+9 vs siege"
     ],
+    "cost": 140,
     "pbgids": [
      136047,
      136048,
@@ -1265,6 +1359,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 135,
     "pbgids": [
      136056
     ]
@@ -1276,6 +1371,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      135953
     ]
@@ -1287,6 +1383,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      136168
     ]
@@ -1300,6 +1397,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      136044,
      136045
@@ -1312,6 +1410,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      136050,
      136051
@@ -1324,6 +1423,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      136052,
      136053
@@ -1338,6 +1438,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      136054
     ]
@@ -1351,6 +1452,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      136061
     ]
@@ -1362,6 +1464,7 @@
     "class": "Ranged Cavalry, Elephant",
     "unique": true,
     "bonus": [],
+    "cost": 1000,
     "pbgids": [
      2104689
     ]
@@ -1375,6 +1478,7 @@
     "bonus": [
      "+12 vs heavy"
     ],
+    "cost": 1000,
     "pbgids": [
      136091
     ]
@@ -1389,6 +1493,7 @@
      "+40 vs cavalry",
      "+6 vs war elephant"
     ],
+    "cost": 750,
     "pbgids": [
      136090
     ]
@@ -1403,6 +1508,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      136043
     ]
@@ -1414,6 +1520,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      136046
     ]
@@ -1427,6 +1534,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      166403,
      166404,
@@ -1441,6 +1549,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108170
     ]
@@ -1455,6 +1564,7 @@
      "+20 vs cavalry",
      "+4 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      166417,
      166419,
@@ -1471,6 +1581,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      166398,
      166399,
@@ -1484,6 +1595,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2104832
     ]
@@ -1498,6 +1610,7 @@
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
     ],
+    "cost": 90,
     "pbgids": [
      166389,
      166390,
@@ -1511,6 +1624,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      128524
     ]
@@ -1522,6 +1636,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      166423
     ]
@@ -1535,6 +1650,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      166394,
      166395
@@ -1547,6 +1663,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      166401,
      166402
@@ -1561,6 +1678,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      166407
     ]
@@ -1572,6 +1690,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      166408
     ]
@@ -1585,6 +1704,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      166411
     ]
@@ -1599,6 +1719,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      166392
     ]
@@ -1610,6 +1731,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      166397
     ]
@@ -1621,6 +1743,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      166410
     ]
@@ -1634,6 +1757,7 @@
     "bonus": [
      "+5 vs cavalry"
     ],
+    "cost": 100,
     "pbgids": [
      2122350
     ]
@@ -1648,6 +1772,7 @@
      "+12 vs light melee infantry",
      "+12 vs light gunpowder"
     ],
+    "cost": 90,
     "pbgids": [
      2122538
     ]
@@ -1664,6 +1789,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      132299,
      132301,
@@ -1681,6 +1807,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      132269,
      132270,
@@ -1694,6 +1821,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108171
     ]
@@ -1708,6 +1836,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      132276,
      132277,
@@ -1721,6 +1850,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      132279,
      132280,
@@ -1734,6 +1864,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      132290
     ]
@@ -1747,6 +1878,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      132231,
      132273
@@ -1759,6 +1891,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      132307
     ]
@@ -1770,6 +1903,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      132282,
      132283
@@ -1784,6 +1918,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      132284
     ]
@@ -1795,6 +1930,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      132286
     ]
@@ -1809,6 +1945,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 750,
     "pbgids": [
      1907351
     ]
@@ -1820,6 +1957,7 @@
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [],
+    "cost": 725,
     "pbgids": [
      1905982
     ]
@@ -1833,6 +1971,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      132292
     ]
@@ -1847,6 +1986,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 900,
     "pbgids": [
      165175
     ]
@@ -1858,6 +1998,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      132274
     ]
@@ -1869,6 +2010,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      132291
     ]
@@ -1885,6 +2027,7 @@
      "+8 vs ranged",
      "+8 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      5167713,
      6017151,
@@ -1902,6 +2045,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      2272343,
      4618916,
@@ -1919,6 +2063,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      2319209,
      5053861,
@@ -1932,6 +2077,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      6684475
     ]
@@ -1943,6 +2089,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 140,
     "pbgids": [
      5069738,
      6151739,
@@ -1956,6 +2103,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      9002143,
      9002144,
@@ -1969,6 +2117,7 @@
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 50,
     "pbgids": [
      9002140
     ]
@@ -1980,6 +2129,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      8432239
     ]
@@ -1991,6 +2141,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 175,
     "pbgids": [
      9001189,
      9001190,
@@ -2006,6 +2157,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      2233442,
      5730234
@@ -2018,6 +2170,7 @@
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      9004775,
      9004776
@@ -2030,6 +2183,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      3443807,
      5174785
@@ -2044,6 +2198,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      5117293
     ]
@@ -2057,6 +2212,7 @@
     "bonus": [
      "+3 vs cavalry"
     ],
+    "cost": 0,
     "pbgids": [
      9004747,
      9004749
@@ -2069,6 +2225,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      8610159
     ]
@@ -2082,6 +2239,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2574905
     ]
@@ -2093,6 +2251,7 @@
     "class": "Siege",
     "unique": true,
     "bonus": [],
+    "cost": 400,
     "pbgids": [
      6195268
     ]
@@ -2107,6 +2266,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      7965830
     ]
@@ -2118,6 +2278,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2824028
     ]
@@ -2134,6 +2295,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      5000076,
      5000077,
@@ -2148,6 +2310,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      5000111
     ]
@@ -2162,6 +2325,7 @@
      "+7 vs ranged",
      "+7 vs siege"
     ],
+    "cost": 95,
     "pbgids": [
      5000087,
      5000088,
@@ -2175,6 +2339,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 160,
     "pbgids": [
      5000070
     ]
@@ -2186,6 +2351,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      128524
     ]
@@ -2200,6 +2366,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 95,
     "pbgids": [
      500060,
      5000059,
@@ -2213,6 +2380,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      5000107
     ]
@@ -2226,6 +2394,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      500064,
      5000065
@@ -2238,6 +2407,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      5000080,
      5000081
@@ -2250,6 +2420,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      5000067,
      9001958
@@ -2262,6 +2433,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      5000092,
      5000093
@@ -2276,6 +2448,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      5000113
     ]
@@ -2287,6 +2460,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      5000097
     ]
@@ -2300,6 +2474,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      5000115
     ]
@@ -2311,6 +2486,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      5000283,
      5000284
@@ -2326,6 +2502,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      5000108
     ]
@@ -2337,6 +2514,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      5000109
     ]
@@ -2350,6 +2528,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 100,
     "pbgids": [
      136918
     ]
@@ -2364,6 +2543,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      134743,
      134745,
@@ -2381,6 +2561,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      134713,
      134714,
@@ -2394,6 +2575,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108172
     ]
@@ -2407,6 +2589,7 @@
     "bonus": [
      "+6 vs heavy"
     ],
+    "cost": 110,
     "pbgids": [
      134727,
      134728,
@@ -2423,6 +2606,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      134721,
      134722,
@@ -2436,6 +2620,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      134700
     ]
@@ -2447,6 +2632,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      134751
     ]
@@ -2460,6 +2646,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      134717,
      134719
@@ -2472,6 +2659,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      134725,
      134726
@@ -2484,6 +2672,7 @@
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      136941,
      168401
@@ -2498,6 +2687,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      134729
     ]
@@ -2511,6 +2701,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      134735
     ]
@@ -2522,6 +2713,7 @@
     "class": "Heavy Ranged Gunpowder Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 300,
     "pbgids": [
      9002002
     ]
@@ -2536,6 +2728,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      165170
     ]
@@ -2547,6 +2740,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      134720
     ]
@@ -2562,6 +2756,7 @@
     "bonus": [
      "+4 vs infantry"
     ],
+    "cost": 120,
     "pbgids": [
      2121967,
      2121968,
@@ -2579,6 +2774,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      3688536,
      4830033,
@@ -2593,6 +2789,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2140594
     ]
@@ -2607,6 +2804,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      2314729,
      2691843,
@@ -2620,6 +2818,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      2143512
     ]
@@ -2631,6 +2830,7 @@
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 80,
     "pbgids": [
      2127199,
      2127200,
@@ -2646,6 +2846,7 @@
     "bonus": [
      "+5 vs melee"
     ],
+    "cost": 0,
     "pbgids": [
      2151449
     ]
@@ -2657,6 +2858,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      5450004
     ]
@@ -2668,6 +2870,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 250,
     "pbgids": [
      2127064
     ]
@@ -2682,6 +2885,7 @@
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
     ],
+    "cost": 65,
     "pbgids": [
      3427645,
      7635493,
@@ -2698,6 +2902,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 120,
     "pbgids": [
      2127061
     ]
@@ -2709,6 +2914,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 80,
     "pbgids": [
      6891673
     ]
@@ -2720,6 +2926,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      3600511
     ]
@@ -2733,6 +2940,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      8461993
     ]
@@ -2744,6 +2952,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 250,
     "pbgids": [
      4489795,
      6119866
@@ -2758,6 +2967,7 @@
     "bonus": [
      "+9 vs heavy"
     ],
+    "cost": 140,
     "pbgids": [
      2121972,
      2121980
@@ -2770,6 +2980,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      2124341
     ]
@@ -2783,6 +2994,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      4856887
     ]
@@ -2797,6 +3009,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      7319578
     ]
@@ -2808,6 +3021,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      4137773
     ]
@@ -2819,6 +3033,7 @@
     "class": "Heavy Ranged Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2124339
     ]
@@ -2830,6 +3045,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      2143534
     ]
@@ -2846,6 +3062,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      3058724,
      3508858,
@@ -2863,6 +3080,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      4220886,
      7079577,
@@ -2876,6 +3094,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2145246
     ]
@@ -2890,6 +3109,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      5028115,
      5400180,
@@ -2908,6 +3128,7 @@
      "+14 vs gaia",
      "+11 vs heavy"
     ],
+    "cost": null,
     "pbgids": [
      2136265
     ]
@@ -2921,6 +3142,7 @@
     "bonus": [
      "+10 vs animal huntable"
     ],
+    "cost": null,
     "pbgids": [
      2136262
     ]
@@ -2932,6 +3154,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2681511,
      2955885,
@@ -2945,6 +3168,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      132290
     ]
@@ -2958,6 +3182,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      2775102,
      3411385
@@ -2970,6 +3195,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      5678117
     ]
@@ -2983,6 +3209,7 @@
     "bonus": [
      "+10 vs animal huntable"
     ],
+    "cost": null,
     "pbgids": [
      2136358
     ]
@@ -2999,6 +3226,7 @@
      "+14 vs gaia",
      "+11 vs heavy"
     ],
+    "cost": null,
     "pbgids": [
      2136359
     ]
@@ -3012,6 +3240,7 @@
     "bonus": [
      "+8 vs spearman"
     ],
+    "cost": 190,
     "pbgids": [
      2143628,
      2143629
@@ -3027,6 +3256,7 @@
      "+7 vs crossbowman",
      "+13 vs siege"
     ],
+    "cost": 200,
     "pbgids": [
      2143835,
      2143836
@@ -3039,6 +3269,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      3372074,
      5634655
@@ -3053,6 +3284,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      7879044
     ]
@@ -3064,6 +3296,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      7704205
     ]
@@ -3078,6 +3311,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 750,
     "pbgids": [
      6131332
     ]
@@ -3089,6 +3323,7 @@
     "class": "Siege, Gunpowder",
     "unique": true,
     "bonus": [],
+    "cost": 725,
     "pbgids": [
      6779101
     ]
@@ -3102,6 +3337,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2991967
     ]
@@ -3116,6 +3352,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 900,
     "pbgids": [
      7585237
     ]
@@ -3127,6 +3364,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      8743649
     ]
@@ -3138,6 +3376,7 @@
     "class": "Heavy Siege Cavalry, Hero",
     "unique": true,
     "bonus": [],
+    "cost": null,
     "pbgids": [
      2136361
     ]
@@ -3151,6 +3390,7 @@
     "bonus": [
      "+10 vs infantry"
     ],
+    "cost": null,
     "pbgids": [
      2136360
     ]
@@ -3162,6 +3402,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      8752136
     ]
@@ -3178,6 +3419,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      9003949,
      9003952,
@@ -3192,6 +3434,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      9003965
     ]
@@ -3205,6 +3448,7 @@
     "bonus": [
      "+6 vs melee infantry"
     ],
+    "cost": 225,
     "pbgids": [
      9003960,
      9003968,
@@ -3221,6 +3465,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 95,
     "pbgids": [
      9004160,
      9004164,
@@ -3234,6 +3479,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      9004191,
      9004192,
@@ -3248,9 +3494,10 @@
     "unique": true,
     "bonus": [
      "+7 vs light melee infantry",
-     "+5 vs light gunpowder infantry",
+     "+5 vs light gunpowder",
      "+1 vs ranged"
     ],
+    "cost": 70,
     "pbgids": [
      9004188,
      9004189,
@@ -3264,6 +3511,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      9004017
     ]
@@ -3277,6 +3525,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      9003913,
      9003914
@@ -3289,6 +3538,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      9003928,
      9003929
@@ -3301,6 +3551,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      9003931
     ]
@@ -3314,6 +3565,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      9003940
     ]
@@ -3325,6 +3577,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 400,
     "pbgids": [
      9003963
     ]
@@ -3339,6 +3592,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      9003911
     ]
@@ -3350,6 +3604,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 270,
     "pbgids": [
      9003921
     ]
@@ -3363,6 +3618,7 @@
     "bonus": [
      "+12 vs cavalry"
     ],
+    "cost": 170,
     "pbgids": [
      9003967
     ]
@@ -3379,6 +3635,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      8999940,
      8999941,
@@ -3396,6 +3653,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      8999866,
      8999930,
@@ -3409,6 +3667,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      8999947
     ]
@@ -3420,6 +3679,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 170,
     "pbgids": [
      8999895,
      8999896,
@@ -3436,6 +3696,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      8999933,
      8999934,
@@ -3449,6 +3710,7 @@
     "class": "Heavy Melee Infantry, Healer",
     "unique": true,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      8999898,
      8999899,
@@ -3462,6 +3724,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      8999870,
      8999903,
@@ -3475,6 +3738,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      8999980
     ]
@@ -3486,6 +3750,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      8999928
     ]
@@ -3499,6 +3764,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      8999931,
      8999932
@@ -3513,6 +3779,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 120,
     "pbgids": [
      8999907,
      8999908
@@ -3527,6 +3794,7 @@
     "bonus": [
      "+9 vs melee infantry"
     ],
+    "cost": 170,
     "pbgids": [
      8999869,
      8999944
@@ -3543,6 +3811,7 @@
      "+8 vs war elephant",
      "+23 vs cavalry"
     ],
+    "cost": 110,
     "pbgids": [
      8999909,
      8999948
@@ -3555,6 +3824,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      8999939,
      8999951
@@ -3569,6 +3839,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      8999924
     ]
@@ -3580,6 +3851,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      8999946
     ]
@@ -3593,6 +3865,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      8999927
     ]
@@ -3604,6 +3877,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 260,
     "pbgids": [
      8999936,
      8999950
@@ -3619,6 +3893,7 @@
      "+16 vs gunpowder",
      "+16 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      8999910
     ]
@@ -3632,6 +3907,7 @@
     "bonus": [
      "+8 vs infantry light"
     ],
+    "cost": 300,
     "pbgids": [
      8999912
     ]
@@ -3643,6 +3919,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 180,
     "pbgids": [
      8999913
     ]
@@ -3660,6 +3937,7 @@
      "+3 vs war elephant",
      "+5 vs cavalry"
     ],
+    "cost": 90,
     "pbgids": [
      2299118,
      2304555,
@@ -3677,6 +3955,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      2284776,
      2678898,
@@ -3690,6 +3969,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108173
     ]
@@ -3703,6 +3983,7 @@
     "bonus": [
      "+4 vs ranged"
     ],
+    "cost": 120,
     "pbgids": [
      2062104,
      2062105,
@@ -3718,6 +3999,7 @@
     "bonus": [
      "+4 vs ranged"
     ],
+    "cost": 120,
     "pbgids": [
      9000342,
      9000343,
@@ -3733,6 +4015,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 75,
     "pbgids": [
      9000337,
      9000338,
@@ -3748,6 +4031,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 75,
     "pbgids": [
      2059654,
      2059655,
@@ -3761,6 +4045,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      2350796
     ]
@@ -3774,6 +4059,7 @@
     "bonus": [
      "+2 vs infantry"
     ],
+    "cost": 180,
     "pbgids": [
      2106325,
      2705913,
@@ -3790,6 +4076,7 @@
      "+10 vs scout",
      "+10 vs siege"
     ],
+    "cost": 90,
     "pbgids": [
      2073403,
      2073646,
@@ -3803,6 +4090,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      2751274
     ]
@@ -3816,6 +4104,7 @@
     "bonus": [
      "+4 vs ranged"
     ],
+    "cost": 115,
     "pbgids": [
      9000340,
      9000341
@@ -3828,6 +4117,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      2059001
     ]
@@ -3841,6 +4131,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      2589711
     ]
@@ -3854,6 +4145,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2618732
     ]
@@ -3868,6 +4160,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      2356081
     ]
@@ -3879,6 +4172,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2810898
     ]
@@ -3895,6 +4189,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 90,
     "pbgids": [
      9001037,
      9001039,
@@ -3912,6 +4207,7 @@
      "+13 vs ranged",
      "+13 vs siege"
     ],
+    "cost": 190,
     "pbgids": [
      9004208
     ]
@@ -3923,6 +4219,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 300,
     "pbgids": [
      9004207
     ]
@@ -3937,6 +4234,7 @@
      "+10 vs scout",
      "+10 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      9004206
     ]
@@ -3951,6 +4249,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 90,
     "pbgids": [
      9001003,
      9001004,
@@ -3966,6 +4265,7 @@
     "bonus": [
      "+3 vs infantry light"
     ],
+    "cost": 120,
     "pbgids": [
      9001018,
      9001019,
@@ -3982,6 +4282,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      9001012,
      9001013,
@@ -3995,6 +4296,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      9000990
     ]
@@ -4006,6 +4308,7 @@
     "class": "Siege",
     "unique": true,
     "bonus": [],
+    "cost": 260,
     "pbgids": [
      9001048
     ]
@@ -4017,6 +4320,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      9001046
     ]
@@ -4030,6 +4334,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      9001008,
      9001009
@@ -4044,6 +4349,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      9001020
     ]
@@ -4055,6 +4361,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      9001021
     ]
@@ -4068,6 +4375,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      9003232
     ]
@@ -4079,6 +4387,7 @@
     "class": "Heavy Melee Varangian Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      9001016,
      9001017
@@ -4094,6 +4403,7 @@
      "+12 vs melee infantry",
      "+13 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      9001044
     ]
@@ -4108,6 +4418,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      9001006
     ]
@@ -4122,6 +4433,7 @@
      "+55 vs infantry",
      "+55 vs war elephant"
     ],
+    "cost": 900,
     "pbgids": [
      9003231
     ]
@@ -4133,6 +4445,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 260,
     "pbgids": [
      9004244
     ]
@@ -4144,6 +4457,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      9001011
     ]
@@ -4155,6 +4469,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 1000,
     "pbgids": [
      9003230
     ]
@@ -4171,6 +4486,7 @@
      "+8 vs ranged",
      "+8 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      129569,
      129570,
@@ -4187,6 +4503,7 @@
     "bonus": [
      "+1 vs animal huntable"
     ],
+    "cost": 0,
     "pbgids": [
      129651,
      130820,
@@ -4204,6 +4521,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      129597,
      129598,
@@ -4221,6 +4539,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      129582,
      129583,
@@ -4234,6 +4553,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108174
     ]
@@ -4245,6 +4565,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      129609,
      129610,
@@ -4258,6 +4579,7 @@
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      9000100,
      9000102,
@@ -4271,6 +4593,7 @@
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      129666,
      129667,
@@ -4284,6 +4607,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      129972
     ]
@@ -4297,6 +4621,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      163621,
      163623
@@ -4309,6 +4634,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      129619,
      136255
@@ -4323,6 +4649,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      129969
     ]
@@ -4334,6 +4661,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      137169
     ]
@@ -4347,6 +4675,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      129971
     ]
@@ -4358,6 +4687,7 @@
     "class": "Siege",
     "unique": true,
     "bonus": [],
+    "cost": 400,
     "pbgids": [
      171143
     ]
@@ -4372,6 +4702,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      130773
     ]
@@ -4383,6 +4714,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      129634
     ]
@@ -4394,6 +4726,7 @@
     "class": "Siege, Khaganate Unit",
     "unique": true,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2117335
     ]
@@ -4405,6 +4738,7 @@
     "class": "Light Ranged Cavalry, Khaganate Unit",
     "unique": false,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2104798
     ]
@@ -4416,6 +4750,7 @@
     "class": "Heavy Melee Cavalry, Khaganate Unit",
     "unique": false,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2117332
     ]
@@ -4427,6 +4762,7 @@
     "class": "Light Ranged Cavalry, Khaganate Unit",
     "unique": true,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2122464
     ]
@@ -4438,6 +4774,7 @@
     "class": "Heavy Melee Infantry, Khaganate Unit",
     "unique": false,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2104796
     ]
@@ -4451,6 +4788,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 0,
     "pbgids": [
      2104797
     ]
@@ -4462,6 +4800,7 @@
     "class": "Religious Cavalry, Khaganate Unit",
     "unique": false,
     "bonus": [],
+    "cost": 0,
     "pbgids": [
      2104799
     ]
@@ -4478,6 +4817,7 @@
      "+34 vs cavalry",
      "+6 vs war elephant"
     ],
+    "cost": 160,
     "pbgids": [
      3735944,
      3834129,
@@ -4492,6 +4832,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2145247
     ]
@@ -4503,6 +4844,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 220,
     "pbgids": [
      4252958,
      6291367,
@@ -4519,6 +4861,7 @@
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
     ],
+    "cost": 160,
     "pbgids": [
      3407191,
      3838492,
@@ -4535,6 +4878,7 @@
      "+15 vs ranged",
      "+15 vs siege"
     ],
+    "cost": 240,
     "pbgids": [
      3581644,
      6249668,
@@ -4548,6 +4892,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      2367445
     ]
@@ -4559,6 +4904,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      4857694
     ]
@@ -4573,6 +4919,7 @@
      "+19 vs heavy",
      "+20 vs siege"
     ],
+    "cost": 240,
     "pbgids": [
      4526942,
      6903464
@@ -4585,6 +4932,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 480,
     "pbgids": [
      4832700,
      7628156
@@ -4597,6 +4945,7 @@
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 300,
     "pbgids": [
      2670797,
      4625630
@@ -4611,6 +4960,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      6182386
     ]
@@ -4622,6 +4972,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 100,
     "pbgids": [
      5982677
     ]
@@ -4635,6 +4986,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2998550
     ]
@@ -4649,6 +5001,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      7541634
     ]
@@ -4660,6 +5013,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 480,
     "pbgids": [
      6642514
     ]
@@ -4676,6 +5030,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      2046458,
      2046460,
@@ -4690,6 +5045,7 @@
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 160,
     "pbgids": [
      9000522,
      9000523,
@@ -4706,6 +5062,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      2046427,
      2046428,
@@ -4719,6 +5076,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108175
     ]
@@ -4730,6 +5088,7 @@
     "class": "Light Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 160,
     "pbgids": [
      2059263
     ]
@@ -4741,6 +5100,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      2034654
     ]
@@ -4755,6 +5115,7 @@
      "+12 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 165,
     "pbgids": [
      2046436,
      2046437,
@@ -4768,6 +5129,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      2046467
     ]
@@ -4781,6 +5143,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      2046432,
      2046433
@@ -4793,6 +5156,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      2046445
     ]
@@ -4806,6 +5170,7 @@
     "bonus": [
      "+10 vs cavalry"
     ],
+    "cost": 160,
     "pbgids": [
      2046435,
      2059265
@@ -4818,6 +5183,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      2046440,
      2046441
@@ -4830,6 +5196,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      2046442,
      2046443
@@ -4844,6 +5211,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      2046444
     ]
@@ -4857,6 +5225,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2046465
     ]
@@ -4870,6 +5239,7 @@
     "bonus": [
      "+125 vs infantry"
     ],
+    "cost": 1250,
     "pbgids": [
      2058832
     ]
@@ -4881,6 +5251,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      2046454
     ]
@@ -4897,6 +5268,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      133481,
      133483,
@@ -4914,6 +5286,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      133452,
      133453,
@@ -4927,6 +5300,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2108176
     ]
@@ -4938,6 +5312,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      133462,
      133463,
@@ -4954,6 +5329,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      133459,
      133460,
@@ -4969,6 +5345,7 @@
     "bonus": [
      "+4 vs cavalry"
     ],
+    "cost": 0,
     "pbgids": [
      2104839
     ]
@@ -4980,6 +5357,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      133340
     ]
@@ -4991,6 +5369,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      133489
     ]
@@ -5004,6 +5383,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      133456,
      133457
@@ -5016,6 +5396,7 @@
     "class": "Light Ranged Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      133493,
      133494
@@ -5028,6 +5409,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      133465,
      133466
@@ -5042,6 +5424,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      133467
     ]
@@ -5055,6 +5438,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      133473
     ]
@@ -5066,6 +5450,7 @@
     "class": "Religious Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      133469
     ]
@@ -5080,6 +5465,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      133455
     ]
@@ -5091,6 +5477,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 180,
     "pbgids": [
      133458
     ]
@@ -5107,6 +5494,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 85,
     "pbgids": [
      3726284,
      4491915,
@@ -5121,6 +5509,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      4322760
     ]
@@ -5132,6 +5521,7 @@
     "class": "Light Melee Infantry, Highland Warrior",
     "unique": true,
     "bonus": [],
+    "cost": 90,
     "pbgids": [
      9006761,
      9006762,
@@ -5148,6 +5538,7 @@
      "+4 vs cavalry",
      "+4 vs war elephant"
     ],
+    "cost": 110,
     "pbgids": [
      3298418,
      4042720,
@@ -5164,6 +5555,7 @@
      "+6 vs light melee infantry",
      "+6 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      4656796,
      6940417,
@@ -5180,6 +5572,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      2899278,
      3845616,
@@ -5193,9 +5586,9 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
-     5210201,
-     9007715
+     5210201
     ]
    },
    {
@@ -5205,6 +5598,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      4205569
     ]
@@ -5216,6 +5610,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      7144073
     ]
@@ -5229,6 +5624,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      2738475,
      7203317
@@ -5241,6 +5637,7 @@
     "class": "Heavy Melee Infantry, Highland Warrior",
     "unique": true,
     "bonus": [],
+    "cost": 220,
     "pbgids": [
      9006798,
      9006799
@@ -5253,6 +5650,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      3978599,
      5064057
@@ -5267,6 +5665,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      5703101
     ]
@@ -5280,6 +5679,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2158373
     ]
@@ -5293,6 +5693,7 @@
     "bonus": [
      "+10 vs cavalry archer"
     ],
+    "cost": 150,
     "pbgids": [
      9006867
     ]
@@ -5307,6 +5708,7 @@
      "+50 vs infantry",
      "+35 vs war elephant"
     ],
+    "cost": 875,
     "pbgids": [
      2447323
     ]
@@ -5318,6 +5720,7 @@
     "class": "Siege, Gunpowder",
     "unique": false,
     "bonus": [],
+    "cost": 850,
     "pbgids": [
      8044486
     ]
@@ -5329,6 +5732,7 @@
     "class": "Medium Gunpowder Infantry, Highland Warrior",
     "unique": true,
     "bonus": [],
+    "cost": 250,
     "pbgids": [
      3555959
     ]
@@ -5342,6 +5746,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 120,
     "pbgids": [
      3280142,
      3524307,
@@ -5359,6 +5764,7 @@
      "+4 vs light melee infantry",
      "+4 vs light gunpowder infantry"
     ],
+    "cost": 0,
     "pbgids": [
      9003840
     ]
@@ -5373,6 +5779,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      3241548,
      6399512,
@@ -5390,6 +5797,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 0,
     "pbgids": [
      9003842
     ]
@@ -5405,6 +5813,7 @@
      "+9 vs siege",
      "+2 vs cavalry"
     ],
+    "cost": 0,
     "pbgids": [
      9003838
     ]
@@ -5419,6 +5828,7 @@
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
     ],
+    "cost": 0,
     "pbgids": [
      9003836
     ]
@@ -5430,6 +5840,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      5037877
     ]
@@ -5441,6 +5852,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 250,
     "pbgids": [
      9001369
     ]
@@ -5452,6 +5864,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 160,
     "pbgids": [
      9001235,
      9001239,
@@ -5465,6 +5878,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      2848165
     ]
@@ -5480,6 +5894,7 @@
      "+9 vs siege",
      "+2 vs cavalry"
     ],
+    "cost": 145,
     "pbgids": [
      5206708,
      5853796,
@@ -5496,6 +5911,7 @@
      "+4 vs light melee infantry",
      "+4 vs light gunpowder"
     ],
+    "cost": 65,
     "pbgids": [
      5166019,
      7148051,
@@ -5509,6 +5925,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      4122988
     ]
@@ -5520,6 +5937,7 @@
     "class": "Heavy Ranged Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      4841179,
      9001372
@@ -5532,6 +5950,7 @@
     "class": "Religious Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      4457354
     ]
@@ -5545,6 +5964,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      3407399
     ]
@@ -5558,6 +5978,7 @@
     "bonus": [
      "+3 vs infantry"
     ],
+    "cost": 250,
     "pbgids": [
      2271023,
      4961531
@@ -5572,6 +5993,7 @@
     "bonus": [
      "+3 vs infantry"
     ],
+    "cost": 0,
     "pbgids": [
      9003839
     ]
@@ -5585,6 +6007,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      7687757
     ]
@@ -5598,6 +6021,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 140,
     "pbgids": [
      5216335,
      9001233
@@ -5612,6 +6036,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 0,
     "pbgids": [
      9003837
     ]
@@ -5626,6 +6051,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      6474220
     ]
@@ -5639,6 +6065,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 80,
     "pbgids": [
      9003589
     ]
@@ -5653,6 +6080,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      3047260,
      3084582,
@@ -5670,6 +6098,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      3300311,
      5516069,
@@ -5683,6 +6112,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      5076870
     ]
@@ -5694,6 +6124,7 @@
     "class": "Heavy Melee Cavalry, Elephant",
     "unique": true,
     "bonus": [],
+    "cost": 340,
     "pbgids": [
      9003431,
      9004622
@@ -5706,6 +6137,7 @@
     "class": "Religious",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      5709822
     ]
@@ -5717,9 +6149,10 @@
     "class": "Light Cavalry, Elephant",
     "unique": true,
     "bonus": [
-     "+18 vs ranged",
-     "+18 vs siege"
+     "+16 vs ranged",
+     "+16 vs siege"
     ],
+    "cost": 220,
     "pbgids": [
      9001261,
      9001278,
@@ -5733,6 +6166,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      3993669
     ]
@@ -5744,8 +6178,9 @@
     "class": "Heavy Cavalry, Elephant",
     "unique": true,
     "bonus": [
-     "+13 vs melee infantry"
+     "+15 vs melee infantry"
     ],
+    "cost": 600,
     "pbgids": [
      9001223,
      9001225
@@ -5758,6 +6193,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      7408284
     ]
@@ -5771,6 +6207,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      4649570,
      5676717
@@ -5783,6 +6220,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      7613348,
      7704105
@@ -5795,6 +6233,7 @@
     "class": "Heavy Melee Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 110,
     "pbgids": [
      3610285,
      4147332
@@ -5809,6 +6248,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      3021599
     ]
@@ -5823,6 +6263,7 @@
      "+40 vs cavalry",
      "+6 vs war elephant"
     ],
+    "cost": 750,
     "pbgids": [
      3577856
     ]
@@ -5837,6 +6278,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      3673961
     ]
@@ -5848,6 +6290,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      7618580
     ]
@@ -5861,6 +6304,7 @@
     "class": "Light Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 115,
     "pbgids": [
      9005964,
      9005966,
@@ -5878,6 +6322,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 100,
     "pbgids": [
      2862844,
      2927304,
@@ -5894,6 +6339,7 @@
     "bonus": [
      "+9 vs heavy"
     ],
+    "cost": 105,
     "pbgids": [
      9005959,
      9005960,
@@ -5910,6 +6356,7 @@
      "+5 vs light melee infantry",
      "+5 vs light gunpowder"
     ],
+    "cost": 80,
     "pbgids": [
      6779031,
      7301063,
@@ -5923,6 +6370,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      6019071
     ]
@@ -5934,6 +6382,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      4750147,
      6759637,
@@ -5950,6 +6399,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      4173222,
      6293137,
@@ -5963,6 +6413,7 @@
     "class": "Heavy Ranged Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 130,
     "pbgids": [
      9005987
     ]
@@ -5974,6 +6425,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      3449388
     ]
@@ -5985,6 +6437,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 210,
     "pbgids": [
      2571933,
      3451455
@@ -5999,6 +6452,7 @@
     "bonus": [
      "+10 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      3117628
     ]
@@ -6010,6 +6464,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      3346193
     ]
@@ -6023,6 +6478,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      3991877
     ]
@@ -6037,6 +6493,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      2965169
     ]
@@ -6048,6 +6505,7 @@
     "class": "Medium Gunpowder Infantry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      7693534
     ]
@@ -6064,6 +6522,7 @@
      "+17 vs cavalry",
      "+3 vs war elephant"
     ],
+    "cost": 80,
     "pbgids": [
      4109073,
      5551219,
@@ -6078,6 +6537,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2145222
     ]
@@ -6089,6 +6549,7 @@
     "class": "Heavy Melee Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 115,
     "pbgids": [
      2138270,
      2320449,
@@ -6105,6 +6566,7 @@
      "+9 vs ranged",
      "+9 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      5013470,
      5308342,
@@ -6118,6 +6580,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 125,
     "pbgids": [
      128524
     ]
@@ -6129,6 +6592,7 @@
     "class": "Light Ranged Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 80,
     "pbgids": [
      2555054,
      7079241,
@@ -6142,6 +6606,7 @@
     "class": "Siege",
     "unique": false,
     "bonus": [],
+    "cost": 550,
     "pbgids": [
      6588234
     ]
@@ -6155,6 +6620,7 @@
     "bonus": [
      "+10 vs heavy"
     ],
+    "cost": 120,
     "pbgids": [
      2947175,
      5031957
@@ -6167,6 +6633,7 @@
     "class": "Ranged Gunpowder Infantry",
     "unique": true,
     "bonus": [],
+    "cost": 220,
     "pbgids": [
      3416523,
      7123292
@@ -6179,6 +6646,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": false,
     "bonus": [],
+    "cost": 240,
     "pbgids": [
      4272248,
      8427199
@@ -6191,6 +6659,7 @@
     "class": "Religious",
     "unique": false,
     "bonus": [],
+    "cost": 150,
     "pbgids": [
      2874147
     ]
@@ -6204,6 +6673,7 @@
     "bonus": [
      "+2 vs ranged"
     ],
+    "cost": 600,
     "pbgids": [
      4524503
     ]
@@ -6215,6 +6685,7 @@
     "class": "Battle Monk",
     "unique": true,
     "bonus": [],
+    "cost": 200,
     "pbgids": [
      2127467
     ]
@@ -6228,6 +6699,7 @@
     "bonus": [
      "+12 vs melee infantry"
     ],
+    "cost": 250,
     "pbgids": [
      4458259
     ]
@@ -6242,6 +6714,7 @@
      "+50 vs infantry",
      "+50 vs war elephant"
     ],
+    "cost": 850,
     "pbgids": [
      2946683
     ]
@@ -6253,6 +6726,7 @@
     "class": "Heavy Melee Cavalry",
     "unique": true,
     "bonus": [],
+    "cost": 280,
     "pbgids": [
      2143642
     ]
@@ -6266,6 +6740,7 @@
     "bonus": [
      "+10 vs siege"
     ],
+    "cost": 120,
     "pbgids": [
      2143640
     ]

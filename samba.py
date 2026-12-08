@@ -112,7 +112,7 @@ def read_state(composite_jpeg: bytes) -> dict | None:
 
 
 def coaching_tip(jpeg: bytes, plan: dict, my_civ: str | None, enemy_civ: str | None,
-                 age: int | None, history: list[str]) -> str | None:
+                 age: int | None, history: list[str], notes: str = "") -> str | None:
     # Only units the player can make now or next age: keeps tips actionable and in-age.
     facts = knowledge.matchup_facts(my_civ, enemy_civ, max_age=min(4, (age or 1) + 1))
     prompt = f"""You are an Age of Empires IV coach watching a live game.
@@ -123,6 +123,8 @@ FACTS:
 {facts}
 
 {knowledge.RULES}
+
+{notes}
 
 Recent state, oldest first:
 {chr(10).join(history)}
@@ -138,7 +140,8 @@ If everything looks on track, reply exactly: none"""
     return None if not text or text.lower().startswith("none") else text
 
 
-def recommend_plan(my_civ: str, enemy_civ: str | None, plans: dict) -> tuple[str, str] | None:
+def recommend_plan(my_civ: str, enemy_civ: str | None, plans: dict,
+                   notes: str = "") -> tuple[str, str] | None:
     options = "\n".join(f'- "{k}": {p["name"]}. {p["desc"]}' for k, p in plans.items())
     prompt = f"""Age of Empires IV 1v1. Player civ: {my_civ}. Opponent civ: {enemy_civ or 'unknown'}.
 
@@ -146,6 +149,8 @@ FACTS:
 {knowledge.matchup_facts(my_civ, enemy_civ, max_age=3)}
 
 {knowledge.RULES}
+
+{notes}
 
 Choose the best opening for the player from:
 {options}

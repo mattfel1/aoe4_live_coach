@@ -19,6 +19,7 @@ from pathlib import Path
 import aoe4world
 import capture
 import knowledge
+import player_profile
 import review
 import samba
 from plans import PLANS
@@ -29,6 +30,7 @@ TIPS_FROM = 180  # no strategy tips during the build order (game seconds)
 PLAN_WAIT_SECS = 30  # if the loading screen was missed, pick the opening this far into the game
 API_POLL_SECS = 15  # how often to ask aoe4world for the ongoing game while waiting for one
 REVIEW_WAIT_SECS = 300  # how long to wait for aoe4world's post-game summary
+LATE_CASTLE_TARGET = 600  # AGE UP nag for Castle by 10:00 when reviews keep showing a late Castle
 # aoe4world profile id (the number in aoe4world.com/players/<id>-Name). .env is loaded by samba.
 PROFILE_ID = os.environ.get("COACH_PROFILE_ID", "").strip() or None
 
@@ -67,8 +69,15 @@ class Coach:
         self.reset()
 
     def reset(self):
+        try:  # recurring weaknesses from past reviews (logs/profile.json)
+            prof = player_profile.load()
+            self.notes = player_profile.coach_notes(prof)
+            self.late_castle = player_profile.has("late_castle", prof)
+        except Exception as e:
+            print("profile:", e)
+            self.notes, self.late_castle = "", False
         self.plan_key = None if self.args.plan == "auto" else self.args.plan
-        self.rules = Rules(PLANS[self.plan_key or "feudal"])
+        self.rules = Rules(self.plan(self.plan_key or "feudal"))
         self.my_civ, self.enemy_civ = self.args.civ, self.args.vs
         self.plan_future = self.tip_future = None
         self.in_game = False
@@ -84,6 +93,13 @@ class Coach:
         self.api_next = 0.0
         self.api_game: dict | None = None
         self.team = self.args.team  # team game: macro alerts only
+
+    def plan(self, key: str) -> dict:
+        """The plan, plus a Castle Age deadline if a late Castle keeps showing up in reviews."""
+        p = PLANS[key]
+        if self.late_castle and 3 not in p["age_targets"]:
+            p = {**p, "age_targets": {**p["age_targets"], 3: LATE_CASTLE_TARGET}}
+        return p
 
     # ---- output helpers
     def say(self, text):
@@ -245,10 +261,10 @@ class Coach:
             # once the game is 30s in; with no civ at all, skip the pick silently.
             late = self.in_game and self.last_t >= PLAN_WAIT_SECS
             if self.my_civ and (self.enemy_civ or late):
-                self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS)
+                self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS, self.notes)
             elif late and not self.my_civ:
                 self.plan_key = "feudal"  # benchmarks only; nothing announced
-                self.rules.plan = PLANS["feudal"]
+                self.rules.plan = self.plan("feudal")
                 print("No civs read; skipping the opening pick.")
         elif self.plan_future.done():
             res = None
@@ -258,11 +274,11 @@ class Coach:
                 print("plan error:", e)
             if not res:  # don't announce a made-up "fallback" opening
                 self.plan_key = "feudal"
-                self.rules.plan = PLANS["feudal"]
+                self.rules.plan = self.plan("feudal")
                 return
             key, reason = res
             self.plan_key = key
-            self.rules.plan = PLANS[key]
+            self.rules.plan = self.plan(key)
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
             self.plan_msg = f"{self.my_civ} vs {self.enemy_civ or '?'}: {msg}"
             self._log_plan()
@@ -286,7 +302,7 @@ class Coach:
             self.last_tip_t = t
             plan = PLANS[self.plan_key or "feudal"]
             self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, self.my_civ,
-                                               self.enemy_civ, self.age, list(self.history))
+                                               self.enemy_civ, self.age, list(self.history), self.notes)
 
 
 def _dpi_aware():

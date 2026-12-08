@@ -52,6 +52,7 @@ def main():
                     "class": ", ".join(u.get("displayClasses", [])),
                     "unique": bool(u.get("unique")),
                     "bonus": bonuses(u),
+                    "cost": (u.get("costs") or {}).get("total", 0),
                 }
             # Every age/civ variant's game id, so aoe4world game summaries (which list units by
             # pbgid) map to the right unit: their icon names mislead (Ottoman "knight_3" = Lancer).

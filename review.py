@@ -20,6 +20,7 @@ import urllib.request
 from pathlib import Path
 
 import knowledge
+import player_profile
 import samba  # also loads .env
 from rules import FLOAT_BASE, NEXT_AGE_COST, fmt, spend_advice
 
@@ -108,6 +109,56 @@ def army(p: dict) -> dict[str, list]:
             u = {"id": name, "name": name, "class": "", "bonus": []}
         out.setdefault(u["id"], [0, u])[0] += n
     return out
+
+
+def deaths(p: dict, who: str) -> list[tuple]:
+    """(time, who, name, cost, is_villager) for every unit of this player that died."""
+    idx = knowledge.unit_by_pbgid(p["civilization"])
+    out = []
+    for b in p["build_order"]:
+        icon = b.get("icon", "")
+        if b.get("type") != "Unit" or not b.get("destroyed"):
+            continue
+        vil = "villager" in icon
+        if not vil and EXCLUDE.search(icon):
+            continue
+        u = idx.get(b.get("pbgid"))
+        name = "Villager" if vil else (nice(u) if u else icon.split("/")[-1].replace("_", " ").title())
+        cost = 50 if vil else (u or {}).get("cost", 0)
+        out += [(t, who, name, cost, vil) for t in b["destroyed"]]
+    return out
+
+
+def fights(me: dict, foes: list[dict], gap: float = 25, min_deaths: int = 6) -> list[dict]:
+    """Group unit deaths (both sides) into fights: deaths less than `gap` s apart belong to the
+    same fight; keep the ones where at least `min_deaths` units died."""
+    ev = sorted(deaths(me, "me") + [d for f in foes for d in deaths(f, "them")])
+    groups, cur = [], []
+    for e in ev:
+        if cur and e[0] - cur[-1][0] > gap:
+            groups.append(cur)
+            cur = []
+        cur.append(e)
+    if cur:
+        groups.append(cur)
+    out = []
+    for g in groups:
+        if len(g) < min_deaths:
+            continue
+        side = {}
+        for who in ("me", "them"):
+            ds = [d for d in g if d[1] == who]
+            side[who] = {"value": sum(d[3] for d in ds), "vils": sum(d[4] for d in ds),
+                         "units": collections.Counter(d[2] for d in ds if not d[4])}
+        out.append({"start": g[0][0], "end": g[-1][0], **side})
+    return out
+
+
+def _losses(s: dict) -> str:
+    parts = [f"{n} {u}" for u, n in s["units"].most_common(3)]
+    if s["vils"]:
+        parts.append(f"{s['vils']} villager" + "s" * (s["vils"] > 1))
+    return f"{s['value']} res" + (f" ({', '.join(parts)})" if parts else "")
 
 
 def nice(u: dict) -> str:
@@ -221,6 +272,21 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         made_c = ", ".join(f"{k} {name}" for k, name in sorted(hits, reverse=True)) or "none"
         L.append(f"- {n} {nice(u)} [{u['class']}]: they made {made_c}")
 
+    # Fights, from when units died (both sides), valued at unit cost
+    fs = fights(me, foes)
+    L.append("\n## Fights (6+ units dead within 25s of each other)")
+    if fs:
+        lost = sum(f["me"]["value"] for f in fs)
+        killed = sum(f["them"]["value"] for f in fs)
+        won = sum(f["them"]["value"] > f["me"]["value"] for f in fs)
+        L.append(f"- {len(fs)} fights, you came out ahead in {won}. Lost {lost} res, killed {killed} res.")
+        for f in sorted(fs, key=lambda f: -(f["me"]["value"] + f["them"]["value"]))[:6]:
+            verdict = "won" if f["them"]["value"] > f["me"]["value"] else "lost"
+            L.append(f"- {fmt(f['start'])}-{fmt(f['end'])} ({verdict}): you lost {_losses(f['me'])}; "
+                     f"they lost {_losses(f['them'])}")
+    else:
+        L.append("- No fights found.")
+
     # How well the coach read the HUD
     if reads and ts:
         ok = tot = 0
@@ -237,6 +303,64 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
     return "\n".join(L)
 
 
+def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
+    """The numbers the long-term profile tracks for one game (see profile.py)."""
+    me = next(p for p in summary["players"] if str(p["profile_id"]) == str(pid))
+    foes = [p for p in summary["players"] if p.get("team") != me.get("team")]
+    my_ages = ages(me)
+    their_castle = min((ages(f)[3] for f in foes if 3 in ages(f)), default=None)
+
+    made = sorted(t for b in me["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")
+                  for t in b.get("finished", []))
+    gaps = sum(b - a for a, b in zip(made, made[1:]) if b - a > 40)
+
+    res = me.get("resources", {})
+    over = 0
+    for r in ("food", "wood", "gold", "stone"):
+        for i, t in enumerate(res.get("timestamps", [])):
+            a = age_at(t, my_ages)
+            over += res[r][i] > FLOAT_BASE.get(a, 800) + NEXT_AGE_COST.get(a, {}).get(r, 0)
+
+    idle = None
+    if reads:
+        idle = sum(min(b["t"] - a["t"], 10) for a, b in zip(reads, reads[1:])
+                   if isinstance(a.get("idle_villagers"), int) and a["idle_villagers"] >= 2)
+
+    mine = army(me)
+    theirs: dict[str, list] = {}
+    for f in foes:
+        for k, (n, u) in army(f).items():
+            theirs.setdefault(k, [0, u])[0] += n
+    my_total, their_total = sum(n for n, _ in mine.values()), sum(n for n, _ in theirs.values())
+    counter = None
+    if their_total:
+        n, e = max(theirs.values(), key=lambda x: x[0])
+        if n >= 15 and n / their_total >= 0.25 and e["class"]:
+            answers = [u for u in knowledge.units(me["civilization"]) if knowledge.beats(u, e)]
+            counter = {"unit": nice(e), "count": n,
+                       "answers": [nice(u) for u in answers],
+                       "made": sum(mine.get(u["id"], [0])[0] for u in answers)}
+
+    fs = fights(me, foes)
+    return {
+        "game_id": summary["game_id"],
+        "started": summary.get("started_at"),
+        "civ": me["civilization"],
+        "vs": [f["civilization"] for f in foes],
+        "team": len(summary["players"]) > 2,
+        "result": me.get("result"),
+        "castle": my_ages.get(3), "their_castle": their_castle,
+        "vil_gap_s": round(gaps), "vils_lost": sum(len(b.get("destroyed", [])) for b in me["build_order"]
+                                                    if b.get("type") == "Unit" and "villager" in b.get("icon", "")),
+        "float_min": round(over * 20 / 60, 1),
+        "idle_s": None if idle is None else round(idle),
+        "army_types": sum(1 for n, _ in mine.values() if my_total and n / my_total >= 0.08),
+        "counter": counter,
+        "fight_lost": sum(f["me"]["value"] for f in fs),
+        "fight_killed": sum(f["them"]["value"] for f in fs),
+    }
+
+
 def ai_fixes(report: str) -> str | None:
     prompt = f"""You are an Age of Empires IV coach. Below is a post-game report computed from
 game data. Using ONLY facts in this report (no outside claims about civs or balance), give the
@@ -244,7 +368,9 @@ game data. Using ONLY facts in this report (no outside claims about civs or bala
 max 25 words, concrete (times, unit names, numbers). No praise, no intro.
 Weigh every section: age-up timing vs the opponent, army composition vs the counter lists
 (making a unit the opponent massed counters for, or too few of the units that counter their
-main army, is usually the most costly mistake), banked resources, idle villagers, production gaps.
+main army, is usually the most costly mistake), fights lost on trade, banked resources, idle
+villagers, production gaps. If a Trends section is present, a problem that also happened in
+this game AND keeps recurring there comes first; say it is recurring.
 
 {report}"""
     try:
@@ -252,6 +378,37 @@ main army, is usually the most costly mistake), banked resources, idle villagers
     except Exception as e:
         print("AI summary failed:", e)
         return None
+
+
+def with_trends(report: str) -> str:
+    """Insert the recent-games trend section after the 2-line header."""
+    p = player_profile.load()
+    lines = player_profile.trend_lines(p)
+    if len(player_profile.recent(p)) < 2 or not lines:
+        return report
+    games = [f"  {i + 1}. {player_profile.details(g)}" for i, g in enumerate(player_profile.recent(p))]
+    head, _, rest = report.partition("\n\n")
+    return (f"{head}\n\n## Trends (last {len(games)} games, oldest first; x = happened)\n"
+            + "\n".join(lines) + "\n" + "\n".join(games) + f"\n\n{rest}")
+
+
+def rebuild_profile(pid: str) -> None:
+    """Recompute logs/profile.json from every saved aoe4world summary."""
+    seen = {}
+    for f in sorted(LOGS.rglob("aoe4world_summary*.json")):
+        try:
+            s = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if s.get("game_id") and any(str(p.get("profile_id")) == str(pid) for p in s.get("players", [])):
+            seen[s["game_id"]] = s
+    for s in seen.values():
+        dirs = find_logs(s.get("started_at", 0), s.get("duration", 0))
+        player_profile.add(metrics(s, pid, load_reads(dirs)))
+    print(f"Profile rebuilt from {len(seen)} games: {player_profile.PATH}")
+    print("\n".join(player_profile.trend_lines()))
+    for g in player_profile.recent():
+        print("  " + player_profile.details(g))
 
 
 def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
@@ -267,7 +424,10 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
         print(f"No aoe4world summary for game {gid} (only ranked/quick match games have one).")
         return None
     dirs = log_dirs or find_logs(summary.get("started_at", 0), summary.get("duration", 0))
-    report = build(summary, pid, load_reads(dirs))
+    reads = load_reads(dirs)
+    report = build(summary, pid, reads)
+    player_profile.add(metrics(summary, pid, reads))
+    report = with_trends(report)
     if ai:
         fixes = ai_fixes(report)
         if fixes:  # after the 2-line header
@@ -290,10 +450,15 @@ def main():
     ap.add_argument("--log", action="append", type=Path, help="coach log folder(s) to use")
     ap.add_argument("--no-ai", action="store_true", help="skip the model's 3 things to fix")
     ap.add_argument("--wait", type=float, default=0, help="seconds to wait for aoe4world's summary")
+    ap.add_argument("--rebuild-profile", action="store_true",
+                    help="recompute logs/profile.json from all saved game summaries")
     args = ap.parse_args()
     pid = os.environ.get("COACH_PROFILE_ID", "").strip()
     if not pid:
         raise SystemExit("Set COACH_PROFILE_ID in .env (the number in your aoe4world profile URL).")
+    if args.rebuild_profile:
+        rebuild_profile(pid)
+        return
     run(pid, args.game, args.log, args.wait, ai=not args.no_ai)
 
 
