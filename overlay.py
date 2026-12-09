@@ -10,11 +10,12 @@ import tkinter as tk
 
 TRANS = "#010101"  # this color becomes fully transparent
 RED, WHITE, YELLOW, CYAN = "#ff3b30", "#ffffff", "#ffd60a", "#64d2ff"
+BUILD_SECS = 12  # a build order step shows this long, then hides until the next step
 
 
 class Overlay:
     # Tip area: the opening explanation plus villager splits (~6 lines); below it, the
-    # current build order step, which stays up until the next one.
+    # current build order step, shown for BUILD_SECS when it changes.
     W, H = 1000, 380
     BUILD_Y = 265
     # Top of the overlay as a fraction of screen height: below the age numeral, landmark
@@ -94,6 +95,13 @@ class Overlay:
         self._set(self.tip, text)
         self.root.after(secs * 1000, lambda: gen == self._tip_gen and self._set(self.tip, ""))
 
+    def show_build(self, text, secs=BUILD_SECS):
+        self._build_gen = getattr(self, "_build_gen", 0) + 1
+        gen = self._build_gen
+        self._set(self.build, text)
+        if text:
+            self.root.after(secs * 1000, lambda: gen == self._build_gen and self._set(self.build, ""))
+
     def _poll(self):
         try:
             while True:
@@ -104,8 +112,8 @@ class Overlay:
                     self.show_tip(text)
                 elif kind == "plan":  # opening pick on the loading screen: longer read, stays up
                     self.show_tip(text, secs=60)
-                elif kind == "build":  # current build order step: stays until replaced
-                    self._set(self.build, text)
+                elif kind == "build":  # new build order step: shown for BUILD_SECS
+                    self.show_build(text)
         except queue.Empty:
             pass
         self.root.after(50, self._poll)
