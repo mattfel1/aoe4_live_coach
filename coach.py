@@ -17,6 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import aoe4world
+import buildorder
 import capture
 import knowledge
 import player_profile
@@ -62,8 +63,9 @@ class Voice:
 
 
 class Coach:
-    def __init__(self, args, ui: queue.Queue, voice: Voice | None):
+    def __init__(self, args, ui: queue.Queue, voice: Voice | None, build: dict | None = None):
         self.args, self.ui, self.voice = args, ui, voice
+        self.custom_build = build  # chosen with --build; otherwise the opening's community build
         self.pool = ThreadPoolExecutor(2)
         self.api_pool = ThreadPoolExecutor(1)
         self.done_games: set = set()  # aoe4world game ids already coached (API can lag the end)
@@ -95,6 +97,9 @@ class Coach:
         self.api_game: dict | None = None
         self.team = self.args.team  # team game: macro alerts only
         self.split_shown = False
+        self.walker: buildorder.Walker | None = None
+        self.build_off = self.args.no_build  # set once the walk is over (or never applies)
+        self.build_done_t: float | None = None
 
     def plan(self, key: str) -> dict:
         """The plan, plus a Castle Age deadline if a late Castle keeps showing up in reviews."""
@@ -139,6 +144,7 @@ class Coach:
             if PROFILE_ID and not self.args.no_review:
                 self.start_review()
         self.post("tip", "")
+        self.post("build", "")
         self.reset()
 
     def start_review(self):
@@ -225,7 +231,35 @@ class Coach:
             self.post("alert", "  |  ".join(a.text for a in alerts))
             self.say(alerts[0].text.lower())
 
+        self.check_build(s, t)
         self.check_tip(jpeg, t)
+
+    def check_build(self, s, t):
+        """Walk the build order on the villager count: show each step as you reach it."""
+        if self.build_off:
+            return
+        if self.walker is None:
+            if self.custom_build:
+                build = self.custom_build
+            elif self.team or not self.plan_key or not self.my_civ:
+                return  # no build for team games; otherwise wait for the opening pick
+            else:
+                build = knowledge.opening_build(self.my_civ, self.plan_key)
+            if not build:
+                self.build_off = True
+                return
+            self.walker = buildorder.Walker(build)
+            print(f"Build order: {build.get('title')} by {build.get('author')}")
+        msg = self.walker.update(t, s.get("villagers"))
+        if msg:
+            self.post("build", msg)
+            self.say(msg.split("\n")[0].removeprefix("BUILD: "))
+        if self.walker.done:
+            if self.build_done_t is None:
+                self.build_done_t = t
+            elif t > self.build_done_t + 60:  # leave the last step up for a minute
+                self.post("build", "")
+                self.build_off = True
 
     def poll_api(self):
         """Ask aoe4world (every API_POLL_SECS, in the background) for the ongoing game's civs."""
@@ -255,6 +289,9 @@ class Coach:
         if self.team:  # openings, benchmarks and matchup tips are 1v1 ideas
             if self.plan_key != "macro":
                 self.plan_key, self.plan_future = "macro", None
+                if not self.custom_build and self.walker:
+                    self.walker = None
+                    self.post("build", "")
                 self.rules.plan = {}  # no AGE UP benchmark
                 self.post("plan", "Team game: macro alerts only")
             return
@@ -263,7 +300,7 @@ class Coach:
             if (not self.split_shown and self.args.plan != "auto" and self.my_civ
                     and not (self.in_game and self.last_t > LATE_PLAN_SECS)):
                 self.split_shown = True
-                split = knowledge.opening_split(self.my_civ, self.plan_key)
+                split = None if self.custom_build else knowledge.opening_split(self.my_civ, self.plan_key)
                 if split:
                     self.post("plan", f"{PLANS[self.plan_key]['name']}. {split}")
             return
@@ -294,7 +331,7 @@ class Coach:
                 print(f"(opening pick {PLANS[key]['name']} not shown: game already underway)")
                 return
             msg = f"Opening: {PLANS[key]['name']}. {reason}"
-            split = knowledge.opening_split(self.my_civ, key)
+            split = None if self.custom_build else knowledge.opening_split(self.my_civ, key)
             if split:
                 msg += f"\n{split}"
             self.plan_msg = f"{self.my_civ} vs {self.enemy_civ or '?'}: {msg}"
@@ -353,8 +390,18 @@ def main():
     ap.add_argument("--save-frames", action="store_true", help="save every screenshot to logs/")
     ap.add_argument("--debug", action="store_true", help="print every HUD read")
     ap.add_argument("--no-review", action="store_true", help="no automatic post-game review")
+    ap.add_argument("--build", help="walk this aoe4guides build order step by step (its URL or id)")
+    ap.add_argument("--no-build", action="store_true", help="don't walk a build order")
     ap.add_argument("--image", help="test mode: read one screenshot file, print, exit")
     args = ap.parse_args()
+
+    build = None
+    if args.build and not args.no_build:
+        try:
+            build = buildorder.fetch(args.build)
+            print(f"Build order: {build['title']} by {build['author']} ({build['civ']}), {len(build['steps'])} steps")
+        except Exception as e:
+            sys.exit(f"Couldn't load build {args.build!r}: {e}")
 
     if args.image:
         comp, jpeg = capture.encode(capture.load(args.image))
@@ -368,7 +415,7 @@ def main():
         return
 
     ui: queue.Queue = queue.Queue()
-    coach = Coach(args, ui, Voice() if args.voice else None)
+    coach = Coach(args, ui, Voice() if args.voice else None, build)
     if args.no_overlay:
         coach.run()
     else:

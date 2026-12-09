@@ -149,6 +149,12 @@ def _split(s: dict) -> str:
     return f"{s['vils']} vils{t} = {' / '.join(parts)}"
 
 
+def opening_build(civ: str | None, plan: str) -> dict | None:
+    """The community build order behind opening_split, with its steps: {title, author, steps}."""
+    o = _OPENINGS.get(civ_code(civ) or "", {}).get(plan)
+    return o if o and o.get("steps") else None
+
+
 def opening_split(civ: str | None, plan: str) -> str | None:
     """Villager split to aim for, from a community build order for this civ and opening."""
     o = _OPENINGS.get(civ_code(civ) or "", {}).get(plan)

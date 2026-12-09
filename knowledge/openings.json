@@ -6,6 +6,7 @@
     "title": "Abbasid 1TC Feudal Aggression",
     "author": "Valdemar1902",
     "season": "Season 9",
+    "url": "https://aoe4guides.com/builds/kNzu6SXBKNZfM2sw0D3N",
     "feudal_click": {
      "time": 180,
      "vils": 15,
@@ -15,6 +16,74 @@
      "stone": 0,
      "builder": 1
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to berries (build a mill + house)"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "Add 1 villager to sheep (construct a house of wisdom with this vill)"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 10,
+      "text": "Add 3 new villager to gold (build mining camp)"
+     },
+     {
+      "age": 1,
+      "time": 100,
+      "vils": 11,
+      "text": "Add new villager to sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 135,
+      "vils": 12,
+      "text": "Click up with military wing and remacro"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Leave all vills on berries. Rest of sheep villager go to trees then woodline. / Pull 1 gold villager to wood / rally wood until 11 villager on wood '(then rally food after)"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 15,
+      "text": "house then lumber camp"
+     },
+     {
+      "age": 2,
+      "time": 240,
+      "vils": 16,
+      "text": "Send army units aggressive. Build stable and add house until goldenagetier1 / Get fresh foodstuffs"
+     },
+     {
+      "age": 2,
+      "time": 275,
+      "vils": 18,
+      "text": "Start producing horseman"
+     },
+     {
+      "age": 2,
+      "time": 310,
+      "vils": 21,
+      "text": "barracks then archery range then blacksmith"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Benchmark is 50 units at min 10:30-11mins / glhf"
+     }
+    ],
     "feudal_end": {
      "time": 310,
      "vils": 21,
@@ -29,6 +98,7 @@
     "title": "ABBs-ACID Archer Spam \"Fast Castle\"",
     "author": "ßlàçk",
     "season": "Season 8",
+    "url": "https://aoe4guides.com/builds/rAseJg4j7bGt9uFZi1KP",
     "feudal_click": {
      "time": 245,
      "vils": 18,
@@ -38,6 +108,110 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 5,
+      "vils": 6,
+      "text": "6: villager ->Build mill On berries"
+     },
+     {
+      "age": 1,
+      "time": 25,
+      "vils": 7,
+      "text": "rally ->Build house of wisdom -&gt; berries"
+     },
+     {
+      "age": 1,
+      "time": 45,
+      "vils": 8,
+      "text": "rally -> house -&gt; mining camp -&gt; gold"
+     },
+     {
+      "age": 1,
+      "time": 65,
+      "vils": 9,
+      "text": "rally -> gold"
+     },
+     {
+      "age": 1,
+      "time": 85,
+      "vils": 10,
+      "text": "rally -> berries"
+     },
+     {
+      "age": 1,
+      "time": 105,
+      "vils": 11,
+      "text": "rally -> gold"
+     },
+     {
+      "age": 1,
+      "time": 125,
+      "vils": 12,
+      "text": "rally -> trees Up to 12"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 14,
+      "text": "Age Up wtih culture wing Culture Wing for preservation of knowledge"
+     },
+     {
+      "age": 1,
+      "time": 185,
+      "vils": 15,
+      "text": "Move 4: villager From food -> wood Build lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 245,
+      "vils": 18,
+      "text": "Build house -> wood Up to 12"
+     },
+     {
+      "age": 2,
+      "time": 265,
+      "vils": 19,
+      "text": "Get Upgrade in that Order / preservation of knowledge -> fresh foodstuffs -&gt; wheelbarrow -&gt; double broadaxe -&gt; horticulture"
+     },
+     {
+      "age": 2,
+      "time": 285,
+      "vils": 20,
+      "text": "Build in that Order archery range -> barracks -&gt; archery range -&gt; blacksmith / Make archer + spearman When fresh foodstuffs is finished / Get steeled arrow / Try to Unlock goldenagetier1 For extra +15% Gathering"
+     },
+     {
+      "age": 2,
+      "time": 305,
+      "vils": 21,
+      "text": "rally -> food Up to 18"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 33,
+      "text": "rally -> gold Up to 6"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 36,
+      "text": "rally -> food In case we want to go into ghulam when we Go Castle"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 39,
+      "text": "Age Up with military wing Military Wing"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 42,
+      "text": "Get composite bows -> boot camp -&gt; balanced projectiles / Make mangonel + battering ram + springald with Infentry"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 39,
@@ -52,6 +226,7 @@
     "title": "Eco Wing 2TC (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/q7ShhrWaVgMCyDjPQX9F",
     "feudal_click": {
      "time": 140,
      "vils": 13,
@@ -61,6 +236,68 @@
      "stone": 1,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "5 villager to berries (build a house of wisdom + house) / 1 villager builds house of wisdom and goes to sheep"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "2 villager to mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally to sheep until economic wing"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 12,
+      "text": "economic wing"
+     },
+     {
+      "age": 1,
+      "time": 132,
+      "vils": 12,
+      "text": "Take sheep to trees (dont chop woodline until 2tc has been built, that means also dont delete any of the 3 straggler trees under the TC)"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "rally stone until 4 villager"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "stone villager builds mining camp"
+     },
+     {
+      "age": 2,
+      "time": 240,
+      "vils": 18,
+      "text": "Queue fertile crescent & fresh foodstuffs"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "rally to trees & pull gold vills to wood when gold mine is 3750/4000 gold"
+     },
+     {
+      "age": 2,
+      "time": 290,
+      "vils": 5,
+      "text": "Build 2nd town center on wood to protect and then you decide if you wanna stay feudal or go FC."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 19,
@@ -77,6 +314,7 @@
     "title": "[Swaggy Professor] Stables Only into FC",
     "author": "MattBigg",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/6Lv3e49FunSOHdEC3r9f",
     "feudal_click": {
      "time": 230,
      "vils": 17,
@@ -86,6 +324,86 @@
      "stone": 0,
      "builder": 1
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "4 villager -> berries, 2 villager build mill then go to berries"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 8,
+      "text": "1st villager -> mining camp -&gt; gold, 2nd villager -&gt; house -&gt; gold"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 12,
+      "text": "1st villager -> house of wisdom -&gt; sheep, 2nd villager -&gt; sheep, 3rd villager -&gt; gold, 4th villager -&gt; sheep"
+     },
+     {
+      "age": 1,
+      "time": 135,
+      "vils": 12,
+      "text": "military wing reinforcement, 3 villager sheep -> wood Stagger, rally on wood Stagger"
+     },
+     {
+      "age": 1,
+      "time": 230,
+      "vils": 17,
+      "text": "When enough wood all villager wood builds lumber camp. 1 villager builds house -> wood"
+     },
+     {
+      "age": 2,
+      "time": 250,
+      "vils": 19,
+      "text": "Aged Up, When enough gold -> wheelbarrow. rally on gold until 5 villager. Harass with desert raider (dont loose them)"
+     },
+     {
+      "age": 2,
+      "time": 270,
+      "vils": 19,
+      "text": "4 villager gold Builds stable -> gold. rally on food / Meta: 8 desert raider but watchout for Archers, use horseman"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 21,
+      "text": "3 villager builds 3 house to activate goldenagetier1 -> wood. rally on"
+     },
+     {
+      "age": 2,
+      "time": 383,
+      "vils": 23,
+      "text": "When enough wood, 1 villager wood builds stable / When enough gold, double broadaxe, horticulture / rally on food / wood / (balanced)"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 29,
+      "text": "1 villager wood builds blacksmith -> steeled arrow fitted leatherwork / Then 3rd stable / (At this point consider battering ram and town center)"
+     },
+     {
+      "age": 2,
+      "time": 525,
+      "vils": 32,
+      "text": "Continue Harass / OR / Castle"
+     },
+     {
+      "age": 2,
+      "time": 680,
+      "vils": 39,
+      "text": "culture wing logistics, rally on wood"
+     },
+     {
+      "age": 3,
+      "time": 810,
+      "vils": 43,
+      "text": "When enough wood, build 2 mosque -> relics, sacred sites / Queue camel lancer"
+     }
+    ],
     "feudal_end": {
      "time": 680,
      "vils": 39,
@@ -100,6 +418,7 @@
     "title": "Ayyubids 6mins 3TC",
     "author": "Skimsh",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/EkAZJeiSviH0eiIW3BxU",
     "feudal_click": {
      "time": null,
      "vils": 19,
@@ -109,6 +428,74 @@
      "stone": 4,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "Send 5 villager to sheep then 1 builds house of wisdom + house +Stone mining camp."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "Rally to trees (Send them on 2 different trees)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "-After 2 on trees, rally to stone until you have 4 then back to wood (When 4th villager Come out send one sheep villager to wood)."
+     },
+     {
+      "age": 1,
+      "time": 72,
+      "vils": 11,
+      "text": "Start aging up with culture wing advancement on house of wisdom / Try to rally villager on different trees (Rally until you have 8 on wood)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 19,
+      "text": "Rally back to food until 7. Then back to"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "Age up should be finished by now but keep gathering resources for 2nd town center"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "When 900 left on stone deposit force drop as well as wood / (Build 2nd town center with 8 wood villager (Power build if about to get pop capped or if about to get harassed)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "Add 1 villager to stone then rally wood until 14 / Keep stone villager gather for 3rd town center"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 26,
+      "text": "2 town center rally to wood until 3rd town center (Add house if about to get pop capped)"
+     },
+     {
+      "age": 2,
+      "time": 359,
+      "vils": 28,
+      "text": "When enough resources build 3rd town center with wood villager then they go to which resources you want. 5 stone villager transfer to gold then rally to food to support 3TC queue."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 29,
+      "text": "rally to resources you needed then play and adapt to the game."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 29,
@@ -125,6 +512,7 @@
     "title": "Grand Winery Timing Attack (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/fnCZRz1f0MP7YeECIdro",
     "feudal_click": {
      "time": 240,
      "vils": 18,
@@ -134,6 +522,86 @@
      "stone": 2,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "3 villager to sheep. / 1 villager to build mining camp gold, / 1 to mining camp stone, / 1 to build house + cistern then stone"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "New villager to sheep until 7 food"
+     },
+     {
+      "age": 1,
+      "time": 100,
+      "vils": 11,
+      "text": "1 villager to gold & rally food again."
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "2nd cistern (build with stone vill)"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 13,
+      "text": "grand winery with 4 sheep villager"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 14,
+      "text": "rally wood until 8"
+     },
+     {
+      "age": 1,
+      "time": 210,
+      "vils": 16,
+      "text": "lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 18,
+      "text": "gold villager build 3rd cistern & house"
+     },
+     {
+      "age": 2,
+      "time": 254,
+      "vils": 18,
+      "text": "horticulture / wheelbarrow & pull sheep to berries"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 21,
+      "text": "barracks and 4th cistern (after 4th cistern stop gathering stone)"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 22,
+      "text": "mercenary house"
+     },
+     {
+      "age": 2,
+      "time": 390,
+      "vils": 25,
+      "text": "5th cistern & blacksmith for steeled arrow iron undermesh &amp; siege engineering"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Non stop units and ram around min 8-10 for a big push. Alternatively go for a semi fast castle into golden horn tower"
+     }
+    ],
     "feudal_end": {
      "time": 390,
      "vils": 25,
@@ -148,6 +616,7 @@
     "title": "Hippodrome Mill Opener Into 12 Min Castle",
     "author": "Valdemar1902",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/D7Jsk12Fl2FCyiJf7q9L",
     "feudal_click": {
      "time": 160,
      "vils": 14,
@@ -157,6 +626,92 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Starting 6 villager go to mill berries & 1 of them builds cistern &amp; house"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally next 2 villager to mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally to sheep under town center"
+     },
+     {
+      "age": 1,
+      "time": 157,
+      "vils": 13,
+      "text": "Now take 5 sheep villager and build imperial hippodrome"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 14,
+      "text": "rally trees & take gold villager to trees as well after you bank 35 gold for limitanei upgrade."
+     },
+     {
+      "age": 2,
+      "time": 240,
+      "vils": 18,
+      "text": "Make horseman & build a mercenary house &amp; lumber camp &amp; house"
+     },
+     {
+      "age": 2,
+      "time": 290,
+      "vils": 20,
+      "text": "Once you have 8 villager on wood start rally unto sheep until 12-14 and then 4 on gold"
+     },
+     {
+      "age": 2,
+      "time": 325,
+      "vils": 22,
+      "text": "barracks"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 23,
+      "text": "2nd cistern"
+     },
+     {
+      "age": 2,
+      "time": 450,
+      "vils": 27,
+      "text": "blacksmith and queue steeled arrow iron undermesh"
+     },
+     {
+      "age": 2,
+      "time": 480,
+      "vils": 29,
+      "text": "2nd longbowman & take 2nd berries with 5 villager and an outpost + mill"
+     },
+     {
+      "age": 2,
+      "time": 570,
+      "vils": 31,
+      "text": "3rd berries and wheelbarrow"
+     },
+     {
+      "age": 2,
+      "time": 660,
+      "vils": 38,
+      "text": "11 mins in you stop making units and macro towards castle age with 2-3 on wood and rest on food and gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 41,
+      "text": "Build golden horn tower with 8-12 vills and stable. Keep gathering wood for monastery and then start making cataphract + longbowman and take relics. This is also crucial timing for attack since your upgrades come in very rapidly with Byz cistern scaling, so find dmg! GL!"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 41,
@@ -171,6 +726,7 @@
     "title": "Byzantine 5 Cistern 2TC at 6:34",
     "author": "Mrblingblong",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/3ASabBStmv4fa2qV3rqS",
     "feudal_click": {
      "time": 270,
      "vils": 17,
@@ -180,6 +736,74 @@
      "stone": 3,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "3 villager to food then send 1 villager to repair cistern + house, 1 villager to gold mining camp and send 1 more villager to stone mining camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "rally 2 villager to stone"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "rally 5 villager to food (dont forget to keep repair cistern)"
+     },
+     {
+      "age": 1,
+      "time": 142,
+      "vils": 10,
+      "text": "once you get 8 villager on sheep start rally to trees and keep it up until you get 9 villager on wood"
+     },
+     {
+      "age": 1,
+      "time": 201,
+      "vils": 15,
+      "text": "get 4 food villager to build grand winery, (once aged up send ALL sheep to berries for ability olive harvest)"
+     },
+     {
+      "age": 1,
+      "time": 270,
+      "vils": 17,
+      "text": "all 5 cistern should have been built by now, send back the villager that was building aqueduct and cistern back to stone"
+     },
+     {
+      "age": 2,
+      "time": 305,
+      "vils": 21,
+      "text": "you should be Feudal around this time"
+     },
+     {
+      "age": 2,
+      "time": 324,
+      "vils": 22,
+      "text": "once you get 9 villager on wood you can decide if you want to rally on food OR continue on wood (depends if you somehow have more wood than stone at this time), for the purposes of this build order we will continue on wood"
+     },
+     {
+      "age": 2,
+      "time": 349,
+      "vils": 23,
+      "text": "once you have enough wood and stone build town center with 4 stone villager and 4 wood villager. (SEND MORE wood villager IF YOU ARE LATE)"
+     },
+     {
+      "age": 2,
+      "time": 394,
+      "vils": 24,
+      "text": "once the town center is built, send the wood villager back to your woodline and then send 3 stone villager to berries and only send 1 stone villager to your stone"
+     },
+     {
+      "age": 2,
+      "time": 394,
+      "vils": 24,
+      "text": "now rally"
+     }
+    ],
     "feudal_end": {
      "time": 394,
      "vils": 24,
@@ -196,6 +820,7 @@
     "title": "1TC Feudal Aggression",
     "author": "Jitterbug",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/RNVJawHbF47r1YPV4gsV",
     "feudal_click": {
      "time": null,
      "vils": 14,
@@ -205,6 +830,116 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "All villager repair mill on berries (see note 1)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "Starting villager gather sheep at mill, first new villager repair gold mining camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "2nd new villager repair house --> gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "rally sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "5 villager repair imperial academy"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "rally sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "rally trees"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 15,
+      "text": "Remacro once you hit Feudal, queue imperial official"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 16,
+      "text": "gold villager repair house"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 18,
+      "text": "lumber camp after 1st trees, 1st imperial official collects taxes --> supervise lumber camp"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "sheep villager repair stable --> make ~3 scout"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "professional scouts --> survival techniques"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 23,
+      "text": "repair archery range or barracks --> horseman + archer or horseman + spearman"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 13,
+      "text": "repair barracks or archery range --> Tri-comp, double broadaxe --&gt; horticulture if needed"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "blacksmith when able"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 29,
+      "text": "gold villager --> food, imperial examination + iron undermesh"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 32,
+      "text": "At this point, you should be trying to find damage on pocket resources. You can use the barbican of the sun aggressively around or within the opponent's base (get textiles first if doing this)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Now you have to decide to ram push (build under cover of barbican of the sun) or to prepare to go Castle w/ astronomical clocktower"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 32,
@@ -219,6 +954,7 @@
     "title": "Chinese - PRO SCOUT - B.O",
     "author": "nini",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/tsuBqQgTO7UBvmVlipGq",
     "feudal_click": {
      "time": 190,
      "vils": 14,
@@ -228,6 +964,134 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "all villager repair mill close to the forum / (sheep must be close to mill)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "then all villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "first NEW villager repair mining camp on gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "1 villager from food repair house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "after 2 villager on gold set the rally on sheep"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": 13,
+      "text": "two food villager repair imperial academy close to the mill and the wood"
+     },
+     {
+      "age": 1,
+      "time": 155,
+      "vils": 13,
+      "text": "take 5 villager from food and go collect 50 wood"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 14,
+      "text": "the 5 wood villager go repair lumber camp in the area of imperial academy"
+     },
+     {
+      "age": 1,
+      "time": 190,
+      "vils": 14,
+      "text": "set the rally on wood"
+     },
+     {
+      "age": 2,
+      "time": 220,
+      "vils": 17,
+      "text": "when Feudal make an imperial official from imperial academy"
+     },
+     {
+      "age": 2,
+      "time": 220,
+      "vils": 17,
+      "text": "Set rally on food when you have 8 wood villager"
+     },
+     {
+      "age": 2,
+      "time": 225,
+      "vils": 17,
+      "text": "one gold villager go repair a village close to gold mining camp"
+     },
+     {
+      "age": 2,
+      "time": 245,
+      "vils": 18,
+      "text": "the imperial official collect collect tax taxe of mill and then boost it"
+     },
+     {
+      "age": 2,
+      "time": 255,
+      "vils": 18,
+      "text": "make a second imperial official in imperial academy"
+     },
+     {
+      "age": 2,
+      "time": 260,
+      "vils": 18,
+      "text": "one wood villager go repair a stable for scout"
+     },
+     {
+      "age": 2,
+      "time": 280,
+      "vils": 19,
+      "text": "the Second imperial official collect tax of the mining camp and lumber camp each"
+     },
+     {
+      "age": 2,
+      "time": 295,
+      "vils": 20,
+      "text": "make a third imperial official in imperial academy"
+     },
+     {
+      "age": 2,
+      "time": 310,
+      "vils": 21,
+      "text": "make professional scouts upgrade"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 22,
+      "text": "the third imperial official boost the stable"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 24,
+      "text": "when you can do survival techniques and imperial examination / and also barracks"
+     },
+     {
+      "age": 2,
+      "time": 440,
+      "vils": 27,
+      "text": "if fast Castle all wood villager on gold mining camp"
+     }
+    ],
     "feudal_end": {
      "time": 440,
      "vils": 27,
@@ -242,6 +1106,7 @@
     "title": "china 2TC",
     "author": "siberian_wolf",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/04lsbXXkIwYtGuyiAtPV",
     "feudal_click": {
      "time": null,
      "vils": 16,
@@ -251,6 +1116,38 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "6 villager > mill (wood)&gt; sheep (mill) / 2 rally &gt; house &gt; gold / 5 rally &gt; sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 16,
+      "text": "5 sheep villager -> imperial academy / 3 rally &gt; trees"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "5 imperial academy villager > sheep / imperial official &gt; mill &gt;2 collect tax / imperial official &gt;4 rally &gt; lumber camp &gt; trees"
+     },
+     {
+      "age": 2,
+      "time": 370,
+      "vils": 24,
+      "text": "2 gold > barbican of the sun &gt; stone / mill imperial official &gt;6 sheep villager &gt; mining camp &gt; stone / rally imperial official &gt; lumber camp / rally &gt; trees / 3 rally &gt; sheep"
+     },
+     {
+      "age": 2,
+      "time": 390,
+      "vils": 26,
+      "text": "8 stone villager > town center &gt; sheep / rally imperial official &gt; mill / 2 rally &gt; sheep"
+     }
+    ],
     "feudal_end": {
      "time": 390,
      "vils": 26,
@@ -267,6 +1164,7 @@
     "title": "Delhi | Feudal tempo (ToV)",
     "author": "Jockxtar",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/PfkaGj9MlMiRmBPefOSx",
     "feudal_click": {
      "time": 280,
      "vils": 19,
@@ -276,6 +1174,296 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "5 villager -> wood / 1 villager builds mill -&gt; house -&gt; berries / First villager builds mosque -&gt; berries"
+     },
+     {
+      "age": 1,
+      "time": 25,
+      "vils": 7,
+      "text": "After dropping 50 wood, villager -> berries / Second villager -&gt; berries"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "Research wheelbarrow, survival techniques, efficient production & piety"
+     },
+     {
+      "age": 1,
+      "time": 45,
+      "vils": 8,
+      "text": "Third villager -> mining camp gold / rally -&gt; gold (3)"
+     },
+     {
+      "age": 1,
+      "time": 105,
+      "vils": 11,
+      "text": "rally -> sheep (2, 10 total in food)"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": 13,
+      "text": "rally -> wood (8)"
+     },
+     {
+      "age": 1,
+      "time": 155,
+      "vils": 13,
+      "text": "2 sheep villager -> tower of victory -&gt; sheep / 5 berries villager -&gt; wood"
+     },
+     {
+      "age": 1,
+      "time": 185,
+      "vils": 14,
+      "text": "1 wood villager -> repair lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 205,
+      "vils": 16,
+      "text": "rally -> berries (14)"
+     },
+     {
+      "age": 1,
+      "time": 225,
+      "vils": 16,
+      "text": "1 wood villager -> repair house"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": null,
+      "text": "mosque cancel piety and make 1 scholar"
+     },
+     {
+      "age": 1,
+      "time": 250,
+      "vils": 17,
+      "text": "1 wood villager -> repair barracks"
+     },
+     {
+      "age": 1,
+      "time": 280,
+      "vils": 19,
+      "text": "Make 2 spearman"
+     },
+     {
+      "age": 2,
+      "time": 310,
+      "vils": 20,
+      "text": "Queue UPGRADES: double broadaxe, professional scouts, survival techniques, horticulture, specialized pick / tower of victory : iron undermesh -> steeled arrow -&gt; bloomery -&gt; fitted leatherwork -&gt; siege engineering"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Make scholar at mosque and queue sanctity, piety & all seeing eye"
+     },
+     {
+      "age": 2,
+      "time": 315,
+      "vils": 20,
+      "text": "1 gold villager -> repair stable"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Research spearman Feudal while you spend food on ghazi raider"
+     },
+     {
+      "age": 2,
+      "time": 350,
+      "vils": 22,
+      "text": "1 gold villager -> repair archery range"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Two options:"
+     },
+     {
+      "age": 2,
+      "time": 405,
+      "vils": 25,
+      "text": "---------------------------------------- Feudal aggro ------------------------------------------- / rally -> wood (16) / Put 1 scholar inside archery range once you start floating wood and mass a big ball of archer. Make enough spearman to defend the archer and spend the rest of the food on ghazi raider / If you want to all-in, change tower of victory upgrade order to: iron undermesh -&gt; steeled arrow -&gt; siege engineering -&gt; bloomery -&gt; fitted leatherwork / So you can start making battering ram early."
+     },
+     {
+      "age": 2,
+      "time": 405,
+      "vils": 25,
+      "text": "----------------------------------------- Fast Castle -------------------------------------------- / rally -> gold (8) / Make only units if necessary to defend. / Build palisade wall with spearman and archer while ghazi raider raid enemy economy. / Move 3 wood villager to gold if you are not making archer"
+     },
+     {
+      "age": 2,
+      "time": 465,
+      "vils": null,
+      "text": "Move scholar to sacred sites a few seconds before sanctity finishes. If a sacred sites is not safe, scort the scholar with your army. / Never risk loosing scholar, they are very expensive without dome of the faith"
+     },
+     {
+      "age": 2,
+      "time": 480,
+      "vils": null,
+      "text": "After sanctity is researched, spend gold on scholar (at least 5 before Castle)"
+     },
+     {
+      "age": 2,
+      "time": 570,
+      "vils": null,
+      "text": "stable make scout to grab deer once professional scouts finishes"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "If you are forced to stay in Feudal for too long, train additional scholar so you don't float over 600 gold, or trade it for food at a market for a faster Castle."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Build small palisade wall around relics to deny them from opponents playing for Fast Castle."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 24,
+      "text": "8 food villager & 4 gold villager -> Castle"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "house of learning : Better in most situations. Good for scaling both the army and the economy. / compound of the defender : Good in match-ups where you want to play defensive and boom your economy as soon as possible, extending Castle until you can safely go to Imperial"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Move 2 gold villager to food per sacred sites captured."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "repair blacksmith"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Train additional scholar. At least 5 before Castle, but never going below 200 gold, you will need it for units. / Build second mosque"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Put 1 scholar inside stable right before landmark is completed"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "stable with scholar make lancer nonstop."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Research: / house of learning : honed blades hearty rations paiks tranquil venue reinforced foundations mahouts / compound of the defender : village fortresses boiling oil court architects slow burning defenses / mill, lumber camp, mining camp : fertilization lumber preservation acid distilization / mosque : swiftness herbal medicine / blacksmith : balanced projectiles wedge rivets decarbonization insulated helm military academy forced march"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "If you have enough economy, make crossbowman and man at arms depending on the enemy army. / Research spearman, archer and ghazi raider Castle upgrade with the second barracks / archery range / stable"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Depending on how defensive the enemies are playing: / repair keep in your base to defend against raids. / OR / repair keep to protect key resources in the middle of the map. / * compound of the defender : Build stone wall with infantry to protect your base. / 3 keep is a good amount to stop gathering stone. / After that move stone villager -> wood for farm"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 50,
+      "text": "&lt;- Ideal economy should look like this"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Production buildings: / 2 barracks ; 2 archery range ; 2 stable ; 1 siege workshop"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "After technologies are done, garrison scholar inside military buildings or move them out to heal units after fights."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Delay farm transition as much as possible, gather from berries and deer instead."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "hisar academy : for faster tempo (faster late game upgrades) and better food economy. Allows you to liberate population space for a bigger army while keeping high production of man at arms and ghazi raider / palace of the sultan : produces sultans elite tower elephant, which are very strong, but not quite as strong as handcannoneer with tower of victory"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Make scholar up to 20, but don't build more than 3 mosque, the other will garrison on hisar academy."
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": null,
+      "text": "Garrison scholar inside hisar academy / madrasa. / Research: / hisar academy / madrasa : elite army tactics biology serpentine powder siege works chemistry court architects incendiary arrows silk bowstrings / Don't forget about mosque : zeal tithe barns / Research all upgrades, both economic and military, even the ones from dock if the map has water."
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": null,
+      "text": "repair 1 madrasa to speed up upgrades."
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": null,
+      "text": "After unit upgrades, economic technologies, elite army tactics and biology are completed: Garrison a few scholar inside military buildings. / With this army composition, scholar healing is not as important as if we were playing with elephants."
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": null,
+      "text": "Build palisade wall / stone wall with your units as you push into the opponent's side of the map to protect reinforcements and control resources."
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": 90,
+      "text": "&lt;- Ideal economy should look like this"
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": null,
+      "text": "Production buildings: / 10 barracks ; 5 archery range ; 10 stable ; 1 siege workshop"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 24,
@@ -290,6 +1478,7 @@
     "title": "Delhi Fast Ghazi into Age 3 (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/S3FUuhz7WEB8VYUL5qPb",
     "feudal_click": {
      "time": null,
      "vils": 18,
@@ -299,6 +1488,74 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "5 starting villager to trees to chop 50 wood then build mill on berries / 1 villager builds mosque"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "new villager builds house then berries"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 8,
+      "text": "1 new villager to food (8 total)"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "3 new villager to mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": 120,
+      "vils": 12,
+      "text": "2 new villager to chopped trees, then 1 new villager to build lumber camp at woodline (pull the 2 villager from straggler when 50 wood) / Keep rallying to wood until 5"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 13,
+      "text": "dome of the faith on berries with 4 berries villager"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 18,
+      "text": "when 5 on wood you rally back to sheep until 12. Then wood again until 12"
+     },
+     {
+      "age": 2,
+      "time": 255,
+      "vils": 21,
+      "text": "Queue all feudal upgrades / 2 villager from wood build stable (put scholar inside stable and pump ghazi raider nonstop)"
+     },
+     {
+      "age": 2,
+      "time": 385,
+      "vils": 24,
+      "text": "blacksmith archery range barracks in whatever order makes sense (usually go production buildings first and add 2x blacksmiths later around 8-10 mins)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Only go age 3 when you have secured 2 deer packs with professional scouts"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "In age 3 immediately queue war elephant and add 2 more archery range for archer + crossbowman / Also Start stone for keep & village fortresses"
+     }
+    ],
     "feudal_end": {
      "time": 385,
      "vils": 24,
@@ -313,6 +1570,7 @@
     "title": "Delhi 2TC",
     "author": "Neirnik",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/IR1Nr6MQxKbfMpv3VFiG",
     "feudal_click": {
      "time": null,
      "vils": 19,
@@ -322,6 +1580,98 @@
      "stone": 1,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "repair mosque mill --> berries"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 2,
+      "text": "repair house --> berries"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "100 wood --> berries (make lumber camp for forestry if convenient)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "rally gold 360 for Feudal + 2 scholar"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 13,
+      "text": "rally wood"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 18,
+      "text": "repair house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 19,
+      "text": "repair mining camp stone"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "4 repair --> stone"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "rally stone + blacksmith"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "rally wood"
+     },
+     {
+      "age": 2,
+      "time": 380,
+      "vils": 25,
+      "text": "repair town center on deer"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "2 stable FOR ghazi raider"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "3 archery range FOR archer"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "move gold for scholar after sacred sites"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "get sacred sites 's, look to Castle"
+     }
+    ],
     "feudal_end": {
      "time": 440,
      "vils": 26,
@@ -338,20 +1688,7 @@
     "title": "3:58 Feudal Rush English | 40 units at minute 10",
     "author": "Valdemar1902",
     "season": "Season 5",
-    "feudal_click": {
-     "time": 215,
-     "vils": 16,
-     "food": 6,
-     "wood": 6,
-     "gold": 0,
-     "stone": 0,
-     "builder": 4
-    }
-   },
-   "fc": {
-    "title": "Longbow Rush Into Age 3 Timing (2026)",
-    "author": "Valdemar1902",
-    "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/d51upkMZjiReI6tsATF5",
     "feudal_click": {
      "time": 215,
      "vils": 16,
@@ -361,6 +1698,175 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to&nbsp; sheep"
+     },
+     {
+      "age": 1,
+      "time": 21,
+      "vils": 7,
+      "text": "1 villager to&nbsp; gold &nbsp;and build&nbsp; house -> mining camp"
+     },
+     {
+      "age": 1,
+      "time": 41,
+      "vils": 8,
+      "text": "1 villager to&nbsp; sheep"
+     },
+     {
+      "age": 1,
+      "time": 61,
+      "vils": 10,
+      "text": "2 villager to&nbsp; gold &nbsp;then&nbsp; rally &nbsp;new&nbsp; villager &nbsp;to&nbsp; sheep"
+     },
+     {
+      "age": 1,
+      "time": 127,
+      "vils": 12,
+      "text": "When 3900 left in gold &nbsp;vein pull ALL&nbsp; villager gold &nbsp;to&nbsp; lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 131,
+      "vils": 12,
+      "text": "Feudal with&nbsp; council hall &nbsp;with 4 villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 141,
+      "vils": 13,
+      "text": "1 new villager &nbsp;to&nbsp; sheep &nbsp;then rally&nbsp; wood &nbsp;until 11 villager"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 15,
+      "text": "1 age up- villager builds&nbsp; barracks"
+     },
+     {
+      "age": 1,
+      "time": 215,
+      "vils": 16,
+      "text": "another age up- villager builds&nbsp; house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "All age up villager go back to&nbsp; sheep &nbsp;when finished constructing&nbsp; council hall"
+     },
+     {
+      "age": 2,
+      "time": 238,
+      "vils": 18,
+      "text": "Feudal : Instantly queue longbowman spearman &nbsp;and send them forward. Only build units and focus wood."
+     },
+     {
+      "age": 2,
+      "time": 324,
+      "vils": null,
+      "text": "1 villager to&nbsp; food &nbsp;then&nbsp; rally &nbsp; wood &nbsp;again"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Slowly add in farm when you have&nbsp; wood &nbsp;surplus. Later on, add 3&nbsp; villager to&nbsp; gold &nbsp;for&nbsp; blacksmith &nbsp;(steeled arrow + iron undermesh) / At minute 10 you should have around 40 units. Balance&nbsp; longbowman &nbsp;/&nbsp; spearman &nbsp;according to opponent composition. Add in&nbsp; man at arms &nbsp;if opponent is Archer Heavy / When 3 sets of&nbsp; farm &nbsp;(24) go&nbsp; Castle kings palace &nbsp;into&nbsp; man at arms armor clad wedge rivets &nbsp;(if opponent is feudal) OR &nbsp; knight relics wedge rivets (If opponent is castle or going castle)&nbsp;&nbsp; / See video for more tips."
+     }
+    ]
+   },
+   "fc": {
+    "title": "Longbow Rush Into Age 3 Timing (2026)",
+    "author": "Valdemar1902",
+    "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/3j9fiuhUJIXVPvYmjHnP",
+    "feudal_click": {
+     "time": 215,
+     "vils": 16,
+     "food": 6,
+     "wood": 6,
+     "gold": 0,
+     "stone": 0,
+     "builder": 4
+    },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to sheep and build a house"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "2 villager to gold and build mining camp"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally new villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 10,
+      "text": "When 3900 left in gold vein pull ALL villager gold to lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 131,
+      "vils": 12,
+      "text": "Feudal with council hall with 4 villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 141,
+      "vils": 13,
+      "text": "rally wood until 11 villager"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 15,
+      "text": "1 age up- villager builds barracks"
+     },
+     {
+      "age": 1,
+      "time": 215,
+      "vils": 16,
+      "text": "another age up- villager builds house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "All age up villager go back to sheep when finished constructing council hall"
+     },
+     {
+      "age": 2,
+      "time": 240,
+      "vils": 18,
+      "text": "Queue longbowman spearman and send them forward when u have 5 longbowman & 2-3 spearman"
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 22,
+      "text": "1 villager to food then rally gold until 5"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Use deer when u have map control over farm. Then stop producing units at min 10-11 and age up to Castle with the white tower for knight production and secure res. Alternatively kings palace for scaling into the lategame."
+     }
+    ],
     "feudal_end": {
      "time": 340,
      "vils": 22,
@@ -375,6 +1881,7 @@
     "title": "2TC White Tower (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/ZucKx4RGJveHStNgNuxG",
     "feudal_click": {
      "time": 170,
      "vils": 15,
@@ -384,6 +1891,116 @@
      "stone": 4,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 / 2 split. Build a house"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally 2 villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally until 8 on food"
+     },
+     {
+      "age": 1,
+      "time": 100,
+      "vils": 11,
+      "text": "rally 1 villager to stone"
+     },
+     {
+      "age": 1,
+      "time": 120,
+      "vils": 12,
+      "text": "rally 1 villager to lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "rally 3 villager to stone"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 15,
+      "text": "3 food villager build abbey of kings"
+     },
+     {
+      "age": 1,
+      "time": 170,
+      "vils": 15,
+      "text": "Macro wood"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "rally wood until 6 then abbey of kings for faster age up or not"
+     },
+     {
+      "age": 2,
+      "time": 262,
+      "vils": 19,
+      "text": "Age-up villager to wood & rally food"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 14,
+      "text": "repair town center with stone and rally on it"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 20,
+      "text": "mill with farm"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 30,
+      "text": "TC Done. New splits for fast age 3. Rally gold & food"
+     },
+     {
+      "age": 2,
+      "time": 430,
+      "vils": 28,
+      "text": "With 1 full mill go to food"
+     },
+     {
+      "age": 2,
+      "time": 540,
+      "vils": 38,
+      "text": "the white tower with 8 food villager"
+     },
+     {
+      "age": 2,
+      "time": 550,
+      "vils": 26,
+      "text": "New split & prep wood for monastery &amp; archery range barracks. I am also adding more farms or going on the deer at this point."
+     },
+     {
+      "age": 3,
+      "time": 614,
+      "vils": 44,
+      "text": "monastery & More production"
+     },
+     {
+      "age": 3,
+      "time": 720,
+      "vils": null,
+      "text": "Secure the mid 8K golds and relics. Then prep Imperial or castle aggro"
+     }
+    ],
     "feudal_end": {
      "time": 550,
      "vils": 26,
@@ -400,6 +2017,7 @@
     "title": "French feudal aggression",
     "author": "JampiX",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/WTb8ufQnXZH0jJTjGJ04",
     "feudal_click": {
      "time": 135,
      "vils": 13,
@@ -409,6 +2027,50 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Send all villager to sheep / Rally next 3 villager to build house and mining camp gold / Find at least 2 sheep with scout and send back to town center / Rally to sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 135,
+      "vils": 13,
+      "text": "At 15 total pop, (14 villager) go Feudal with 5 food villager / repair school of cavalry at good place for future keep - 4 prod building on each side of it / Keep rally villager to sheep until 12 food villager / Make sure to scout enemy base for exposed villager"
+     },
+     {
+      "age": 2,
+      "time": 220,
+      "vils": 18,
+      "text": "2 school of cavalry villager go to gold / 3 school of cavalry villager build house then go to trees / Always make royal knight at school of cavalry and send to harass enemy villager"
+     },
+     {
+      "age": 2,
+      "time": 250,
+      "vils": 20,
+      "text": "When you make 1st royal knight, send 8 sheep villager to mill deer / If desired, use 1 royal knight to defend deer / When 12 food villager, Rally villager to trees (and gold if needed) / Get survival techniques -> specialized pick -&gt; wheelbarrow -&gt; double broadaxe"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 27,
+      "text": "If your opponent has many spearman, build archery range and make archer / Otherwise, first build stable, then build archery range / Now, continue making royal knight and archer to attack your opponent / When you want to Age-Up transfer all wood villager to food and gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 42,
+      "text": "12 gold villager build guild hall or royal institute / Build a blacksmith"
+     },
+     {
+      "age": 3,
+      "time": 830,
+      "vils": 45,
+      "text": "Immediately upgrade your royal knight and archer / Send ~10 villager to mining camp stone / When you have 900 stone, all stone villager build keep around your Military buildings"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 42,
@@ -423,6 +2085,7 @@
     "title": "French 3:38 Feudal All-in/Castle Timing",
     "author": "Valdemar1902",
     "season": "Season 6",
+    "url": "https://aoe4guides.com/builds/nU6qkr2Nm5AVL0yIZUsH",
     "feudal_click": {
      "time": 36,
      "vils": 10,
@@ -432,6 +2095,80 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "All villager to sheep (pull sheep close to TC & try to get 1 sheep back home to have 4 in total)"
+     },
+     {
+      "age": 1,
+      "time": 18,
+      "vils": 7,
+      "text": "First villager to build a house and then to sheep"
+     },
+     {
+      "age": 1,
+      "time": 36,
+      "vils": 10,
+      "text": "3 villager to build mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": 92,
+      "vils": null,
+      "text": "Rally sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 135,
+      "vils": null,
+      "text": "Drop off all food and take 5 villager to build school of cavalry"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": null,
+      "text": "Shift click the 5 villager onto wood where they will build house lumber camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "Keep rallying food until 11 sheep"
+     },
+     {
+      "age": 2,
+      "time": 220,
+      "vils": 18,
+      "text": "Queue royal knight non-stop and build an archery range when 150 wood"
+     },
+     {
+      "age": 2,
+      "time": 245,
+      "vils": 19,
+      "text": "rally 3 new villager to gold then rally to food after"
+     },
+     {
+      "age": 2,
+      "time": 480,
+      "vils": null,
+      "text": "Add blacksmith for +1 iron undermesh to dive villagers. Add siege engineering to take out 2nd TC with 2 battering ram (usually enough)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Go castle age if opponent is going feudal aggro and you take a good fight or double down and all-in. / Go rams if your opponent goes 2nd town center / Go Units into Castle timing if opponent goes fast Castle"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "This strat works against most civs but vs rus And chi it is a lot more difficult and 2tc is more ideal."
+     }
+    ],
     "feudal_end": {
      "time": 245,
      "vils": 19,
@@ -446,6 +2183,7 @@
     "title": "French 2TC Boom (Beastyqt Masterclass III - July 2026)",
     "author": "Moeshken",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/CPwvVGI3cmJaLs1PPtTR",
     "feudal_click": {
      "time": 288,
      "vils": 22,
@@ -455,6 +2193,146 @@
      "stone": 0,
      "builder": 10
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager on the sheep. rally on sheep (1x)."
+     },
+     {
+      "age": 1,
+      "time": 19,
+      "vils": 7,
+      "text": "rally on gold (up to 4)."
+     },
+     {
+      "age": 1,
+      "time": 36,
+      "vils": 8,
+      "text": "Before mining gold, the new villager builds a house and a mining camp."
+     },
+     {
+      "age": 1,
+      "time": 54,
+      "vils": 9,
+      "text": "While the first gold - villager finishes the mining camp, the other can already start mining."
+     },
+     {
+      "age": 1,
+      "time": 89,
+      "vils": 11,
+      "text": "rally back on sheep (up to 10 / until age up)."
+     },
+     {
+      "age": 1,
+      "time": 124,
+      "vils": 13,
+      "text": "With 200 gold gathered, the gold - villager build a lumber camp and start gathering wood."
+     },
+     {
+      "age": 1,
+      "time": 147,
+      "vils": 14,
+      "text": "2 sheep - villager start building the school of cavalry. It is recommended to place it (together with the other military buildings) forward, to boost it with a keep later."
+     },
+     {
+      "age": 1,
+      "time": 153,
+      "vils": 14,
+      "text": "4 additional sheep - villager change to stone, of course building a mining camp first. rally on wood (up to 7)."
+     },
+     {
+      "age": 1,
+      "time": 159,
+      "vils": 15,
+      "text": "fre produces villager faster, so you might have to force drop off food with only 4 sheep - villager to queue them constantly."
+     },
+     {
+      "age": 1,
+      "time": 194,
+      "vils": 17,
+      "text": "rally on stone (up to 7)."
+     },
+     {
+      "age": 1,
+      "time": 233,
+      "vils": 19,
+      "text": "scout whether your opponent really gives signs of a 2TC play and which age-up is used. But also do not forget to drop off additional sheep soon enough."
+     },
+     {
+      "age": 1,
+      "time": 250,
+      "vils": 20,
+      "text": "rally on sheep (up to 28 / until Castle or archer are needed)."
+     },
+     {
+      "age": 1,
+      "time": 268,
+      "vils": 21,
+      "text": "While finishing age-up, you should already have 400 wood and 300 stone. If so, the 7 stone - villager and 1 additional wood - villager can start moving towards the designated 2nd town center -place. 8 villager is the go-to-option for the pros in this case; only in case you need to rush you should use more."
+     },
+     {
+      "age": 2,
+      "time": 292,
+      "vils": 22,
+      "text": "The school of cavalry - villager go back to sheep."
+     },
+     {
+      "age": 2,
+      "time": 326,
+      "vils": 23,
+      "text": "1 wood - villager builds the stable next to the school of cavalry and is then going to swith to sheep. Remember leaving space for a keep."
+     },
+     {
+      "age": 2,
+      "time": 345,
+      "vils": 24,
+      "text": "Once the 2nd town center is finished, all 8 villager start mining gold. rally still on sheep (if still available). At least 10 food - villager are now needed just to constantly produce villager."
+     },
+     {
+      "age": 2,
+      "time": 381,
+      "vils": 29,
+      "text": "Start producing royal knight."
+     },
+     {
+      "age": 2,
+      "time": 398,
+      "vils": 31,
+      "text": "Remember to keep your scout looking for your opponent."
+     },
+     {
+      "age": 2,
+      "time": 411,
+      "vils": 31,
+      "text": "1 wood - villager builds a blacksmith. This was done in this particular game to be able to harass with royal knight, while the opponent was looking for a Boom into Fast Castle."
+     },
+     {
+      "age": 2,
+      "time": 416,
+      "vils": 33,
+      "text": "1 wood - villager builds a house."
+     },
+     {
+      "age": 2,
+      "time": 433,
+      "vils": 35,
+      "text": "In this game, this was the moment the sheep were almost depleted and a food -switch was needed. A bunch of villager build a mill on nearby deer. If you move farther out and don´t have map control yet, just use 5 villager per outpost. Aim to get survival techniques."
+     },
+     {
+      "age": 2,
+      "time": 450,
+      "vils": 37,
+      "text": "Start harassing with your royal knight. Aim to get iron undermesh to limit TC-damage."
+     },
+     {
+      "age": 2,
+      "time": 486,
+      "vils": 41,
+      "text": "rally to gold and stop the royal knight -production to move slowly towards. Aim to get specialized pick and wheelbarrow."
+     }
+    ],
     "feudal_end": {
      "time": 486,
      "vils": 41,
@@ -471,6 +2349,7 @@
     "title": "What to do with golden Horde (remix)",
     "author": "KingJWEn",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/LBMlkbduGncgywLXzpVT",
     "feudal_click": {
      "time": 177,
      "vils": 13,
@@ -480,6 +2359,50 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 5,
+      "text": "ovoo golden tent ger gold / rally food / 8th villager food send gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 5,
+      "text": "240 wood needed. 150, production, 40 units, 50 ger, keep 200 food. Get stables. Skip ovoo till age up / 2 gold vills make tent and gold till age up"
+     },
+     {
+      "age": 1,
+      "time": 177,
+      "vils": 13,
+      "text": "golden tent golden tent khan age2 / Move 8 villager trees / before age up send villager for 2nd ovoo"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "If against other : keshik + archer + khan + torguud -> Put pressure / If against knight civ : spearman + archer fortified outpost on gold / go 12 wood to be able to stockyard / Always have kharash on army / rally gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 25,
+      "text": "rally food / double broadaxe wheelbarrow / Deny Gold iron undermesh / Pull wood to gold food for Castle"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "golden tent lumber shields age3 for if close up in Castle shortly with army from Feudal or survive push in Castle, help stockyard transition / golden tent relic ovoos age3 for eco bonus with ovoo tithe (Imperial) More Risky"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "golden tent stone armies age4 Allow to spend stone for Army / golden tent yam network trade age4 Great gold Generation + stockyard edict / But usually kharash edict is best over stockyard edict"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 25,
@@ -494,6 +2417,7 @@
     "title": "(2026) Fast Keshik + Torguuds Into Aggro/FC",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/InVCf1SztRCvgzi1gEFf",
     "feudal_click": {
      "time": 265,
      "vils": 19,
@@ -503,6 +2427,80 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "4 villager to sheep & 1 villager to build ovoo -> golden tent -&gt; ger on gold and gather with that vill"
+     },
+     {
+      "age": 1,
+      "time": 37,
+      "vils": 7,
+      "text": "Go up to 7 villager on food"
+     },
+     {
+      "age": 1,
+      "time": 76,
+      "vils": 9,
+      "text": "then 2 on gold (including ger villager)"
+     },
+     {
+      "age": 1,
+      "time": 112,
+      "vils": 11,
+      "text": "rally back to sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 171,
+      "vils": 13,
+      "text": "golden tent khan age2 age up"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 15,
+      "text": "Split villager & rally food"
+     },
+     {
+      "age": 1,
+      "time": 265,
+      "vils": 19,
+      "text": "Premove wood villager to 2nd stone for ovoo"
+     },
+     {
+      "age": 2,
+      "time": 277,
+      "vils": 18,
+      "text": "Build ovoo & stable immediately and queue up khan &amp; torguud"
+     },
+     {
+      "age": 2,
+      "time": 316,
+      "vils": 21,
+      "text": "Queue up keshik"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "When 2 keshiks 2 torguuds and khan start harassing"
+     },
+     {
+      "age": 2,
+      "time": 335,
+      "vils": 23,
+      "text": "Take deer with 5 villager and build fortified outpost"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Play game out your way. If opp makes units in feudal and u can fight, then play feudal. If they go castle go units, deny res, then castle after them. / Always go golden tent lumber shields age3 for 200w/pm and+2 armor. In age 4 both landmarks are good"
+     }
+    ],
     "feudal_end": {
      "time": 335,
      "vils": 23,
@@ -517,6 +2515,7 @@
     "title": "Golden Horde best 2TC in 6min",
     "author": "Skimsh",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/HVKBR95daLKot8GKK5Hz",
     "feudal_click": {
      "time": null,
      "vils": 13,
@@ -526,6 +2525,50 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 5,
+      "text": "rally to food then 2 villager on sheep, 1 build ovoo, 1 build ger, 1 build golden tent then all 3 builders go to gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 10,
+      "text": "When you have 200 gold transfer gold villager to food"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "When you have 11 on food, rally on trees (Send villagers on different trees)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "Age up with either khan and torguuds or golden tent building carts age2 (Transfer 6 food villager to wood only after queueing next batch)"
+     },
+     {
+      "age": 2,
+      "time": 290,
+      "vils": 21,
+      "text": "After age up queue khan and torguud / Age up will finish before you have enough wood keep gathering and / use khan and torguud to defend or harass"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 23,
+      "text": "Once you have enough wood power build 2nd town center"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 23,
+      "text": "Re-macro then adapt to your game."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 23,
@@ -542,6 +2585,7 @@
     "title": "Meinwerk All-In HRE I Valdemar_AoE Builds",
     "author": "Valdemar1902",
     "season": "Season 7",
+    "url": "https://aoe4guides.com/builds/PIgcKZ2mHmOYXwpNbUjI",
     "feudal_click": {
      "time": 210,
      "vils": 15,
@@ -551,6 +2595,92 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "3 villager to sheep / 3 villager to gold (build house + mining camp)"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally to food until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": null,
+      "text": "Once buildings are completed and all gold villager are gathering, you send your prelate to inspire the 3 villager, then back to food villager"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "Drop sheep off from scout"
+     },
+     {
+      "age": 1,
+      "time": 120,
+      "vils": null,
+      "text": "meinwerk palace with 4 villager / (3 gold villager + food villager)"
+     },
+     {
+      "age": 1,
+      "time": 142,
+      "vils": 13,
+      "text": "6 villager to gather ALL trees -> lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 13,
+      "text": "rally until 10 food villager"
+     },
+     {
+      "age": 1,
+      "time": 210,
+      "vils": 15,
+      "text": "house"
+     },
+     {
+      "age": 2,
+      "time": 224,
+      "vils": 17,
+      "text": "Feudal See splits to the left / 2 villager from meinwerk palace go to gold and builds archery range + stable"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 18,
+      "text": "Once 10 food villager rally wood and keep a 1:1 ratio (between food and wood)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 18,
+      "text": "Constant production of horseman + archer. (keep resources as low as possible through spending. Don't gather resources you don't need for aggression)"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 22,
+      "text": "steeled arrow -> iron undermesh -&gt; riveted chain mail"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 26,
+      "text": "barracks if opponent has Cavalry"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "bloomery -> fitted leatherwork / More eco upgrades like wheelbarrow double broadaxe horticulture survival techniques (if on deer/boar)"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 26,
@@ -565,6 +2695,7 @@
     "title": "HRE Feudal Aggro Into Castle (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/PZycr2KliA5cvZCB5gWI",
     "feudal_click": {
      "time": 160,
      "vils": 14,
@@ -574,6 +2705,62 @@
      "stone": 0,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "3 villager to food 3 villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 10,
+      "vils": 6,
+      "text": "Build house & mining camp with gold villager"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally food until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "Inspire all gold villager ONCE and then go back to food with prelate"
+     },
+     {
+      "age": 1,
+      "time": 131,
+      "vils": 3,
+      "text": "Take all 3 gold villager and build meinwerk palace"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Macro 3 villager on food and 7 villager on wood"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 14,
+      "text": "If deer is close and matchup permits, then rally 5 villager to deer and get survival techniques. (Otherwise just sheep)"
+     },
+     {
+      "age": 2,
+      "time": 245,
+      "vils": 18,
+      "text": "Age-up villager go to gold again. Build barracks & archery range and start making / 1: spearman archer if enemy is going FC. / 2: If Horsemen, Spear, Archer then go man at arms archer. / 3: If Knights + archer then go horseman spearman with awl pike &amp; blacksmith upgrades"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Eventually get eco upgrades and expand boar. Then think about age 3 after opponent gets it and you have done damage. If feudal vs feudal, just continue massing spear maa archer"
+     }
+    ],
     "feudal_end": {
      "time": 245,
      "vils": 18,
@@ -590,6 +2777,7 @@
     "title": "Abbey + 3 Manors - Season 12",
     "author": "Ubercorndog",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/Cnm0ejHlO6bHrx2RQZpq",
     "feudal_click": {
      "time": null,
      "vils": 14,
@@ -599,6 +2787,44 @@
      "stone": 3,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 9,
+      "text": "6 starting vills on food, rally gold until 3, then rally food, 1st villager gold builds mining camp, 2nd villager gold builds house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "3 villager gold on abbey of kings, 5 villager food to wood, rally stone until 3, then rally wood until 12"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "3 villager abbey of kings to gold, rally wood until 12 then rally food until 10, make 2-3 lord lancaster asap"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 25,
+      "text": "Build 3 x manor, 1st wood, 2nd berries/deer, 3rd gold using villager wood"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 33,
+      "text": "rally gold until 6, rally food. stable archery range blacksmith"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 36,
+      "text": "Harass with hobelars +yeoman (modify army comp as needed)"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 36,
@@ -613,6 +2839,7 @@
     "title": "Lancaster double TC-Fast Castle",
     "author": "Dreallix",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/ZxUb1KwIHxCBXm2HU4wh",
     "feudal_click": {
      "time": null,
      "vils": 18,
@@ -622,6 +2849,86 @@
      "stone": 5,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "1 villager build mining camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "next villager go gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "villager rally point on sheep until age up with abbey of kings"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "1 villager build house near sheep but not near your future manor / between your sheep and your gold"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 12,
+      "text": "age up with villager from your gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "put 5 villager from your sheep on your stone, you need 400"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "let 3 villager on sheep and rally point on trees"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 18,
+      "text": "don't forget to build house, you don't want to be pop cap"
+     },
+     {
+      "age": 2,
+      "time": 280,
+      "vils": 19,
+      "text": "repair your town center with 5 villager from stone and 2 villager from gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "when trees near your 1st town center fade you can repair lumber camp"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "rally point from your 1st town center on sheep and repair your manor with villager from wood"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 23,
+      "text": "villager who build go on sheep 2nd town center rally point on gold"
+     },
+     {
+      "age": 2,
+      "time": 480,
+      "vils": 34,
+      "text": "Age up with the white tower"
+     }
+    ],
     "feudal_end": {
      "time": 480,
      "vils": 34,
@@ -636,6 +2943,7 @@
     "title": "Lancaster 2 TC boom - Swaggy Professor",
     "author": "JampiX",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/rXGNCeikXFWoOQtpWThQ",
     "feudal_click": {
      "time": null,
      "vils": 14,
@@ -645,6 +2953,68 @@
      "stone": 4,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager -> closest sheep, push them to town center ; scout collects sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 9,
+      "text": "Next 3 villager -> gold ; repair mining camp then repair house"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "At 3 gold rally sheep ; at 400 food 200 gold go Feudal lancaster castle covering gold + wood"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "3 gold villager build lancaster castle ; 4 sheep -> stone, keep 3 sheep ; rest repair lumber camp"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 18,
+      "text": "lancaster castle villager -> repair manor covering gold + sheep"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "At 8 wood rally trees next to manor ; mine to 800 stone"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 24,
+      "text": "9 villager repair town center ; 8 -> gold ; rally sheep"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 26,
+      "text": "town center villager -> sheep ; both rally sheep / Or stay Feudal : more stone for a 2nd manor and wood for barracks archery range stable"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 28,
+      "text": "Castle the white tower on the wood, or greedy over stone gold deer / Vs a passive opponent: call to arms -> 5 demilancer to harass first"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 30,
+      "text": "Castle with 2 town center + manor ; repair stable barracks"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 28,
@@ -661,6 +3031,7 @@
     "title": "Beasty Japanese Dark Aggression into Mass Archers",
     "author": "cyberperson",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/RtINQ9PbGTsTDu0H2tmb",
     "feudal_click": {
      "time": null,
      "vils": 17,
@@ -670,6 +3041,56 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "villager : 2 to trees,2 to sheep, 1 builds barracks then sheep, 1 builds farmhouse on berries. rally on sheep."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "Scout enemy gold, build & send 2/3 spearman to harass."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "OPTIONAL: move 2 vills and rally on wood & build tower on enemy gold. Will need to get 6 vills on gold to age up."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "MAIN: Get towara, 3 from food to to gold once you have enough wood for forge, send wood vills to sheep."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 15,
+      "text": "rally on trees and then on wood once you've built kura storehouse on woodline."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 17,
+      "text": "Build kura storehouse with 4 from food on a woodline. Keep producing vills to wood until 10-13. farmhouse ideally built around berries."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "Build 2 archery range ASAP. Move food vills to farms around kura storehouse as they appear. Keep making spearman if enemy is going for horsemen."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Get takezaiku, double broadaxe, daimyo manor, steeled arrow, iron undermesh as soon as possible."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 22,
@@ -684,6 +3105,7 @@
     "title": "Fast Castle (Valdy)",
     "author": "Skol",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/NPCkQiccctNmVObzl7M9",
     "feudal_click": {
      "time": 295,
      "vils": 20,
@@ -693,6 +3115,134 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 5,
+      "vils": 6,
+      "text": "5 to sheep and 1 villager build farmhouse"
+     },
+     {
+      "age": 1,
+      "time": 5,
+      "vils": 6,
+      "text": "town center rally 1 villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "town center rally 3 villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 25,
+      "vils": 7,
+      "text": "Build forge next to gold"
+     },
+     {
+      "age": 1,
+      "time": 30,
+      "vils": 8,
+      "text": "farmhouse towara upgrade"
+     },
+     {
+      "age": 1,
+      "time": 62,
+      "vils": 10,
+      "text": "Pull sheep villager to berries when towara completes"
+     },
+     {
+      "age": 1,
+      "time": 63,
+      "vils": 10,
+      "text": "town center rally villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": 13,
+      "text": "1 sheep villager repair kura storehouse Feudal (rally villager to gold)"
+     },
+     {
+      "age": 1,
+      "time": 155,
+      "vils": 13,
+      "text": "3 sheep villager to wood / 1 sheep villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 14,
+      "text": "(&lt;= villager count)"
+     },
+     {
+      "age": 1,
+      "time": 235,
+      "vils": 17,
+      "text": "@100 wood => repair outpost on gold"
+     },
+     {
+      "age": 1,
+      "time": 245,
+      "vils": 17,
+      "text": "@50 wood / => 3 wood villager sheep / =&gt; 1 villager repair farmhouse"
+     },
+     {
+      "age": 1,
+      "time": 295,
+      "vils": 20,
+      "text": "CTRL+GROUP 8 sheep villager"
+     },
+     {
+      "age": 2,
+      "time": 341,
+      "vils": 23,
+      "text": "outpost naval arrow slits upgrade"
+     },
+     {
+      "age": 2,
+      "time": 390,
+      "vils": 25,
+      "text": "8 sheep villager repair floating gate Castle (rally villager to sheep)"
+     },
+     {
+      "age": 2,
+      "time": 391,
+      "vils": 25,
+      "text": "8 sheep villager go wood"
+     },
+     {
+      "age": 2,
+      "time": 435,
+      "vils": 24,
+      "text": "@28/30 villager => repair farmhouse"
+     },
+     {
+      "age": 2,
+      "time": 464,
+      "vils": null,
+      "text": "@150 wood => repair stable"
+     },
+     {
+      "age": 3,
+      "time": 465,
+      "vils": null,
+      "text": "Place 1st ability place yorishiro stable (2nd ability place yorishiro town center 3rd ability place yorishiro farmhouse)"
+     },
+     {
+      "age": 3,
+      "time": 510,
+      "vils": 31,
+      "text": "Send 5 sheep villager to gold"
+     },
+     {
+      "age": 3,
+      "time": 515,
+      "vils": null,
+      "text": "Non-stop mounted samurai / town center daimyo manor if enough stone / Grab relics relics relics / Build 3 archery range & 1 barracks (depending on comp) / forge Forge upgrade: iron undermesh / Build shinto shrine Shinto Shrine (place relics) / farmhouse takezaiku &amp; kura storehouse double broadaxe if macro / forge Forge upgrades: tatara steeled arrow specialized pick"
+     }
+    ],
     "feudal_end": {
      "time": 435,
      "vils": 24,
@@ -707,6 +3257,7 @@
     "title": "Beasty 2 TC Mass Onna-Samurai (inspired by DeMu and VortiX?) [detailed]",
     "author": null,
     "season": "Season 6",
+    "url": "https://aoe4guides.com/builds/CfSrtJ6x7wiU5YQ9EOpc",
     "feudal_click": {
      "time": 313,
      "vils": 21,
@@ -716,6 +3267,110 @@
      "stone": 0,
      "builder": 12
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "3 on stone and builds forge, 3 on sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "first villager builds farmhouse on berries and stays there, rally to stone until 5 (goal is to mine 650 total)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 9,
+      "text": "after 5 on stone, rally to sheep"
+     },
+     {
+      "age": 1,
+      "time": 142,
+      "vils": 13,
+      "text": "research daimyo manor at 300 stone, make sure it's right after the villager that is currently being made, also make sure NOT to queue up another villager before it finishes, as it will delay the free villager you get from the upgrade"
+     },
+     {
+      "age": 1,
+      "time": 204,
+      "vils": 16,
+      "text": "4 sheep villagers build kura storehouse (preferably 2 tiles away from town center), make sure not to destroy any trees with it as you will need all 3 of them"
+     },
+     {
+      "age": 1,
+      "time": 213,
+      "vils": 17,
+      "text": "all other sheep villagers (except 2) go to trees, rally to trees, berries villager will build the next house, also next to berries"
+     },
+     {
+      "age": 1,
+      "time": 254,
+      "vils": 19,
+      "text": "at 350 stone send stone villagers to trees"
+     },
+     {
+      "age": 1,
+      "time": 313,
+      "vils": 21,
+      "text": "at 450 wood (after all trees are chopped) 8 villagers build second town center on nearest gold, 6 go to wood and build lumber camp, age up should happen around the same time"
+     },
+     {
+      "age": 2,
+      "time": 314,
+      "vils": 22,
+      "text": "send 2 age up villagers to wood to get 8 total, others to food (1 on the first kura farm). rally to food"
+     },
+     {
+      "age": 2,
+      "time": 365,
+      "vils": 24,
+      "text": "after town center is done, send those 8 villagers to the gold, research towara, rally both town center to food, build 2 barracks with one gold villager, start producing onna bugeisha and at least one katana bannerman"
+     },
+     {
+      "age": 2,
+      "time": 442,
+      "vils": 31,
+      "text": "research takezaiku and double broadaxe, and tatara next, build walls as needed"
+     },
+     {
+      "age": 2,
+      "time": 506,
+      "vils": 36,
+      "text": "get economy upgrades and military ones that you need, you can harass, you can all in, or you can progress towards Castle"
+     },
+     {
+      "age": 2,
+      "time": 600,
+      "vils": 46,
+      "text": "use extra wood to build farms around your fist town center, add some barracks as needed, around 11-12 minutes you can rally some villagers to stone to get daimyo palace"
+     },
+     {
+      "age": 2,
+      "time": 663,
+      "vils": 52,
+      "text": "13 villagers build floating gate, also build 2 forge next to it"
+     },
+     {
+      "age": 3,
+      "time": 714,
+      "vils": 55,
+      "text": "If you need quick army production then put your floating gate relics in military buildings, otherwise put them in forge"
+     },
+     {
+      "age": 3,
+      "time": 790,
+      "vils": 65,
+      "text": "Get relics, get more wood so you can transition from berries sheep to farm around your first tc (you should aim for like 30), build more barracks as needed, get daimyo palace"
+     },
+     {
+      "age": 3,
+      "time": 900,
+      "vils": 65,
+      "text": "make sure to get yaki ire and other important upgrades, get shogunate castle when you can"
+     }
+    ],
     "feudal_end": {
      "time": 663,
      "vils": 52,
@@ -732,6 +3387,7 @@
     "title": "(2026) JD Aggression",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/ss0UMX3M9DRmkcPLRvk5",
     "feudal_click": {
      "time": 200,
      "vils": 16,
@@ -741,6 +3397,80 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Start 6 on sheep and look for the 1st deer pack around your base (there are two, one will be immediately outside tc vision range)"
+     },
+     {
+      "age": 1,
+      "time": 35,
+      "vils": 7,
+      "text": "Once deer is found, take 5 villager and gather 50 wood and house"
+     },
+     {
+      "age": 1,
+      "time": 50,
+      "vils": 8,
+      "text": "build a mill on deer. Research survival techniques -> wheelbarrow immediately"
+     },
+     {
+      "age": 1,
+      "time": 80,
+      "vils": 10,
+      "text": "Pull 4 villager from sheep to gold when mill is finished"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "rally food until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 193,
+      "vils": 15,
+      "text": "jeanne darc peasant + 3 sheep villager build school of cavalry"
+     },
+     {
+      "age": 1,
+      "time": 193,
+      "vils": 15,
+      "text": "Take rest of sheep villager and go to wood."
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 16,
+      "text": "rally wood until 8"
+     },
+     {
+      "age": 2,
+      "time": 277,
+      "vils": 15,
+      "text": "Queue specialized pick and royal knight upon reaching feudal"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Once 8 on wood rally then to gold until 8 and then back to food"
+     },
+     {
+      "age": 2,
+      "time": 336,
+      "vils": 21,
+      "text": "2nd stable"
+     },
+     {
+      "age": 2,
+      "time": 390,
+      "vils": 25,
+      "text": "archery range & outpost if needed on gold and deer"
+     }
+    ],
     "feudal_end": {
      "time": 390,
      "vils": 25,
@@ -755,6 +3485,7 @@
     "title": "2 TC Jeanne d'arc",
     "author": "Dandylion",
     "season": "Season 6",
+    "url": "https://aoe4guides.com/builds/qDxF5Trq1djAMHPIiMwo",
     "feudal_click": {
      "time": 140,
      "vils": 13,
@@ -764,6 +3495,56 @@
      "stone": 0,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "jeanne darc peasant -> repair [ house + mining camp ] -&gt; gold and rally -&gt; food till 8 villager"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally -> 2 gold"
+     },
+     {
+      "age": 1,
+      "time": 100,
+      "vils": 11,
+      "text": "rally -> 2 food"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "rally -> 7 wood @ 3900/4000 or 200 gold jeanne darc peasant +2[ gold villager ] repair school of cavalry"
+     },
+     {
+      "age": 2,
+      "time": 240,
+      "vils": 14,
+      "text": "Queue horseman till 5 | jeanne darc peasant +2 villager repair house -> mining camp stone"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 20,
+      "text": "repair lumber camp + rally -> 3 stone"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 22,
+      "text": "rally -> 4 gold first villager repair house"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 26,
+      "text": "At 350 stone repair town center"
+     }
+    ],
     "feudal_end": {
      "time": 420,
      "vils": 26,
@@ -780,6 +3561,7 @@
     "title": "4 Min Knight Rush",
     "author": "Jitterbug",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/rFQKdRKPXyH7nqZqugo7",
     "feudal_click": {
      "time": null,
      "vils": 10,
@@ -789,6 +3571,38 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 3,
+      "text": "mounted villager on TC deer --> 1 mounted villager ability siege repairs mining camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 10,
+      "text": "rally food to 11"
+     },
+     {
+      "age": 2,
+      "time": 190,
+      "vils": 15,
+      "text": "Immediately make 1 iron pagoda, then 1 mohe tribesman"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 15,
+      "text": "Continue making iron pagoda and a few mohe tribesman to harass"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "blacksmith at some point --> iron undermesh"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 20,
@@ -803,6 +3617,7 @@
     "title": "Jin Dinasty | 2 TC (with transitions)",
     "author": "Jockxtar",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/cVmyoYJZ7MFxVg1MGiu8",
     "feudal_click": {
      "time": 220,
      "vils": 11,
@@ -812,6 +3627,146 @@
      "stone": 2,
      "builder": 1
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 3,
+      "text": "1 mounted villager -> food / 2 mounted villager -&gt; mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": 5,
+      "vils": 3,
+      "text": "rally -> food (4)"
+     },
+     {
+      "age": 1,
+      "time": 105,
+      "vils": 6,
+      "text": "rally -> trees (1)"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 6,
+      "text": "Move both gold mounted villager to stone after they drop enough gold (repair mining camp)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "Change to villager"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 7,
+      "text": "rally -> food"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": null,
+      "text": "Force drop food for faster Feudal"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": 7,
+      "text": "1 food mounted villager -> flower pagoda"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 7,
+      "text": "2 food mounted villager -> trees"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 7,
+      "text": "1 trees mounted villager -> repair house"
+     },
+     {
+      "age": 1,
+      "time": 220,
+      "vils": 11,
+      "text": "rally -> gold (4) / Move 1 food mounted villager -&gt; trees"
+     },
+     {
+      "age": 2,
+      "time": 260,
+      "vils": 13,
+      "text": "flower pagoda mounted villager -> trees / flower pagoda skill on food (and, if possible, on trees too)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 13,
+      "text": "After getting 300 stone, both stone mounted villager -> trees"
+     },
+     {
+      "age": 2,
+      "time": 275,
+      "vils": 13,
+      "text": "Drop wood and build town center on deer with 6 mounted villager (keep 1 on wood)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Start making mounted villager instead of villager now that you have gold"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 15,
+      "text": "Main town center rally -> wood (4)"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 15,
+      "text": "flower pagoda skill on gold"
+     },
+     {
+      "age": 2,
+      "time": 325,
+      "vils": 15,
+      "text": "2nd town center rally -> deer (10) / Move 4 food villager -&gt; gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Depending on matchup:"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 15,
+      "text": "- Feudal defense: / Move 4 sheep villager -> wood / repair outpost on gold and/or barracks / Try to not get stuck in Feudal. Make farm with mounted villager if you run out of food"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 15,
+      "text": "- Fast Castle : / Move 4 sheep villager -> gold / Research specialized pick"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "8 mounted villager -> dragon pavilion"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Move 5 mounted villager from gold to sheep"
+     }
+    ],
     "feudal_end": {
      "time": 330,
      "vils": 15,
@@ -828,6 +3783,7 @@
     "title": "(2026) 1TC Fast 2x Pilgrim Into Aggro",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/lZ5EiqDVzQmIQDLkrfSr",
     "feudal_click": {
      "time": 140,
      "vils": 13,
@@ -836,12 +3792,63 @@
      "gold": 0,
      "stone": 0,
      "builder": 0
-    }
+    },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to food and build 1 house"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally 2 villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally food until 2:20 and age up"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Click up to feudal. I like to default to hos"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Remacro 3 to food and 10 to wood"
+     },
+     {
+      "age": 2,
+      "time": 200,
+      "vils": 13,
+      "text": "Queue safepassage -> 2 villager -&gt; sanctuary and then start making units. See guide for more."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "I like to go barracks & archery range into blacksmith and add stable if necessary. Take map resources like deer &amp; boar and tower up."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Eventually hit castle around 12-14 mins and make templar brother age 3 and archer spam. Put 5 On stone for fortress"
+     }
+    ]
    },
    "2tc": {
     "title": "Fast Feudal, 2TC",
     "author": "Ginngerninja07",
     "season": "Season 14",
+    "url": "https://aoe4guides.com/builds/Z1QyLD7I3hTKmmtBuIsc",
     "feudal_click": {
      "time": 140,
      "vils": 13,
@@ -851,6 +3858,56 @@
      "stone": 5,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "villager x6 straight on food"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "house then mining camp gold x2"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "gold to wood when at 200"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Feudal, wood food x4 to"
+     },
+     {
+      "age": 2,
+      "time": 200,
+      "vils": 23,
+      "text": "Probably not the most efficient from here, tweak later."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 23,
+      "text": "stone villager x10 repair town center"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 28,
+      "text": "Back on stone, old town center set on food"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 33,
+      "text": "New town center set on gold, old town center set on wood"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 33,
@@ -867,6 +3924,7 @@
     "title": "Aggro macedonians, deer opener",
     "author": "Piepet",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/rXPrmn41aWe0Dn9b8IMw",
     "feudal_click": {
      "time": 165,
      "vils": 14,
@@ -876,6 +3934,62 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "All villager on sheep and then send 1 sheep villager to repair varangian warcamp. / Set rally on gold for the next 3 villager (only 2 if don't go on deer)."
+     },
+     {
+      "age": 1,
+      "time": 30,
+      "vils": 7,
+      "text": "When see deer pack, send 5 sheep villager to repair mill and get survival techniques."
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "Set rally on sheep until Feudal."
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 14,
+      "text": "repair imperial hippodrome with 4 sheep villager, send the rest of sheep villager to wood then rally on wood until 8 wood villager."
+     },
+     {
+      "age": 2,
+      "time": 280,
+      "vils": 20,
+      "text": "When 8 wood villager, rally back on sheep. / Then macro to produce horseman + counter ennemy units."
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 21,
+      "text": "Get wheelbarrow and double broadaxe when possible. / repair varangian stronghold when possible with 1 deer villager."
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 23,
+      "text": "repair varangian arsenal with 1 gold villager to get passive silver."
+     },
+     {
+      "age": 2,
+      "time": 600,
+      "vils": 36,
+      "text": "Take out all the wood villager and split at 2:1 on food : gold to bank and go Castle (food villager to produce villager constantly don't count in the split)."
+     },
+     {
+      "age": 3,
+      "time": 685,
+      "vils": 40,
+      "text": "The plan is to get back on wood to get monastery and second varangian stronghold and spam riddari."
+     }
+    ],
     "feudal_end": {
      "time": 645,
      "vils": 38,
@@ -890,6 +4004,7 @@
     "title": "S13 Beasty Feudal Pressure / Castle Rush",
     "author": "siberian_wolf",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/ERCgHHDK6yRyxPPJcdBN",
     "feudal_click": {
      "time": 143,
      "vils": 17,
@@ -899,6 +4014,32 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 136,
+      "vils": 12,
+      "text": "5 villager > sheep / 1 villager &gt; varangian warcamp &gt; sheep / 2 rally &gt; mining camp &gt; gold / 5 rally &gt; sheep"
+     },
+     {
+      "age": 1,
+      "time": 143,
+      "vils": 17,
+      "text": "4 food villager > imperial hippodrome / 2 food villager &gt; lumber camp &gt; wood / 4 rally &gt; wood / 1 wood villager &gt; house &gt; wood"
+     },
+     {
+      "age": 2,
+      "time": 233,
+      "vils": 31,
+      "text": "4 villager imperial hippodrome -> gold / 1 horseman imperial hippodrome If Playing Safe, Queue 2-3 If Opponent Can Be Harrassed / specialized pick &gt; varangian stronghold &gt; market &gt; varangian arsenal / 4 rally &gt; food / 6 rally &gt; gold / 7 rally &gt; food"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 41,
+      "text": "10 villager gold -> golden horn tower, Protect Resources / Base"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 41,
@@ -915,6 +4056,7 @@
     "title": "2 Stable Sofa Archer Opening",
     "author": "Valdemar1902",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/bWdY2Fqnuv2m13F27zB6",
     "feudal_click": {
      "time": 240,
      "vils": 16,
@@ -924,6 +4066,74 @@
      "stone": 0,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "5 villager to trees and chop 150 wood then to food. 1 villager to pit mine and build 7 house"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally 1 villager to a 2nd trees and chop an additional 25 wood. Then rally food"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 12,
+      "text": "4 villager to build mansa quarry"
+     },
+     {
+      "age": 1,
+      "time": 170,
+      "vils": 14,
+      "text": "Gather 50 wood from trees then switch to lumber camp. rally until 10 on wood"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 16,
+      "text": "send 1 villager from LM to build 2nd pit mine house"
+     },
+     {
+      "age": 2,
+      "time": 264,
+      "vils": 19,
+      "text": "rally food until 19 / then wood until 10 / then gold"
+     },
+     {
+      "age": 2,
+      "time": 295,
+      "vils": 19,
+      "text": "Take 2 wood villager and build stable"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 20,
+      "text": "Take 2 wood villager and build 2nd stable"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "When 2nd stable being constructed take vills from wood and go to 19 food"
+     },
+     {
+      "age": 2,
+      "time": 385,
+      "vils": 25,
+      "text": "mill and cattle production"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 27,
+      "text": "blacksmith if enemy FC and need dive, 2 archery range if feudal v feudal"
+     }
+    ],
     "feudal_end": {
      "time": 420,
      "vils": 27,
@@ -938,6 +4148,7 @@
     "title": "Vortix's Feudal Aggro with Sofas into Cow Boom",
     "author": "Eldritch",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/NMRXBRDXxdlq5lRtI1Nl",
     "feudal_click": {
      "time": 240,
      "vils": 18,
@@ -947,6 +4158,68 @@
      "stone": 0,
      "builder": 6
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Send 5 villager to collect 1 full trees and then send back to sheep until age-up / Send 1 villager to build pit mine and then 6 house around it, then back to sheep until age-up / rally to sheep until age-up"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 13,
+      "text": "Build mansa quarry with 4 villager in front of your base / Keep 4 villager on sheep / Send 5 on trees"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 15,
+      "text": "Build lumber camp with the next villager from town center and rally to wood until 8"
+     },
+     {
+      "age": 1,
+      "time": 220,
+      "vils": 17,
+      "text": "rally 1 villager to gold and build house and mining camp and leave them to mine"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 18,
+      "text": "rally 1 villager to berries and build mill and leave them to gather / Then rally to wood until 10"
+     },
+     {
+      "age": 2,
+      "time": 255,
+      "vils": 18,
+      "text": "Send 3 villager from mansa quarry to sheep and 1 to wood to have 8 on food in total with the berries villager"
+     },
+     {
+      "age": 2,
+      "time": 260,
+      "vils": 20,
+      "text": "Build stable with 2 wood villager then back to wood / rally to gold once you have 10 on wood including the 2 building the stable / Once mill is built, produce 3 cattle and send them where you'll build your first cattle ranch"
+     },
+     {
+      "age": 2,
+      "time": 290,
+      "vils": 23,
+      "text": "Build cattle ranch with 1 wood villager / When stable is built, research warrior scout Veteran upgrade and then queue 1 warrior scout and start harassing the opponent"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 22,
+      "text": "If safe to do so, build a second pit mine and house / If unsafe, build archery range and make archer first to secure the location if possible / Research wheelbarrow and double broadaxe"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 24,
+      "text": "Build a second mill to produce cattle while wheelbarrow researches in the other one / Produce sofa as soon as possible to continue harassing the opponent, and keep producing them / Build archery range whenever possible to defend and start making archer / rally to gold until 8 and research specialized pick, then rally to wood"
+     }
+    ],
     "feudal_end": {
      "time": 360,
      "vils": 24,
@@ -963,6 +4236,7 @@
     "title": "Mongol Tower Rush (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/2nZhxl2fY9a5CcwQjS64",
     "feudal_click": {
      "time": 243,
      "vils": 17,
@@ -972,6 +4246,74 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Pop \"\"Maneuver Arrow\", / 5 villager on trees and place ger beside trees for drop-off / 1 villager to build ovoo on stone / town center unpacked at wood (rally starting sheep to town center"
+     },
+     {
+      "age": 1,
+      "time": 18,
+      "vils": 6,
+      "text": "rally villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": 58,
+      "vils": 6,
+      "text": "1 villager builds barracks / 3 trees villager go to wood / 2 trees villager go to sheep"
+     },
+     {
+      "age": 1,
+      "time": 97,
+      "vils": 11,
+      "text": "Queue spearman x2"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "Pull the 3 wood villager (enough for 2nd spearman x2 + outpost) & send them to gold with starting ger"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 13,
+      "text": "Queue spearman x2 & send 1 villager to build outpost on gold / wood (dependent on matchup)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "When gold is 3900/4000 pull 3 gold villager & 2 sheep villager and build deer stones / the silver tree"
+     },
+     {
+      "age": 1,
+      "time": 243,
+      "vils": 17,
+      "text": "Remacro and rally sheep until 11 (Your desired macro is 11f / 7w / 5g then rest to wood for standard Keshik Archer Production)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "Feudal : Build archery range + stable with age-up villager then to gold (can also be another order of buildings depending on matchup. Generally you want 3 production buildings into blacksmith)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Start full-producing keshik archer and raid/look for good fights. / If opponent is very defensive (i.e. defensive landmark or other...) then build 1-2 market if on deer stones"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Remember blacksmith for iron undermesh steeled arrow"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 21,
@@ -986,6 +4328,7 @@
     "title": "Mongol 2TC Cheese",
     "author": "Skimsh",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/ChMPx60zZhZ97YvLHSvN",
     "feudal_click": {
      "time": null,
      "vils": 14,
@@ -995,6 +4338,62 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "Usual start 5 villager on one trees then go to sheep, 1 villager build ovoo then go to sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 5,
+      "text": "rally to sheep until you have 9"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 9,
+      "text": "rally to gold until 4"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "This most likely your villager split before aging up"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 14,
+      "text": "2 villager build deer stones or the silver tree, keep gathering gold until you have 75, then all gold villager transfer to wood"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "2 Feudal villager go to sheep. / Research Improved superior mobility immediately / then all wood villager builds 2nd town center"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "Re-macro your villager split"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "When you have 150 wood power build (barracks or archery range or stable) then start making units with double production"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 24,
+      "text": "Start harassing with using your army alongside main town center or 2nd town center"
+     }
+    ],
     "feudal_end": {
      "time": 360,
      "vils": 24,
@@ -1011,6 +4410,7 @@
     "title": "Ootd feudal rush proxy barracks",
     "author": "psilocybee",
     "season": "Season 14",
+    "url": "https://aoe4guides.com/builds/h0PFP06M3krB1KFvsByE",
     "feudal_click": {
      "time": null,
      "vils": 11,
@@ -1020,6 +4420,74 @@
      "stone": 0,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "If deer close send 5 to deer use 1 vil to build mill and research surv tech immedietly mill survival techniques"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "Next 3 vils to gold 1 to build mining camp mining camp"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 10,
+      "text": "2 on wood"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "Send vil 11 across map to build proxy barracks and a house or lumbercamp next to barrack rally barracks lumber camp s"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "1 more to straggler trees"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 11,
+      "text": "Age up with 2 from gold if on deer. Or 1 from food and 1 from gold if on sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 10,
+      "text": "Build proxy barracs and house or lumberyard with forward vil make sure barracks is up before ahe uo complete"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 11,
+      "text": "2 aging up. Shift click to gold then rally to gold during age up until 3 on gold meinwerk palace Feudal"
+     },
+     {
+      "age": 2,
+      "time": 295,
+      "vils": 14,
+      "text": "By now barracks right before age up there should be enough gold for wheelbarrel and 1 maa wheelbarrow"
+     },
+     {
+      "age": 2,
+      "time": 370,
+      "vils": 17,
+      "text": "Rally to food and you should have enough for constant vil and maa production"
+     },
+     {
+      "age": 2,
+      "time": 370,
+      "vils": 21,
+      "text": "2 maa complete send to harass civ specific weakness. For example french, go for gold. Ottoman go stone or wood.... once 8 on food 5 on gold and 4 on wood rally to wood. Either go second barracks or siege engineering. Constantly make maa.. rally maa to assist first 2. Once second barracks is up make 3 rams. Get golden curass and appropriate upgrades. Micro wood vills to food as needed"
+     }
+    ],
     "feudal_end": {
      "time": 370,
      "vils": 21,
@@ -1034,6 +4502,7 @@
     "title": "OOTD fast castle relics",
     "author": "JampiX",
     "season": "Season 14",
+    "url": "https://aoe4guides.com/builds/fMmMTVlh2xW63REwPjhG",
     "feudal_click": {
      "time": null,
      "vils": 16,
@@ -1043,6 +4512,74 @@
      "stone": 0,
      "builder": 1
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "5 gilded villager -> sheep ; scout around base for sheep, then to his base"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 5,
+      "text": "scout finds deer : all 5 -> deer, repair mill -&gt; survival techniques, unless he dark age rushes"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 8,
+      "text": "Next 3 gilded villager -> gold, then rally sheep"
+     },
+     {
+      "age": 1,
+      "time": 170,
+      "vils": 12,
+      "text": "3 on sheep, then 1 -> gold (4); repair Feudal / meinwerk palace with 1 gilded villager or aachen chapel instead if it covers gold, sheep and wood"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 15,
+      "text": "2 gilded villager -> trees ; rally sheep"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 16,
+      "text": "1 food gilded villager repair outpost at gold, then -> gold (5); repair house as needed"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 17,
+      "text": "meinwerk palace gilded villager -> trees (3); rally sheep"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "repair Castle regnitz cathedral if enemy booms, burgrave palace if enemy makes units; keep 12 food gilded villager"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 22,
+      "text": "repair stable for 2-3 gilded knight ; prelate from regnitz cathedral -> relics / With burgrave palace : repair monastery instead and make units from the landmark"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 25,
+      "text": "rally wood for the rest of the game, pull off wood as needed; escort prelate with gilded knight, then raid"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 30,
+      "text": "repair archery range -> gilded archer + gilded crossbowman ; take sacred sites / Keep making prelate to heal, inspired warriors, repair farm when food runs out"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 20,
@@ -1057,6 +4594,7 @@
     "title": "2TC (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/61TWGO1PYlqrceMopatQ",
     "feudal_click": {
      "time": 188,
      "vils": 13,
@@ -1065,7 +4603,57 @@
      "gold": 0,
      "stone": 4,
      "builder": 1
-    }
+    },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "5 villager to sheep"
+     },
+     {
+      "age": 1,
+      "time": 23,
+      "vils": 6,
+      "text": "rally 2 villager to gold"
+     },
+     {
+      "age": 1,
+      "time": 69,
+      "vils": 8,
+      "text": "rally villager to sheep until Feudal"
+     },
+     {
+      "age": 1,
+      "time": 126,
+      "vils": 8,
+      "text": "Start aging up with 2 villager on aachen chapel"
+     },
+     {
+      "age": 1,
+      "time": 132,
+      "vils": 12,
+      "text": "Macro 4 villager to stone, 4 on food and rally wood until 2nd town center"
+     },
+     {
+      "age": 1,
+      "time": 188,
+      "vils": 13,
+      "text": "Take 1 villager from landmark to wood when chapel is 50% done."
+     },
+     {
+      "age": 2,
+      "time": 270,
+      "vils": 15,
+      "text": "Drop the 2nd town center immediately with 8+ vills."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "See guide for additional steps for 2tc defense and 2tc fc"
+     }
+    ]
    }
   },
   "ot": {
@@ -1073,6 +4661,7 @@
     "title": "Ottoman 1-3-1-1",
     "author": "Robinouse",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/BYb5QnTdgyQQPNFJldPf",
     "feudal_click": {
      "time": null,
      "vils": 18,
@@ -1082,6 +4671,218 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 1,
+      "text": "villager -> sheep, rally -&gt; food"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 2,
+      "text": "1 villager -> mining camp gold"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 3,
+      "text": "1 villager -> mining camp stone till 200 stone"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "3 villager -> lumber camp wood"
+     },
+     {
+      "age": 1,
+      "time": 120,
+      "vils": 12,
+      "text": "1 sheep villager -> repair military school next to TC, then back to sheep"
+     },
+     {
+      "age": 1,
+      "time": 230,
+      "vils": 17,
+      "text": "4 sheep villager -> repair twin minaret medrese"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 17,
+      "text": "leave 4 sheep villager, rally -> wood till 10"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 18,
+      "text": "1 stone villager -> gold at 100 stone"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 21,
+      "text": "5 food villager -> twin minaret medrese"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "rally -> food"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "build with food villager"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "repair military school"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "repair blacksmith"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "repair stable (if knight civ barracks)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "repair archery range"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 20,
+      "text": "mass sipahi archer"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 21,
+      "text": "1 food villager to gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "double broadaxe / horticulture both OK"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 23,
+      "text": "at 3 spearman change military school to 1 mehter then to sipahi"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 26,
+      "text": "vizier point -> anatolian hills / field work (anatolian hills easier to play, field work better but more micro)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 28,
+      "text": "steeled arrow, iron undermesh"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 30,
+      "text": "vizier point -> military campus / anatolian hills (if not taken before, if no food no map control)"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 31,
+      "text": "rally -> gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 37,
+      "text": "when close to age up, 4 wood villager -> stone then back at 100 stone"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 29,
+      "text": "8 food villager -> mehmed imperial armory"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 34,
+      "text": "wheelbarrow and specialized pick"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "mehmed imperial armory either makes springald / mangonel (mangonel against knight civs to kill archers, springald against mass spears)"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "balanced projectiles"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "upgrade unit u have most, can skip archer upgrade if not enough archers and skip to other unit"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "leave 10 wood villager, balance food gold (can 2:1)"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "best unit is sipahi against mass spearman play archer"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "if against mass spearman play archer"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "if against mass lancer, play spearman or janissary"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Idea is protect sipahi so they do damage"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Good switch if have good gold eco, switch to lancer, military school -> lancer"
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 34,
@@ -1096,6 +4897,7 @@
     "title": "Beasty Ottoman Fast Castle",
     "author": "TyrusLunarspear",
     "season": "Season 10",
+    "url": "https://aoe4guides.com/builds/4Z4DOnRJ0MYGaUbodb7C",
     "feudal_click": {
      "time": 185,
      "vils": 15,
@@ -1105,6 +4907,56 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Send 5 villager to stone, 1 to sheep / rally to sheep"
+     },
+     {
+      "age": 1,
+      "time": 35,
+      "vils": 7,
+      "text": "When the 5 stone villager are done, you will send them to gather from a trees once, and go to sheep / Next villager that comes out of TC will build military school then go to sheep"
+     },
+     {
+      "age": 1,
+      "time": 65,
+      "vils": 8,
+      "text": "1 villager builds a house / 2 villager go to gold and build a mining camp"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 14,
+      "text": "Age up with 4 food villager on twin minaret medrese"
+     },
+     {
+      "age": 1,
+      "time": 185,
+      "vils": 15,
+      "text": "Remacro and rally to wood until 12 (you will need to go on trees for a bit) / Build a house when you can"
+     },
+     {
+      "age": 2,
+      "time": 280,
+      "vils": 19,
+      "text": "5 villager go to twin minaret medrese and gather food, 3 stay on sheep / Build a barracks placed smartly near military school (you will need to add a blacksmith later) / Queue 1 mehter from military school"
+     },
+     {
+      "age": 2,
+      "time": 305,
+      "vils": 21,
+      "text": "Queue wheelbarrow at twin minaret medrese"
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 24,
+      "text": "Add a blacksmith"
+     }
+    ],
     "feudal_end": {
      "time": 340,
      "vils": 24,
@@ -1119,6 +4971,7 @@
     "title": "OTTO 2 TC",
     "author": "Bastos",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/noqFRskWt2M7pDK4hJKg",
     "feudal_click": {
      "time": 280,
      "vils": 20,
@@ -1128,6 +4981,248 @@
      "stone": 5,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager sheep / rally gold until 2"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "1 new villager repair house & mining camp on gold"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 8,
+      "text": "1 new villager gold / rally sheep until 11"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "1 new villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 80,
+      "vils": 10,
+      "text": "1 new villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 100,
+      "vils": 11,
+      "text": "1 new villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 120,
+      "vils": 12,
+      "text": "1 new villager sheep"
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "1 new villager sheep / rally wood"
+     },
+     {
+      "age": 1,
+      "time": 144,
+      "vils": 13,
+      "text": "Move the 2 gold villager repair twin minaret medrese then go sheep"
+     },
+     {
+      "age": 1,
+      "time": 151,
+      "vils": 13,
+      "text": "Move 4 sheep villager repair lumber camp on wood / Move 3 sheep villager repair mining camp on stone"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 14,
+      "text": "1 new villager wood"
+     },
+     {
+      "age": 1,
+      "time": 180,
+      "vils": 15,
+      "text": "1 new villager wood"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 16,
+      "text": "1 new villager repair house then go wood / rally stone"
+     },
+     {
+      "age": 1,
+      "time": 220,
+      "vils": 17,
+      "text": "1 new villager stone / rally wood"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 18,
+      "text": "1 new villager wood"
+     },
+     {
+      "age": 1,
+      "time": 260,
+      "vils": 19,
+      "text": "1 new villager wood / rally stone"
+     },
+     {
+      "age": 1,
+      "time": 280,
+      "vils": 20,
+      "text": "1 new villager stone / rally wood"
+     },
+     {
+      "age": 2,
+      "time": 286,
+      "vils": 20,
+      "text": "Move the 2 twin minaret medrese villager to sheep / Move the 9 wood villager repair town center on wood then go wood"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 21,
+      "text": "1 new villager wood / move 4 sheep villager to twin minaret medrese berries"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 22,
+      "text": "1 new villager wood"
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 23,
+      "text": "1 new villager wood / rally second town center on sheep"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 25,
+      "text": "1 new villager wood / 1 new villager repair military school then go sheep / rally first town center on sheep"
+     },
+     {
+      "age": 2,
+      "time": 380,
+      "vils": 27,
+      "text": "1 new villager sheep / 1 new villager repair military school then go sheep"
+     },
+     {
+      "age": 2,
+      "time": 400,
+      "vils": 29,
+      "text": "1 new villager sheep / 1 new villager repair blacksmith then go sheep / Use first vizier point for field work"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 31,
+      "text": "2 new villager sheep / move the 5 stone villager to gold / Assign sipahi on the 2 military school"
+     },
+     {
+      "age": 2,
+      "time": 440,
+      "vils": 33,
+      "text": "2 new villager sheep / repair 3 house 1 palisade wall with 1 wood villager / rally the 2 town center on gold"
+     },
+     {
+      "age": 2,
+      "time": 453,
+      "vils": 33,
+      "text": "Move the 12 wood villager to repair mill on deer"
+     },
+     {
+      "age": 2,
+      "time": 460,
+      "vils": 35,
+      "text": "2 new villager gold"
+     },
+     {
+      "age": 2,
+      "time": 480,
+      "vils": 37,
+      "text": "2 new villager gold / repair palisade wall with 1 food villager"
+     },
+     {
+      "age": 2,
+      "time": 500,
+      "vils": 39,
+      "text": "2 new villager gold / rally the 2 town center on sheep / move 6 sheep villager to gold"
+     },
+     {
+      "age": 2,
+      "time": 520,
+      "vils": 41,
+      "text": "2 new villager sheep"
+     },
+     {
+      "age": 2,
+      "time": 540,
+      "vils": 43,
+      "text": "2 new villager sheep / repair palisade wall with 4 food villager"
+     },
+     {
+      "age": 2,
+      "time": 560,
+      "vils": 46,
+      "text": "2 new villager sheep"
+     },
+     {
+      "age": 2,
+      "time": 568,
+      "vils": 46,
+      "text": "Move 5 sheep villager & 10 deer villager repair mehmed imperial armory then go food"
+     },
+     {
+      "age": 2,
+      "time": 580,
+      "vils": 48,
+      "text": "2 new villager wood / double broadaxe"
+     },
+     {
+      "age": 2,
+      "time": 600,
+      "vils": 50,
+      "text": "2 new villager wood / move 1 gold villager to stone"
+     },
+     {
+      "age": 2,
+      "time": 620,
+      "vils": 52,
+      "text": "2 new villager wood"
+     },
+     {
+      "age": 3,
+      "time": 630,
+      "vils": 52,
+      "text": "move 7 mehmed imperial armory villager to food / move 8 mehmed imperial armory villager to wood"
+     },
+     {
+      "age": 3,
+      "time": 640,
+      "vils": 54,
+      "text": "2 new villager wood refresh lumber camp / wheelbarrow / horticulture / take relics / use second for vizier point for military campus"
+     },
+     {
+      "age": 3,
+      "time": 660,
+      "vils": 56,
+      "text": "2 new villager wood / 2 military school / then move 15 wood villager to food reach age 4 / repair mosque & stable to upgrade sipahi fifth military school / Age up with istanbul observatory about 13:30 / during ageing go for textiles specialized pick forestry lumber preservation fertilization steeled arrow iron undermesh tithe barns balanced projectiles wedge rivets / Assign great bombard on the mehmed imperial armory / start farm transition on 15:00 / use third for vizier point for military campus / Take stone to repair keep on big gold or sacred sites around 18:00 / use fourth for vizier point for pax ottomana if the game is stabilised"
+     }
+    ],
     "feudal_end": {
      "time": 620,
      "vils": 52,
@@ -1144,6 +5239,7 @@
     "title": "Rus Feudal Aggression (S10)",
     "author": "Valdemar1902",
     "season": "Season 10",
+    "url": "https://aoe4guides.com/builds/oThd30ZpTFKaKIXsbqI8",
     "feudal_click": {
      "time": 200,
      "vils": 15,
@@ -1153,6 +5249,104 @@
      "stone": 0,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Send 5 villager to gather 50 wood from a trees then go to sheep. / 1 villager build hunting cabin on first woodline then house then goes to sheep."
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "New villager to build 2nd hunting cabin."
+     },
+     {
+      "age": 1,
+      "time": 30,
+      "vils": 7,
+      "text": "house"
+     },
+     {
+      "age": 1,
+      "time": 50,
+      "vils": 8,
+      "text": "Queue 1 scout out of each hunting cabin (you will have 3 scouts total)"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 14,
+      "text": "Build the golden gate with 4 villager from sheep"
+     },
+     {
+      "age": 1,
+      "time": 170,
+      "vils": 14,
+      "text": "Put 5 villager on trees and rest on sheep for bounty gold"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 15,
+      "text": "house"
+     },
+     {
+      "age": 2,
+      "time": 260,
+      "vils": 19,
+      "text": "Sell 100 food and get professional scouts. Queue up 2 more scout from hunting cabin"
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 20,
+      "text": "Remacro onto lumber camp"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 21,
+      "text": "wooden fortress"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 22,
+      "text": "stable for constant knight production & house"
+     },
+     {
+      "age": 2,
+      "time": 375,
+      "vils": 22,
+      "text": "Use tickets for more gold to get: wheelbarrow double broadaxe survival techniques"
+     },
+     {
+      "age": 2,
+      "time": 400,
+      "vils": 23,
+      "text": "2x archery range for constant archer production"
+     },
+     {
+      "age": 2,
+      "time": 510,
+      "vils": 29,
+      "text": "horticulture & 2nd stable"
+     },
+     {
+      "age": 2,
+      "time": 540,
+      "vils": 31,
+      "text": "blacksmith for steeled arrow iron undermesh"
+     },
+     {
+      "age": 2,
+      "time": 600,
+      "vils": 36,
+      "text": "DECISION: Around 11 mins in you should have 10 knight and 25+ archer. This you can pressure with and keep producing if you can win with a feudal push. If not, then timing is going castle now. So switch wood vills to gold and get your upgrades and relics in castle age."
+     }
+    ],
     "feudal_end": {
      "time": 600,
      "vils": 36,
@@ -1167,6 +5361,7 @@
     "title": "1TC FC Kremlin",
     "author": "Ehounds",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/gDccAtaDw2l9hOfTD7Xd",
     "feudal_click": {
      "time": null,
      "vils": 12,
@@ -1176,6 +5371,152 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to sheep, rally food"
+     },
+     {
+      "age": 1,
+      "time": 30,
+      "vils": 6,
+      "text": "2 villager each build a hunting cabin, 1 villager builds a house"
+     },
+     {
+      "age": 1,
+      "time": 45,
+      "vils": 7,
+      "text": "Build second scout from hunting cabin if needed. Scout for Deer Packs for kremlin placement."
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 12,
+      "text": "Age up with 5 villager on deer."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 12,
+      "text": "Take all but 4 villager and put them on trees, then rally trees until 8."
+     },
+     {
+      "age": 2,
+      "time": 245,
+      "vils": 17,
+      "text": "Once 8 villager trees, rally food (sheep at TC). / The 5 villager that aged up will immediately build stable, then to deer. Try to push the deer towards kremlin with your scout."
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 20,
+      "text": "Once 8 villager trees have finished gathering from the 3 trees, send all but one to gold. The other will build lumber camp within influence of the Kremlin."
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 22,
+      "text": "Make knight (anywhere from 1-4 depending on matchup), and get survival techniques whenever you can."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "Use your knight to harass the opponent while you age up to Castle."
+     },
+     {
+      "age": 2,
+      "time": 465,
+      "vils": 28,
+      "text": "Build abbey of the trinity with 8-12 villager food, depending on how fast you need to get relics. Send to wood after."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 29,
+      "text": "Send 5 food villager to wood, rally wood for rest of the game."
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Get double broadaxe and wheelbarrow. Set rally for abbey of the trinity to get relics."
+     },
+     {
+      "age": 3,
+      "time": 530,
+      "vils": 31,
+      "text": "Immediately queue warrior monk to get relics. Make more knight."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 31,
+      "text": "Make blacksmith. Build 3x archery range"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 32,
+      "text": "Send 8 wood villager to a food source, like deer. Build a wooden fortress."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 33,
+      "text": "If opponent is heavy on spearman, make archer. If they are heavy on knight or man at arms, make crossbowman. Make horse archer if you need mobility and are ready to micro"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 35,
+      "text": "Keep producing warrior monk ! You want at least 5 at all times to buff your units and capture sacred sites."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 35,
+      "text": "Use your knight to keep harassing, while massing archer / horse archer / crossbowman and getting all Economic upgrades and blacksmith upgrades."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 42,
+      "text": "Once you're floating around 300 wood, take some of those vills and put them on a food source."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 42,
+      "text": "Aim to have 10-15 on wood at all times, moving any extra to food."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 42,
+      "text": "Get improved blessing and blessing duration from abbey of the trinity."
+     },
+     {
+      "age": 3,
+      "time": 900,
+      "vils": 47,
+      "text": "Once you've gotten all your relics and capped the sacred sites, take all your gold villager and put them on either food or wood."
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 44,
+      "text": "Build a lot of extra house for Kremlin Militia to come out"
+     },
+     {
+      "age": 3,
+      "time": 950,
+      "vils": 44,
+      "text": "Use Levy all militia from kremlin, and go for timing attack on enemy."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 29,
@@ -1190,6 +5531,7 @@
     "title": "Standard Rus 2TC",
     "author": "Munchy",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/1tfWsW7TmU88pmBMndSo",
     "feudal_click": {
      "time": 210,
      "vils": 16,
@@ -1199,6 +5541,104 @@
      "stone": 10,
      "builder": 2
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "rally sheep / 2 hunting cabin, house / Make 2/3 scout from hunting cabin"
+     },
+     {
+      "age": 1,
+      "time": 155,
+      "vils": 13,
+      "text": "2 villager build kremlin on deer"
+     },
+     {
+      "age": 1,
+      "time": 165,
+      "vils": 14,
+      "text": "Leave 4 on food rest go trees and rally stone (build mining camp when 50 wood)"
+     },
+     {
+      "age": 1,
+      "time": 210,
+      "vils": 16,
+      "text": "Once 1 trees is chopped send ALL wood on stone"
+     },
+     {
+      "age": 2,
+      "time": 285,
+      "vils": 20,
+      "text": "At 300 stone send villager to wood and rally wood / Age-up villager go wood"
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 23,
+      "text": "At 400 wood : / Pull 9 wood villager to build town center near kremlin"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 24,
+      "text": "Leave 4 villager on wood rest go deer on kremlin / Main town center rally sheep"
+     },
+     {
+      "age": 2,
+      "time": 385,
+      "vils": 25,
+      "text": "2nd town center Finishes, rally to deer / Start survival techniques"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "barracks or archery range if getting harassed / fortified palisade wall fortified palisade wall fortified palisade wall your base"
+     },
+     {
+      "age": 2,
+      "time": 445,
+      "vils": 30,
+      "text": "rally BOTH town center on gold till 9 then back to food / Get wheelbarrow then horticulture then double broadaxe (one after another)"
+     },
+     {
+      "age": 2,
+      "time": 565,
+      "vils": 39,
+      "text": "high trade house / OR / abbey of the trinity if going horse archer warrior monk man at arms comp"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "rally both town center wood"
+     },
+     {
+      "age": 3,
+      "time": 620,
+      "vils": 45,
+      "text": "Age-up villager go back to deer"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Start pulling villager off gold once you get passive income from high trade house or relics / Keep an even split between food and wood"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Remember to wooden fortress your deer berries boar gold"
+     },
+     {
+      "age": 3,
+      "time": 960,
+      "vils": 66,
+      "text": "Pull wood villager and make farm, mass units win win rus rus / Good Luck!"
+     }
+    ],
     "feudal_end": {
      "time": 565,
      "vils": 39,
@@ -1215,6 +5655,7 @@
     "title": "The Only SCOTS Build You'll Need To Get Conqueror - Swaggy Professor",
     "author": "Niki45nk",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/rGWRAbE6ptSPUMsueN8M",
     "feudal_click": {
      "time": 210,
      "vils": 17,
@@ -1224,6 +5665,44 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to sheep / Send highland cattle to berries / Scout around base for sheep first / When 100 food, send 3 to trees"
+     },
+     {
+      "age": 1,
+      "time": 10,
+      "vils": 6,
+      "text": "1st new villager builds tower house on gold / Rally next 2 villager to tower house then to gold / When you have 50 wood, send 3 wood back to sheep"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "Rally new villager to sheep / Make 5 highland cattle at tower house and send to berries / Remember to Scout Opponent's base to see if they are planning to attack you"
+     },
+     {
+      "age": 1,
+      "time": 210,
+      "vils": 17,
+      "text": "5 food villager build stone of destiny at corner of town center / Send all remaining food villager to trees / Rally new villager to wood (also build lumber camp) / When you have 150 wood, one wood villager builds barracks near stone of destiny"
+     },
+     {
+      "age": 2,
+      "time": 295,
+      "vils": 25,
+      "text": "4 stone of destiny villager go back to sheep / 1 stone of destiny villager builds archery range near landmark / Make 1 kirkman from stone of destiny / When 11 wood villager, Rally new villager to sheep / Start making pikeman if against knight, or cateran if you want to raid / Start making highland archer / kirkman builds fishpond on side of town center nearest to wood"
+     },
+     {
+      "age": 2,
+      "time": 360,
+      "vils": 30,
+      "text": "Send 2 gold and 1 sheep villager to build tower house on deer / Keep producing units for defence / Make 2nd kirkman and build fishpond near the second tower house / 1 sheep villager builds mustering hall near stone of destiny / Build more barracks and archery range when possible"
+     }
+    ],
     "feudal_end": {
      "time": 360,
      "vils": 30,
@@ -1240,6 +5719,7 @@
     "title": "3 Yatai Opener -> Feudal Aggression [VortiX]",
     "author": "skiv",
     "season": "Season 14",
+    "url": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
     "feudal_click": {
      "time": 231,
      "vils": 17,
@@ -1249,6 +5729,92 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "2 villager to trees / 4 villager to gold (1 villager repair matsuri on gold) / town center rally to sheep"
+     },
+     {
+      "age": 1,
+      "time": 38,
+      "vils": 7,
+      "text": "@130 gold buy wood at matsuri to make 1st yatai -> boar"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "10th villager repair farmhouse at berries"
+     },
+     {
+      "age": 1,
+      "time": 95,
+      "vils": 10,
+      "text": "@130 gold buy wood at matsuri to make 2nd yatai -> deer"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 15,
+      "text": "repair koka township (or ryokan if preferred) with 4 villager sheep -> sheep / @125 wood make 3rd yatai -&gt; in base between sheep + berries"
+     },
+     {
+      "age": 1,
+      "time": 210,
+      "vils": 16,
+      "text": "Move 5 villager sheep to woodline. 1 villager builds lumber camp"
+     },
+     {
+      "age": 1,
+      "time": 231,
+      "vils": 17,
+      "text": "town center rally wood after 2 villager on sheep (up to 16 villager wood) / towara then repair 2nd farmhouse at berries"
+     },
+     {
+      "age": 2,
+      "time": 296,
+      "vils": 20,
+      "text": "Feudal. repair oda daimyo 1 immediately with 1 villager sheep and get double broadaxe / Scout using ability shinobi scout koka township"
+     },
+     {
+      "age": 2,
+      "time": 315,
+      "vils": 22,
+      "text": "repair barracks vs cavalry, otherwise repair archery range (using 1 villager wood)"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 22,
+      "text": "Make daimyo and use to raid. repair 2 archery range (giving total of 1 barracks and 2 archery range, or just 2 archery range)"
+     },
+     {
+      "age": 2,
+      "time": 370,
+      "vils": 24,
+      "text": "town center rally sheep after 16 villager wood (the 3 builders are sent back to wood) / Start spamming yumi ashigaru (and spearman if needed)"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 26,
+      "text": "repair forge with 1 villager gold / Get higoyumi then steeled arrow. Use matsuri to buy resources if needed"
+     },
+     {
+      "age": 2,
+      "time": 495,
+      "vils": 30,
+      "text": "repair 3rd archery range (and eventually 2nd barracks if needed)"
+     },
+     {
+      "age": 2,
+      "time": 510,
+      "vils": 31,
+      "text": "repair takeda daimyo 1 @125 stone. Get iron undermesh"
+     }
+    ],
     "feudal_end": {
      "time": 510,
      "vils": 31,
@@ -1263,6 +5829,7 @@
     "title": "Beasty's NEW Sengoku Build Order - Belkins",
     "author": "Belkins",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/qUIfn366ABFOj4E3pGTI",
     "feudal_click": {
      "time": 240,
      "vils": 18,
@@ -1272,6 +5839,104 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Build matsuri on gold (and wood if possible). rally food"
+     },
+     {
+      "age": 1,
+      "time": 30,
+      "vils": 7,
+      "text": "Buy wood to build yatai. Put it on the boar or between deer + berries if closer."
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "Build farmhouse on berries"
+     },
+     {
+      "age": 1,
+      "time": 85,
+      "vils": 10,
+      "text": "Buy wood to build 2nd yatai. Put it on the deer. If age 1 rushed spent wood to build outpost on gold instead. / If opponent tries to buid outpost near your gold. Build a second outpost on other side. Then go triple yatai into FC."
+     },
+     {
+      "age": 1,
+      "time": 140,
+      "vils": 13,
+      "text": "Buy wood to build 3rd yatai. Put it between sheep + berries near your town center. / Then when you have 75-80 wood move vils from wood to gold"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 16,
+      "text": "Age up with 3 gold + 1 new villager. koka township if you will use it. Other wise ryokan (It will also save wood for FC all in)."
+     },
+     {
+      "age": 1,
+      "time": 205,
+      "vils": 16,
+      "text": "Remacro 8 food vils except one, to wood. Build lumber camp. rally to wood."
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 18,
+      "text": "Build farmhouse with food villager. Research towara."
+     },
+     {
+      "age": 2,
+      "time": 300,
+      "vils": 19,
+      "text": "Age up vils and rally to food. Build stable stable or stable archery range with 2 wood villager. / Research double broadaxe takezaiku and build 4th yatai."
+     },
+     {
+      "age": 2,
+      "time": 340,
+      "vils": 23,
+      "text": "Start queing units. yari / yumi ashigaru"
+     },
+     {
+      "age": 2,
+      "time": 385,
+      "vils": 24,
+      "text": "Build takeda daimyo 1 / oda daimyo 1 depending on if you went stable stable or stable archery range. And queue daimyo."
+     },
+     {
+      "age": 2,
+      "time": 405,
+      "vils": 25,
+      "text": "rally to food and when you have too much food, rally onto the gold for Castle or onto the wood and build more stable / archery range"
+     },
+     {
+      "age": 2,
+      "time": 435,
+      "vils": 27,
+      "text": "Build a forge on the stone. Research steeled arrow / iron undermesh and tatara"
+     },
+     {
+      "age": 2,
+      "time": 750,
+      "vils": 42,
+      "text": "Remacro wood villager to gold."
+     },
+     {
+      "age": 2,
+      "time": 810,
+      "vils": 43,
+      "text": "Build sake brewery with 14 food villager."
+     },
+     {
+      "age": 3,
+      "time": 850,
+      "vils": 46,
+      "text": "Get all unit upgrades."
+     }
+    ],
     "feudal_end": {
      "time": 810,
      "vils": 43,
@@ -1286,6 +5951,7 @@
     "title": "3Yatai + 2TC + 2Mill ups",
     "author": "Skimsh",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/rCxrUYiErl6Jqt5dbRmP",
     "feudal_click": {
      "time": null,
      "vils": 19,
@@ -1295,6 +5961,38 @@
      "stone": 5,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": null,
+      "vils": 6,
+      "text": "1 villager build matsuri on gold then to gold, 2 villager go to 1 trees near the gold side, 3 villager start mining on gold. (Buy the wood to avail Yatai until you have 3)."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 7,
+      "text": "1st villager that come out will build farmhouse on berries, then gather either sheep or berries. / Rally to food until you age up. / When 1 trees is finished transfer the 1 wood villager on gold (keep the other one gathering for house)"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "When you have 3 yatai gather an extra 150 gold for towara then transfer all gold villager to stone then start aging up when you have the resources prepared."
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 19,
+      "text": "Research towara then 4 food villager build ryokan or koka township (Your choice), then transfer the rest of food villager to wood then rally to stone"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "Research takezaiku, Then keep gathering resources for 2nd town center."
+     }
+    ],
     "feudal_end": {
      "time": null,
      "vils": 22,
@@ -1311,6 +6009,7 @@
     "title": "Feudal Aggro with Raider and Healer Elephants",
     "author": "Eldritch",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/M34oie9cbJkdYxZgdhGa",
     "feudal_click": {
      "time": 200,
      "vils": 16,
@@ -1320,6 +6019,68 @@
      "stone": 0,
      "builder": 5
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "Queue villager an send all villager and the worker elephant on berries / Send the first new villager on berries"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "rally the second new villager to gold and build house first / Create worker elephant and send to gold / rally until 3 on gold"
+     },
+     {
+      "age": 1,
+      "time": 80,
+      "vils": 10,
+      "text": "rally 1 more villager to berries then rally to sheep until age-up"
+     },
+     {
+      "age": 1,
+      "time": 135,
+      "vils": 12,
+      "text": "Age-up with dome of the faith with 4 berries villager / Move sheep villager and 1 gold villager to trees and rally there until 4"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 14,
+      "text": "rally to sheep"
+     },
+     {
+      "age": 1,
+      "time": 200,
+      "vils": 16,
+      "text": "Build house with 1 gold villager"
+     },
+     {
+      "age": 2,
+      "time": 235,
+      "vils": 17,
+      "text": "Build stable with the 4 age-up villager then go back to berries"
+     },
+     {
+      "age": 2,
+      "time": 260,
+      "vils": 19,
+      "text": "Produce 2 elephant raider age2 and rally to enemy base to deny resources"
+     },
+     {
+      "age": 2,
+      "time": 315,
+      "vils": 20,
+      "text": "Produce 1 healer elephant and send to assist your 2 elephant raider age2 / Build house with a wood villager / Once at 16 villager on food rally to wood and produce a worker elephant if necessary / Once you have 2 elephant raider age2 and 1 healer elephant produce 2 more elephant raider age2 an 1 more healer elephant"
+     },
+     {
+      "age": 2,
+      "time": 430,
+      "vils": 27,
+      "text": "Build archery range if opponent goes spearman and produce archer"
+     }
+    ],
     "feudal_end": {
      "time": 430,
      "vils": 27,
@@ -1334,6 +6095,7 @@
     "title": "Tughlaq Fast Castle (DLC RELEASE VERSION)",
     "author": "Valdemar1902",
     "season": "Season 11",
+    "url": "https://aoe4guides.com/builds/YYF1gieJgsiHbJrawrbH",
     "feudal_click": {
      "time": 220,
      "vils": 15,
@@ -1343,6 +6105,86 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager to sheep and 3 worker elephant to collect sheep around the base and map."
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 7,
+      "text": "2 villager to sheep & Build a house"
+     },
+     {
+      "age": 1,
+      "time": 60,
+      "vils": 9,
+      "text": "rally gold until 4 villager and send 1 of your 3 worker elephant there for drop off"
+     },
+     {
+      "age": 1,
+      "time": 145,
+      "vils": 12,
+      "text": "Feudal with 2 villager food on dome of the faith"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 13,
+      "text": "During age up, gather 1 full trees (150w) and collect 50 stone for arrow slits."
+     },
+     {
+      "age": 1,
+      "time": 220,
+      "vils": 15,
+      "text": "Construct a house & a outpost on gold and get arrow slits"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Feudal is simple. Just rally food until age 3 ;)"
+     },
+     {
+      "age": 2,
+      "time": 375,
+      "vils": 24,
+      "text": "Build compound of the defender with 8 food villager"
+     },
+     {
+      "age": 2,
+      "time": 380,
+      "vils": 17,
+      "text": "Macro heavily on wood now"
+     },
+     {
+      "age": 2,
+      "time": 420,
+      "vils": 18,
+      "text": "house & queue Imams out of dome of the faith to pickup relics if no pressure"
+     },
+     {
+      "age": 2,
+      "time": 435,
+      "vils": 19,
+      "text": "stable with 2 wood villager"
+     },
+     {
+      "age": 3,
+      "time": 440,
+      "vils": 26,
+      "text": "New macro and now build 2nd stable"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Now you spam lancer & archer in age 3 and take relics. Classic castle age meta play. When the game reaches 15-18 minute mark, you send villagers to stone for the Governor bhakkar to start farm transitioning around that fort. Should you get a lot of relics then go sehwan for gold income. You can also play war elephant + archer in castle, if your opponent decided to make feudal units. Simply start with archers instead. Don't forget about upgrades and spam Imams for big heals on your units!"
+     }
+    ],
     "feudal_end": {
      "time": 435,
      "vils": 19,
@@ -1357,6 +6199,7 @@
     "title": "Tughlaq fort boom into raider elephants",
     "author": "JampiX",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/B3WvtWxctd2skek8SWce",
     "feudal_click": {
      "time": null,
      "vils": 13,
@@ -1366,6 +6209,74 @@
      "stone": 7,
      "builder": 3
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 6,
+      "text": "6 villager -> berries ; make 2 worker elephant, 1 scouts around gold for sheep, other -&gt; large scouting route"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 10,
+      "text": "Next villager -> berries (7); next 3 rally gold, 1st repair house in TC range"
+     },
+     {
+      "age": 1,
+      "time": 130,
+      "vils": 13,
+      "text": "Next 3 rally sheep ; age up Feudal dome of the faith with 3 villager"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": 13,
+      "text": "4 berries + 3 sheep -> stone (7) with the worker elephant ; rally wood"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 16,
+      "text": "1 dome of the faith villager repair house, then all 3 repair tughluqabad fort on gold"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 19,
+      "text": "At 300 stone all 7 -> berries (10); 4 -&gt; gold ; repair house square around the fort"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": 22,
+      "text": "repair stable -> raid with elephant raider age2 ; repair archery range vs spearman ; elephant economics 1"
+     },
+     {
+      "age": 2,
+      "time": 660,
+      "vils": 28,
+      "text": "repair blacksmith ; make healer elephant or and imam for relics / All wood -> gold + food ; 11 food villager age up Castle house of learning"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 30,
+      "text": "mahouts + elephant caretakers ; grab relics with imam and raid with elephant raider age2"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": 32,
+      "text": "Mass crossbowman + 1-2 war elephant, wall the base; age up Imperial palace of the sultan"
+     },
+     {
+      "age": 4,
+      "time": null,
+      "vils": 34,
+      "text": "upgrade to elite everything + eco and blacksmith upgrades; repair madrasa -> incendiary arrows"
+     }
+    ],
     "feudal_end": {
      "time": 660,
      "vils": 28,
@@ -1382,6 +6293,7 @@
     "title": "Zhu XI Feudal Agro - Beastyqt",
     "author": "Krayt",
     "season": "Season 13",
+    "url": "https://aoe4guides.com/builds/LSpJrJEzPtPYyCSt2O7q",
     "feudal_click": {
      "time": 150,
      "vils": 11,
@@ -1391,6 +6303,50 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "4 villager repair mill | imperial official supervise mill | send sheep / 1 villager repair village then goes to sheep"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 5,
+      "text": "+1 villager to gold | repair mining camp"
+     },
+     {
+      "age": 1,
+      "time": 110,
+      "vils": 10,
+      "text": "+2 villager to sheep / +2 villager to gold / rally sheep"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 11,
+      "text": "1 gold villager repair jiangnan tower"
+     },
+     {
+      "age": 1,
+      "time": null,
+      "vils": null,
+      "text": "Keep 4 villager on food and send others to trees / repair lumber camp & rally wood until 10"
+     },
+     {
+      "age": 2,
+      "time": 250,
+      "vils": 20,
+      "text": "Add 1 imperial official tp supervise lumber camp / rally food / repair 2 archery range and 1 barracks or stable (depending of the ennemy civ) around jiangnan tower"
+     },
+     {
+      "age": 2,
+      "time": null,
+      "vils": null,
+      "text": "Keep producing zhuge nu and others - balance villager / Pick up gold from mill and lumber camp"
+     }
+    ],
     "feudal_end": {
      "time": 250,
      "vils": 20,
@@ -1405,6 +6361,7 @@
     "title": "Superfast Castle (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/axY2p0OCUpKZgZelOlux",
     "feudal_click": {
      "time": 160,
      "vils": 12,
@@ -1414,6 +6371,68 @@
      "stone": 0,
      "builder": 0
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "5 starting villager build a mill on berries"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 6,
+      "text": "village between mill and tc"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 7,
+      "text": "rally food until 8 villager"
+     },
+     {
+      "age": 1,
+      "time": 80,
+      "vils": 9,
+      "text": "rally gold until 4 villager"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 12,
+      "text": "Age up with meditation gardens on a resource cluster with 1 villager from food"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 12,
+      "text": "Rally food until Castle"
+     },
+     {
+      "age": 2,
+      "time": 315,
+      "vils": 21,
+      "text": "Age up to castle with shaolin monastery with 4 gold villager"
+     },
+     {
+      "age": 2,
+      "time": 320,
+      "vils": 21,
+      "text": "Macro 5 food villager to trees"
+     },
+     {
+      "age": 3,
+      "time": 375,
+      "vils": 23,
+      "text": "Produce 1-3 shaolin monk & Make a stable for lancer and map control or barracks if under feudal pressure"
+     },
+     {
+      "age": 3,
+      "time": null,
+      "vils": null,
+      "text": "Mass units, take all relics and sacred sites and play aggressively"
+     }
+    ],
     "feudal_end": {
      "time": 320,
      "vils": 21,
@@ -1428,6 +6447,7 @@
     "title": "Song 2TC (2026)",
     "author": "Valdemar1902",
     "season": "Season 12",
+    "url": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
     "feudal_click": {
      "time": 240,
      "vils": 17,
@@ -1437,6 +6457,80 @@
      "stone": 4,
      "builder": 4
     },
+    "steps": [
+     {
+      "age": 1,
+      "time": 0,
+      "vils": 5,
+      "text": "5 starting villager build a mill on berries"
+     },
+     {
+      "age": 1,
+      "time": 20,
+      "vils": 6,
+      "text": "village between mill and tc"
+     },
+     {
+      "age": 1,
+      "time": 40,
+      "vils": 7,
+      "text": "rally food until 8 villager"
+     },
+     {
+      "age": 1,
+      "time": 80,
+      "vils": 9,
+      "text": "rally gold until 4 villager"
+     },
+     {
+      "age": 1,
+      "time": 150,
+      "vils": 12,
+      "text": "Age up with meditation gardens on a resource cluster with 1 villager from food"
+     },
+     {
+      "age": 1,
+      "time": 160,
+      "vils": 13,
+      "text": "Rally wood"
+     },
+     {
+      "age": 1,
+      "time": 205,
+      "vils": 15,
+      "text": "Pull all 4 gold to mining camp stone"
+     },
+     {
+      "age": 1,
+      "time": 240,
+      "vils": 17,
+      "text": "Build jiangnan tower with 3 food villager"
+     },
+     {
+      "age": 1,
+      "time": 245,
+      "vils": null,
+      "text": "Switch imperial official to supervise stone"
+     },
+     {
+      "age": 2,
+      "time": 265,
+      "vils": 15,
+      "text": "Done with meditation gardens (vill go to wood)"
+     },
+     {
+      "age": 2,
+      "time": 315,
+      "vils": 20,
+      "text": "Done with jiangnan tower (vills go to food)"
+     },
+     {
+      "age": 2,
+      "time": 330,
+      "vils": 21,
+      "text": "2nd town center"
+     }
+    ],
     "feudal_end": {
      "time": 330,
      "vils": 21,

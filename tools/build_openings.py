@@ -2,17 +2,21 @@
 recent, well-rated community build order from aoe4guides.com, reduced to the villager split
 to aim for when clicking Feudal and at the end of Feudal.
 
-  python -I tools/build_openings.py
+  python -I tools/build_openings.py              (--use-cache: reuse the last download, however old)
 
 aoe4guides asks API users to cache responses: this runs offline, rerun after a patch/season.
 """
 import json
 import re
+import sys
 import tempfile
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import buildorder  # noqa: E402
 
 API = "https://aoe4-guides-api-7h2vti5ckq-ey.a.run.app/builds?civ={civ}&orderBy={order}&overlay=true"
 OUT = Path(__file__).resolve().parent.parent / "knowledge" / "openings.json"
@@ -31,7 +35,7 @@ _cache = {}
 
 def fetch(civ: str, order: str) -> list[dict]:
     global _cache
-    if not _cache and CACHE.exists() and time.time() - CACHE.stat().st_mtime < 86400:
+    if not _cache and CACHE.exists() and (time.time() - CACHE.stat().st_mtime < 86400 or "--use-cache" in sys.argv):
         _cache = json.loads(CACHE.read_text(encoding="utf-8"))
     url = API.format(civ=civ, order=order)
     if url in _cache:
@@ -91,7 +95,8 @@ def summarize(b: dict) -> dict | None:
     if not dark or split(dark[-1])["vils"] < 10:  # the Feudal click is never this early
         return None
     out = {"title": b.get("name", "").strip(), "author": b.get("author", ""), "season": b.get("season", ""),
-           "feudal_click": split(dark[-1])}
+           "url": b.get("source", ""), "feudal_click": split(dark[-1]),
+           "steps": buildorder.steps_of(steps)}  # walked step by step during the game
     # Last full Feudal split; one with fewer villagers than at the click is a partial step.
     ends = [split(s) for s in feudal if split(s)["vils"] >= out["feudal_click"]["vils"] + 3]
     if ends:

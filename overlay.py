@@ -1,6 +1,7 @@
 """Transparent, click-through, always-on-top overlay (Windows).
 
-Messages on the queue: ("alert", text), ("tip", text), ("plan", text). Anything else is ignored.
+Messages on the queue: ("alert", text), ("tip", text), ("plan", text), ("build", text).
+Anything else is ignored.
 """
 import ctypes
 import queue
@@ -8,11 +9,14 @@ import sys
 import tkinter as tk
 
 TRANS = "#010101"  # this color becomes fully transparent
-RED, WHITE, YELLOW = "#ff3b30", "#ffffff", "#ffd60a"
+RED, WHITE, YELLOW, CYAN = "#ff3b30", "#ffffff", "#ffd60a", "#64d2ff"
 
 
 class Overlay:
-    W, H = 1000, 270  # room for the opening explanation plus villager splits (~6 lines)
+    # Tip area: the opening explanation plus villager splits (~6 lines); below it, the
+    # current build order step, which stays up until the next one.
+    W, H = 1000, 380
+    BUILD_Y = 265
     # Top of the overlay as a fraction of screen height: below the age numeral, landmark
     # progress bar and clock (which end around 11-12% down).
     Y_FRAC = 0.15
@@ -32,6 +36,7 @@ class Overlay:
         self.c.pack()
         self.alert = self._text(40, ("Segoe UI", 34, "bold"), RED)
         self.tip = self._text(78, ("Segoe UI", 17, "bold"), YELLOW, anchor="n")  # grows downwards
+        self.build = self._text(self.BUILD_Y, ("Segoe UI", 15, "bold"), CYAN, anchor="n")
         self._alert_gen = 0
         self._tip_gen = 0
 
@@ -99,6 +104,8 @@ class Overlay:
                     self.show_tip(text)
                 elif kind == "plan":  # opening pick on the loading screen: longer read, stays up
                     self.show_tip(text, secs=60)
+                elif kind == "build":  # current build order step: stays until replaced
+                    self._set(self.build, text)
         except queue.Empty:
             pass
         self.root.after(50, self._poll)

@@ -10,6 +10,7 @@ Once installed ([Getting started](#getting-started-windows)), open a terminal in
 python coach.py            # 1v1 (team games in ranked/QM are detected automatically)
 python coach.py --team     # team game vs AI or in a custom lobby: macro alerts only
 python coach.py --voice    # also read alerts out loud
+python coach.py --build https://aoe4guides.com/builds/<id>   # walk a build order you picked
 ```
 
 Press **Ctrl+C** when you're done playing. Missed the post-game review? Run `python review.py`.
@@ -26,6 +27,8 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
 - **AGE UP**: behind your plan's age-up benchmark
 
 **Openings** (`plans.py`): `feudal` (feudal aggression), `fc` (fast castle), `2tc`, or `auto`. With `auto`, the model reads both civs off the loading screen and picks one. The benchmark timings are rough defaults, so tune them to your own builds.
+
+**Build order walk** (`buildorder.py`): in 1v1 the coach walks the community build behind the opening pick step by step, in blue under the tips. Each step shows when your villager count reaches it (steps at the same count go by game time), with a preview of the next one. Pick your own build with `--build <aoe4guides URL or id>` (fetched once, cached in `logs/builds/`, also used in team games), or turn it off with `--no-build`. If HUD reads fail it holds on the current step.
 
 **Team games**: detected from aoe4world (ranked/quick match), or forced with `--team`. The coach runs macro alerts only (house, idle, spend): no opening pick, no AGE UP benchmark, no strategy tips.
 
@@ -76,4 +79,4 @@ Each game's HUD reads are logged to `logs/<timestamp>/states.jsonl` for post-gam
 - Every alert depends on the model reading the HUD correctly, so run `--image` on a few screenshots first. If the model misreads things, try `COACH_VISION_MODEL=MiniMax-M3.1-Flash`.
 - No villager-production alert: the HUD only counts gathering and idle villagers (garrisoned, building and walking ones vanish), so it can't tell whether your TC is producing.
 - AGE UP keeps nagging (on a 45s cooldown) while your landmark is under construction.
-- `python test_rules.py` runs offline tests of the alert logic.
+- `python test_rules.py` runs offline tests of the alert logic (also `test_knowledge.py`, `test_profile.py`, `test_buildorder.py`).
