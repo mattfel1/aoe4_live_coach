@@ -550,7 +550,11 @@ def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
     }
 
 
-def ai_fixes(report: str) -> str | None:
+def ai_fixes(report: str, problems: list[str] | None = None, fine: list[str] | None = None) -> str | None:
+    if problems is not None:
+        report += ("\n\nPROBLEMS FOUND (pick your 3 fixes from these, most costly first):\n"
+                   + "\n".join(f"- {p}" for p in problems or ["none"])
+                   + ("\nFINE THIS GAME (never give a fix about these): " + ", ".join(fine) if fine else ""))
     prompt = f"""You are an Age of Empires IV coach. Below is a post-game report computed from
 game data. Using ONLY facts in this report (no outside claims about civs or balance), give the
 3 most impactful things for the player to fix next game, most important first. Each one line,
@@ -629,7 +633,7 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
     player_profile.add(metrics(summary, pid, reads))
     full = with_trends(full, gid)
     head = full.partition("\n\n")[0]
-    fixes = ai_fixes(full) if ai else None  # the model sees every number
+    fixes = ai_fixes(full, bad, ok) if ai else None  # the model sees every number
     if fixes:
         full = f"{head}\n\n## Fix next game (AI, from the numbers below)\n{fixes}\n\n{full.partition(chr(10) * 2)[2]}"
     out_dir = dirs[-1] if dirs else LOGS / "reviews"
