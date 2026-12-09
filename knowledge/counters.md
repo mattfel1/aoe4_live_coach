@@ -21,6 +21,18 @@ Siege:
 - Culverins / bombards (Imperial): bonus vs infantry and buildings.
 - Gunpowder units are only available in the age the civ's unit list shows.
 
+Naval (from game data):
+- Springald ships (Hulk, Lodya Attack Ship, War Cog...) have +45 vs archer ships and +55 vs buildings: they beat archer ships and hit docks.
+- Archer ships (Galley, Lodya Galley...) have a weak bow (6 damage) with +18 vs incendiary ships: they beat incendiary ships and pick off fishing boats.
+- Incendiary/demolition ships have +300 vs massive ships (springald ships are massive) and buildings: they beat springald ships and blow up docks. Fragile (145 HP).
+- Fishing boats have 100 HP and no armor (Rus Lodya boats: 200): easy kills for any warship.
+- Some docks are tougher than the normal 1750 HP dock and shoot back (each civ's dock stats are listed under NAVAL). Torching a dock with a few cavalry is slow; against a dock that shoots, it's a losing trade.
+
+Against a water boom (enemy docks + many fishing boats, usually with a late Feudal):
+- It's greed: their food comes from the water, so their land villagers are on wood and gold and they have little land army early. Punish it on land: raid wood lines and gold, not the docks.
+- Or contest the water: your own dock and warships killing fishing boats cut their food at the source. Uncontested water is free economy for them.
+- Fast castle into it is the weakest answer (greed beats turtle): their fish economy keeps growing while you age up.
+
 Strategy triangle (tendencies, not laws; execution and map matter more):
 - Aggression beats greed: early military pressure punishes a 2 TC boom or a fast castle that skipped defenses.
 - Greed beats turtle: if the enemy sits behind walls/towers and fast castles, out-boom them (extra TC, eco upgrades) and arrive with a bigger economy.
@@ -37,3 +49,4 @@ Scouting cues (what an enemy building means):
 - Barracks: spearmen or men-at-arms -> archers vs spears; crossbows or springalds vs men-at-arms.
 - Many farms + second TC + few military buildings: booming -> punish early with pressure.
 - Landmark under construction with stone: fast castle -> pressure before it lands, or boom yourself.
+- Docks and fishing boats early: water boom -> raid their land villagers, or contest the water (see above).

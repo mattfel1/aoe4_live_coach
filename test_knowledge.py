@@ -49,6 +49,15 @@ def test_opening_split():
         k._OPENINGS.update(saved)
 
 
+def test_naval():
+    kt = k.civ_navy("Knights Templar")
+    assert "Harbor: 2250 HP" in kt and "fire armor" in kt and "Flaming Ballista" in kt, kt
+    ru = k.civ_navy("Rus")
+    assert "Lodya Attack Ship" in ru and "+45 vs archer ship" in ru, ru
+    facts = k.matchup_facts("Rus", "Knights Templar", 2)
+    assert "NAVAL" in facts and "water boom" in facts.lower()
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

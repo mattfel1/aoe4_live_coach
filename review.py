@@ -209,6 +209,49 @@ def _losses(s: dict) -> str:
     return f"{s['value']} res" + (f" ({', '.join(parts)})" if parts else "")
 
 
+_SHIP = re.compile(r"galley|hulk|cog|junk|dhow|baghlah|lodya|carrack|xebec|baochuan|galleass|dromon|"
+                   r"canoe|drakkar|longship|atakebune|warship|demolition|fireship|explosive|general_ship")
+
+
+def water(p: dict) -> dict[str, list]:
+    """Times of docks built, fishing boats and warships made (aoe4world puts some of these
+    under 'unknown' event codes, so take every timestamp)."""
+    out = {"docks": [], "fish": [], "war": []}
+    for b in p["build_order"]:
+        name = b.get("icon", "").split("/")[-1]
+        ts = sorted(t for k in ("finished", "constructed") for t in b.get(k) or []) + sorted(
+            t for v in (b.get("unknown") or {}).values() for t in v)
+        if re.search(r"dock|harbor", name) and b.get("type") == "Building":
+            out["docks"] += ts
+        elif "fishing" in name:
+            out["fish"] += ts
+        elif b.get("type") == "Unit" and _SHIP.search(name) and "transport" not in name and "trade" not in name:
+            out["war"] += ts
+    return {k: sorted(v) for k, v in out.items()}
+
+
+WATER_MAPS = LOGS / "water_maps.json"  # maps where someone built a dock in your games
+
+
+def remember_water_map(name: str | None) -> None:
+    if not name:
+        return
+    try:
+        maps = set(json.loads(WATER_MAPS.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        maps = set()
+    if name not in maps:
+        WATER_MAPS.parent.mkdir(parents=True, exist_ok=True)
+        WATER_MAPS.write_text(json.dumps(sorted(maps | {name})), encoding="utf-8")
+
+
+def is_water_map(name: str | None) -> bool:
+    try:
+        return bool(name) and name in json.loads(WATER_MAPS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+
+
 def nice(u: dict) -> str:
     return re.sub(r"^(Early|Hardened|Veteran|Elite) ", "", u["name"])
 
@@ -347,6 +390,26 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
     if my_total and sum(1 for n, _ in mine.values() if n / my_total >= 0.08) >= 5:
         bad.append("Army spread over 5+ unit types: " + ", ".join(
             f"{n} {nice(u)}" for n, u in sorted(mine.values(), key=lambda x: -x[0])[:6]))
+
+    # Water: docks, fishing boats, warships
+    mw = water(me)
+    tw = {k: sorted(t for f in foes for t in water(f)[k]) for k in ("docks", "fish", "war")}
+    if tw["docks"] or mw["docks"]:
+        L.append("\n## Water")
+        for label, w in (("You", mw), ("Them", tw)):
+            first = f" (first at {fmt(w['docks'][0])})" if w["docks"] else ""
+            L.append(f"- {label}: {len(w['docks'])} docks{first}, {len(w['fish'])} fishing boats, "
+                     f"{len(w['war'])} warships")
+        # A water boom left alone: 8+ fishing boats, and no warship of yours within 3 minutes
+        # of their 8th boat (later than that, the boom has already paid off).
+        if len(tw["fish"]) >= 8 and len(mw["fish"]) < len(tw["fish"]) / 2:
+            deadline = tw["fish"][7] + 180
+            if not mw["war"] or mw["war"][0] > deadline:
+                since = f" from {fmt(tw['docks'][0])}" if tw["docks"] else ""
+                yours = (f"your first warship came at {fmt(mw['war'][0])}" if mw["war"]
+                         else "you never built a warship")
+                bad.append(f"They boomed on water ({len(tw['docks'])} docks{since}, {len(tw['fish'])} fishing "
+                           f"boats, the 8th at {fmt(tw['fish'][7])}) and {yours}.")
 
     # Fights, from when units died (both sides), valued at unit cost
     fs = fights(me, foes)
@@ -502,6 +565,8 @@ def rebuild_profile(pid: str) -> None:
     for s in seen.values():
         dirs = find_logs(s.get("started_at", 0), s.get("duration", 0))
         player_profile.add(metrics(s, pid, load_reads(dirs)))
+        if any(water(p)["docks"] for p in s["players"]):
+            remember_water_map(s.get("map_name"))
     print(f"Profile rebuilt from {len(seen)} games: {player_profile.PATH}")
     print("\n".join(player_profile.trend_lines()))
     for g in player_profile.recent():
@@ -523,6 +588,8 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
     dirs = log_dirs or find_logs(summary.get("started_at", 0), summary.get("duration", 0))
     reads = load_reads(dirs)
     full, bad, ok = build(summary, pid, reads)
+    if any(water(p)["docks"] for p in summary["players"]):
+        remember_water_map(summary.get("map_name"))
     player_profile.add(metrics(summary, pid, reads))
     full = with_trends(full, gid)
     head = full.partition("\n\n")[0]

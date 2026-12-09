@@ -156,6 +156,8 @@ Choose the best opening for the player from:
 {options}
 Base the choice on the facts: which units each side has in Feudal and Castle, how they
 match up under the counter rules, and the strategy triangle.
+If the MAP line says it is a WATER map, "watch_for" must be about the opponent's docks/fishing
+boats (a water boom) and the answer from the "Against a water boom" rules and NAVAL facts.
 Reply ONLY with JSON:
 {{"plan": "<key>",
   "why": "<why this opening fits THIS matchup, naming specific units from the facts, e.g. which of the player's Feudal units beat which of the opponent's. Max 25 words>",

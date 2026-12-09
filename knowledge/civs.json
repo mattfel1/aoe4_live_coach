@@ -6746,5 +6746,1581 @@
     ]
    }
   ]
+ },
+ "naval": {
+  "ab": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 75,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Baghlah",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Dhow",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Explosive Dhow",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Xebec",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "ay": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 75,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Baghlah",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Dhow",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Explosive Dhow",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Xebec",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "by": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Dromon",
+     "age": 2,
+     "class": "Massive Ship",
+     "hp": 500,
+     "cost": 360,
+     "bonus": [
+      "+8 vs archer ship",
+      "+3 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "ch": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Baochuan",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "de": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Baghlah",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Dhow",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Explosive Dhow",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 150,
+     "cost": 75,
+     "bonus": [
+      "+1 vs ship"
+     ]
+    },
+    {
+     "name": "Xebec",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "en": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 144,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 68,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 207,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 306,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 540,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Cog",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 305,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building",
+      "+80 vs building"
+     ]
+    },
+    {
+     "name": "Galleass",
+     "age": 3,
+     "class": "Gunpowder Ship",
+     "hp": 700,
+     "cost": 660,
+     "bonus": []
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "gol": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Light Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Baochuan",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "hl": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Fishing Boat",
+     "age": 1,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "hr": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "ja": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 56,
+     "bonus": []
+    },
+    {
+     "name": "Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Atakebune",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 540,
+     "bonus": [
+      "+50 vs building"
+     ]
+    }
+   ]
+  },
+  "je": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Galleass",
+     "age": 3,
+     "class": "Ship",
+     "hp": 700,
+     "cost": 660,
+     "bonus": []
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "jin": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Fishing Boat",
+     "age": 1,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Baochuan",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "kt": {
+   "dock": {
+    "name": "Harbor",
+    "age": 1,
+    "hp": 2250,
+    "fire_armor": 2,
+    "cost": 250,
+    "weapons": [
+     "Flaming Ballista 42 dmg every 3.5s, range 11"
+    ]
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Venetian Galley",
+     "age": 4,
+     "class": "Trebuchet Ship",
+     "hp": 700,
+     "cost": 660,
+     "bonus": [
+      "+200 vs building",
+      "+100 vs naval unit"
+     ]
+    }
+   ]
+  },
+  "ma": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Hunting Canoe",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Canoe",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    }
+   ]
+  },
+  "mac": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Attack Ship",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building",
+      "+80 vs building"
+     ]
+    },
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Dromon",
+     "age": 2,
+     "class": "Massive Ship",
+     "hp": 500,
+     "cost": 360,
+     "bonus": [
+      "+8 vs archer ship",
+      "+3 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Warship",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "mo": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Light Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Baochuan",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "od": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "ot": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 105,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Dhow",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Grand Galley",
+     "age": 3,
+     "class": "Gunpowder Ship",
+     "hp": 750,
+     "cost": 795,
+     "bonus": []
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "ru": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Lodya Attack Ship",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Lodya Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Lodya Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 200,
+     "cost": 150,
+     "bonus": []
+    },
+    {
+     "name": "Lodya Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    }
+   ]
+  },
+  "sco": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Galley",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Carrack",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "sen": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 56,
+     "bonus": []
+    },
+    {
+     "name": "Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Atakebune",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 610,
+     "bonus": [
+      "+50 vs building"
+     ]
+    }
+   ]
+  },
+  "tug": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Baghlah",
+     "age": 2,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Dhow",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Explosive Dhow",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 150,
+     "cost": 75,
+     "bonus": [
+      "+1 vs ship"
+     ]
+    },
+    {
+     "name": "Xebec",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "vik": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Demolition Ship",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Drakkar",
+     "age": 2,
+     "class": "Dragon Ship",
+     "hp": 500,
+     "cost": 340,
+     "bonus": [
+      "+7 vs archer ship",
+      "+2 vs heavy"
+     ]
+    },
+    {
+     "name": "Fishing Knarr",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 80,
+     "bonus": []
+    },
+    {
+     "name": "Longship",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "Warship",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  },
+  "zx": {
+   "dock": {
+    "name": "Dock",
+    "age": 1,
+    "hp": 1750,
+    "fire_armor": 0,
+    "cost": 150,
+    "weapons": []
+   },
+   "ships": [
+    {
+     "name": "Explosive Junk",
+     "age": 2,
+     "class": "Incendiary Ship",
+     "hp": 145,
+     "cost": 160,
+     "bonus": [
+      "+300 vs massive",
+      "+300 vs building"
+     ]
+    },
+    {
+     "name": "Fishing Boat",
+     "age": 2,
+     "class": "Worker, Ship",
+     "hp": 100,
+     "cost": 75,
+     "bonus": []
+    },
+    {
+     "name": "Junk",
+     "age": 2,
+     "class": "Archer Ship",
+     "hp": 300,
+     "cost": 230,
+     "bonus": [
+      "+18 vs naval fireship"
+     ]
+    },
+    {
+     "name": "War Junk",
+     "age": 3,
+     "class": "Springald Ship",
+     "hp": 450,
+     "cost": 340,
+     "bonus": [
+      "+45 vs archer ship",
+      "+55 vs building"
+     ]
+    },
+    {
+     "name": "Baochuan",
+     "age": 4,
+     "class": "Warship",
+     "hp": 700,
+     "cost": 600,
+     "bonus": [
+      "+70 vs building"
+     ]
+    }
+   ]
+  }
  }
 }

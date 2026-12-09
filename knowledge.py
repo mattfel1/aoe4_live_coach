@@ -8,7 +8,9 @@ from pathlib import Path
 
 _DIR = Path(__file__).resolve().parent / "knowledge"
 COUNTERS = (_DIR / "counters.md").read_text(encoding="utf-8")
-_CIVS = json.loads((_DIR / "civs.json").read_text(encoding="utf-8"))["civs"]
+_DATA = json.loads((_DIR / "civs.json").read_text(encoding="utf-8"))
+_CIVS = _DATA["civs"]
+_NAVAL = _DATA.get("naval", {})
 
 # Name the model or aoe4world might use -> data code. Matched on normalized words.
 CIV_NAMES = {
@@ -76,6 +78,32 @@ def civ_units(name: str | None, max_age: int = 4) -> str | None:
     return "\n".join(lines)
 
 
+def civ_navy(name: str | None) -> str | None:
+    """Dock and ships for one civ, compact."""
+    n = _NAVAL.get(civ_code(name) or "")
+    if not n:
+        return None
+    out = []
+    d = n.get("dock")
+    if d:
+        s = f"  {d['name']}: {d['hp']} HP, costs {d['cost']}"
+        if d["fire_armor"]:
+            s += f", {d['fire_armor']} fire armor (resists torches)"
+        if d["weapons"]:
+            s += f", shoots: {'; '.join(d['weapons'])}"
+        out.append(s)
+    ships = []
+    for sh in n.get("ships", []):
+        if sh["class"].startswith("Worker"):  # fishing boats: available from the start
+            ships.append(f"{sh['name']} [{sh['hp']} HP, costs {sh['cost']}]")
+        else:
+            b = f"; {', '.join(sh['bonus'])}" if sh["bonus"] else ""
+            ships.append(f"{sh['name']} ({AGES[sh['age']]}) [{sh['class']}, {sh['hp']} HP{b}]")
+    if ships:
+        out.append("  Ships: " + "; ".join(ships))
+    return "\n".join(out)
+
+
 def _words(s: str) -> set[str]:
     return set(re.findall(r"[a-z]+", s.lower()))
 
@@ -126,6 +154,10 @@ def matchup_facts(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -
             out.append(f"{label} civ {civ}: military units, listed under the age they unlock:\n{units}")
         else:
             out.append(f"{label} civ {civ or 'unknown'}: no unit data. Make NO claims about this civ.")
+    navy = [(label, civ, civ_navy(civ)) for label, civ in (("PLAYER", my_civ), ("OPPONENT", enemy_civ))]
+    if any(n for _, _, n in navy):
+        out.append("\nNAVAL (only relevant if the map has water or the opponent builds docks):")
+        out += [f"{label} {civ} dock and ships:\n{n}" for label, civ, n in navy if n]
     table = counter_table(my_civ, enemy_civ, max_age)
     if table:
         out.append("\nCOUNTER TABLE (computed from game data): opponent unit -> player's units with "

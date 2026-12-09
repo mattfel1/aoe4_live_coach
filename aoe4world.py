@@ -23,6 +23,7 @@ def current_game(profile_id: str, timeout: float = 10) -> dict | None:
     return {
         "game_id": d.get("game_id"),
         "kind": d.get("kind"),
+        "map": d.get("map"),
         "me": me.get("civilization"),
         "allies": [p.get("civilization") for p in my_team if p is not me],
         "enemies": [p.get("civilization") for t in d["teams"] if t is not my_team for p in t],

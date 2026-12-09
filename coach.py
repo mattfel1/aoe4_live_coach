@@ -97,6 +97,7 @@ class Coach:
         self.api_game: dict | None = None
         self.team = self.args.team  # team game: macro alerts only
         self.split_shown = False
+        self.map: str | None = None
         self.walker: buildorder.Walker | None = None
         self.build_off = self.args.no_build  # set once the walk is over (or never applies)
         self.build_done_t: float | None = None
@@ -107,6 +108,16 @@ class Coach:
         if self.late_castle and 3 not in p["age_targets"]:
             p = {**p, "age_targets": {**p["age_targets"], 3: LATE_CASTLE_TARGET}}
         return p
+
+    def context(self) -> str:
+        """Extra prompt context: recurring weaknesses, plus the map (water maps change openings)."""
+        m = ""
+        if self.map and review.is_water_map(self.map):  # learned from docks in past games
+            m = (f"MAP: {self.map}, a WATER map (docks were built here in the player's past games). "
+                 "Factor docks, fishing and warships into the advice (see NAVAL).\n")
+        elif self.map:
+            m = f"MAP: {self.map}.\n"
+        return m + self.notes
 
     # ---- output helpers
     def say(self, text):
@@ -279,6 +290,7 @@ class Coach:
                 es = g["enemies"]
                 self.enemy_civ = es[0] if len(es) == 1 else (" + ".join(es) or None)
                 self.team = self.team or bool(g["allies"])
+                self.map = g.get("map")
                 allies = f" (allies: {', '.join(g['allies'])})" if g["allies"] else ""
                 print(f"aoe4world: {g['kind']} {self.my_civ} vs {self.enemy_civ}{allies}")
         if self.api_future is None and time.time() >= self.api_next:
@@ -309,7 +321,7 @@ class Coach:
             # once the game is 30s in; with no civ at all, skip the pick silently.
             late = self.in_game and self.last_t >= PLAN_WAIT_SECS
             if self.my_civ and (self.enemy_civ or late):
-                self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS, self.notes)
+                self.plan_future = self.pool.submit(samba.recommend_plan, self.my_civ, self.enemy_civ, PLANS, self.context())
             elif late and not self.my_civ:
                 self.plan_key = "feudal"  # benchmarks only; nothing announced
                 self.rules.plan = self.plan("feudal")
@@ -356,7 +368,7 @@ class Coach:
             self.last_tip_t = t
             plan = PLANS[self.plan_key or "feudal"]
             self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, self.my_civ,
-                                               self.enemy_civ, self.age, list(self.history), self.notes)
+                                               self.enemy_civ, self.age, list(self.history), self.context())
 
 
 def _dpi_aware():
