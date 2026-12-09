@@ -237,6 +237,7 @@ class Coach:
         )
         self.history = self.history[-10:]
 
+        self.rules.civ_code = knowledge.civ_code(self.my_civ)
         alerts = self.rules.update(s, t)
         if alerts:
             self.post("alert", "  |  ".join(a.text for a in alerts))

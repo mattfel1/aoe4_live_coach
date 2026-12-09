@@ -22,7 +22,7 @@ from pathlib import Path
 import knowledge
 import player_profile
 import samba  # also loads .env
-from rules import FLOAT_BASE, NEXT_AGE_COST, fmt, spend_advice
+from rules import FLOAT_BASE, NEXT_AGE_COST, fmt, spend_advice, stone_advice
 
 LOGS = Path(__file__).resolve().parent / "logs"
 API = "https://aoe4world.com/api/v0/players/{pid}/games/last"
@@ -325,9 +325,12 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
         peak, pt = max(over)
         line = f"- {r.title()}: banked for ~{len(over) * 20 // 60} min, peak {int(peak)} at {fmt(pt)}"
         rd = nearest(reads, pt)
+        code = knowledge.civ_code(me.get("civilization"))
         if rd and isinstance(rd.get("vils_food"), int):
             line += (f" (vils F{rd.get('vils_food')} W{rd.get('vils_wood')} G{rd.get('vils_gold')}"
-                     f" S{rd.get('vils_stone')}). Fix: {spend_advice(r, rd, age_at(pt, my_ages))}")
+                     f" S{rd.get('vils_stone')}). Fix: {spend_advice(r, rd, age_at(pt, my_ages), code)}")
+        elif r == "stone":
+            line += f". Fix: {stone_advice(age_at(pt, my_ages), code)}"
         L.append(line)
         bad.append(line[2:])
     if not any_float:
@@ -527,6 +530,9 @@ report says it "cost you"; "a fair trade" is NOT a mistake, don't mention it), a
 (making a unit the opponent massed counters for, or too few of the units that counter their
 main army, is usually the most costly mistake), fights lost on trade, banked resources, idle
 villagers, production gaps. Every fix must be about something that happened in THIS game.
+For banked resources use the "Fix:" given in the data. Stone never buys military production
+(except Mongol Ovoo double production and Golden Horde units): it goes into keeps, towers,
+outposts, extra TCs and civ-specific stone techs or landmarks.
 Only the problems listed after "Recurring problems that happened again this game" may be called
 recurring, and those come first; ignore the rest of the Trends section.
 

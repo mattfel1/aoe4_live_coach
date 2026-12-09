@@ -42,6 +42,17 @@ def advice(**kw):
     return spend_advice(kw.pop("res"), st(**kw), kw.get("age", 3))
 
 
+def test_stone_advice():
+    from rules import spend_advice
+    s = st(stone=900, vils_food=20, vils_wood=15, vils_gold=10, vils_stone=4)
+    for civ, age in ((None, 3), ("ru", 2), ("ja", 2), ("mo", 3), ("gol", 2)):
+        assert "PRODUCTION" not in spend_advice("stone", s, age, civ) or civ == "mo"
+    assert "KEEP" in spend_advice("stone", s, 3, "ru")
+    assert "DAIMYO" in spend_advice("stone", s, 2, "ja")
+    assert "OVOO" in spend_advice("stone", s, 3, "mo")
+    assert "TORGUUD" in spend_advice("stone", s, 3, "gol")
+
+
 def test_spend_advice():
     # Matt's examples: 2k wood, 20 on wood. 50 on food + 0 food = food is being spent, no farms.
     a = advice(res="wood", wood=2000, food=0, vils_food=50, vils_wood=20, vils_gold=15, age=3)

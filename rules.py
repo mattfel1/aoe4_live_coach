@@ -28,11 +28,27 @@ IDLE_ONE_NEED = 4  # reads a single idle villager must persist (~16s) before ale
 BACKOFF_MAX = 2  # cooldown doubles per repeat of a still-true alert, up to 4x
 
 
-def spend_advice(res: str, s: dict, age: int) -> str:
+def stone_advice(age: int, civ_code: str | None = None) -> str:
+    """Stone doesn't buy military production for most civs: it goes into keeps, towers,
+    outposts and extra TCs. Civ exceptions checked against data.aoe4world.com (2026-12-09):
+    Mongols' improved (Ovoo) techs, Golden Horde's Khan/Torguud and stone techs, Japanese
+    Daimyo Manor/Palace/Shogunate Castle TC upgrades."""
+    if civ_code == "mo":
+        return "SPEND STONE: OVOO TECHS / DOUBLE PRODUCTION"
+    if civ_code == "gol":
+        return "SPEND STONE: TORGUUD, KHAN, STONE TECHS"
+    if civ_code == "ja" and age <= 3:
+        return "SPEND STONE: DAIMYO TC UPGRADE"
+    if age >= 3:
+        return "SPEND STONE: KEEP OR EXTRA TC"
+    return "SPEND STONE: EXTRA TC OR TOWERS"
+
+
+def spend_advice(res: str, s: dict, age: int, civ_code: str | None = None) -> str:
     """What to do about a floating resource, from the villager split on the HUD.
 
     The HUD shows villagers per resource but not buildings, so this is about where villagers
-    are and whether pop is maxed; production is the fallback answer."""
+    are and whether pop is maxed; production is the fallback answer (except for stone)."""
     vils = {r: _int(s.get(f"vils_{r}")) or 0 for r in ("food", "wood", "gold", "stone")}
     stock = {r: _int(s.get(r)) for r in ("food", "wood", "gold", "stone")}
     total = sum(vils.values())
@@ -48,6 +64,8 @@ def spend_advice(res: str, s: dict, age: int) -> str:
         if starved:
             to = min(starved, key=lambda r: vils[r])
             return f"{R} BANKED: MOVE ~{max(3, vils[res] // 3)} {R} VILS TO {to.upper()}"
+    if res == "stone":
+        return stone_advice(age, civ_code)
     pop, cap = _int(s.get("pop")), _int(s.get("pop_cap"))
     if pop is not None and cap is not None and cap >= 200 and pop >= cap - 5:
         return f"MAXED POP: SPEND {R} ON UPGRADES"
@@ -89,6 +107,7 @@ class Rules:
     def __init__(self, plan: dict, cooldown: float = 20.0):
         self.plan = plan
         self.cooldown = cooldown
+        self.civ_code: str | None = None  # set by the coach once the civ is known
         self.reset()
 
     def reset(self):
@@ -119,7 +138,7 @@ class Rules:
             v = _int(s.get(res))
             limit = FLOAT_BASE.get(age, 800) + NEXT_AGE_COST.get(age, {}).get(res, 0)
             if t >= QUIET_START and v is not None and v > limit:
-                found[f"float_{res}"] = spend_advice(res, s, age)
+                found[f"float_{res}"] = spend_advice(res, s, age, self.civ_code)
 
         # Behind the plan's age-up benchmark (unless a landmark is already going up).
         for target_age, by in sorted(self.plan.get("age_targets", {}).items()):
