@@ -16,6 +16,7 @@ Heavy units and their answers:
 
 Siege:
 - Springalds: anti-INFANTRY siege. Bonus vs melee infantry (men-at-arms, spearmen, unique melee infantry), long range, some melee armor. Use them behind your army against infantry blobs. They have NO bonus vs siege. Lose to cavalry (horsemen get bonus vs siege).
+- Ribauldequins (Imperial; French/Jeanne get the Royal Ribauldequin in Castle): short-range multi-shot volley that shreds massed INFANTRY. 10 melee armor but no ranged armor, so ranged units (archers, crossbows, handcannons) and horsemen beat them. Keep them behind your infantry.
 - Mangonels: area damage with bonus vs ranged. Beat big clumps of archers/crossbows. Lose to cavalry diving them.
 - Rams / siege towers: only hit buildings/walls. Kill them with melee units; horsemen and camel riders get bonus vs siege.
 - Culverins / bombards (Imperial): bonus vs infantry and buildings.

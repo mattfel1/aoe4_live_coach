@@ -114,10 +114,28 @@ def _targets(bonus: str) -> list[set[str]]:
     return [_words(t) for t in tgt.split("/") if t.strip() and "animal" not in t]
 
 
+# Counters the bonus-damage data can't express. Ribauldequin: no bonus in the data, but a
+# short-range multi-shot volley (42 dmg, range 3.75) that shreds massed infantry; it has 10
+# melee armor and no ranged armor (data.aoe4world.com, 2026-12-09), so ranged units beat it.
+# Matt's call, 2026-12-09.
+RIBAULDS = {"ribauldequin", "royal-ribauldequin"}
+
+
+def _manual(attacker: dict, target: dict) -> bool:
+    a, t = _words(attacker["class"]), _words(target["class"])
+    if attacker["id"] in RIBAULDS and "infantry" in t:
+        return True
+    if target["id"] in RIBAULDS and "ranged" in a and "siege" not in a:
+        return True
+    return False
+
+
 def beats(attacker: dict, target: dict) -> bool:
-    """attacker has bonus damage against target's class (units as in civs.json)."""
+    """attacker counters target: bonus damage against its class (units as in civs.json),
+    plus the few hand-checked counters in _manual."""
     tcls = _words(target["class"])
-    return any(t and t <= tcls for b in attacker["bonus"] for t in _targets(b))
+    return (any(t and t <= tcls for b in attacker["bonus"] for t in _targets(b))
+            or _manual(attacker, target))
 
 
 def units(civ: str | None) -> list[dict]:

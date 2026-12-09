@@ -63,3 +63,18 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_ribauldequin():
+    en, ru = {u["id"]: u for u in k.units("English")}, {u["id"]: u for u in k.units("Rus")}
+    assert k.beats(en["ribauldequin"], ru["man-at-arms"])  # shreds infantry
+    assert not k.beats(en["ribauldequin"], ru["knight"])
+    assert k.beats(ru["crossbowman"], en["ribauldequin"])  # ranged beats it
+    assert not k.beats(ru["man-at-arms"], en["ribauldequin"])
+    assert "ribauldequin" in [u["id"] for u in k.answers("English", ru["man-at-arms"], 4)]
+    assert "ribauldequin" not in [u["id"] for u in k.answers("English", ru["man-at-arms"], 3)]
+
+
+if __name__ == "__main__":
+    test_ribauldequin()
+    print("ok test_ribauldequin")
