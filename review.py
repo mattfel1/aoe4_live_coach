@@ -221,10 +221,11 @@ def nearest(reads: list[dict], t: float, within: float = 10) -> dict | None:
 
 
 # ---------------------------------------------------------------- report
-def build(summary: dict, pid: str, reads: list[dict]) -> str:
+def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], list[str]]:
+    """(full report, problems this game as one-liners, areas that were fine)."""
     me = next(p for p in summary["players"] if str(p["profile_id"]) == str(pid))
     foes = [p for p in summary["players"] if p.get("team") != me.get("team")]
-    L = []
+    L, bad, ok = [], [], []
     civ = lambda p: p["civilization"].replace("_", " ").title()
     civs = " + ".join(civ(f) for f in foes)
     L.append(f"# {civ(me)} vs {civs}: {me.get('result', '?').upper()}")
@@ -240,6 +241,9 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         a = age_trade(me, foes, n, summary.get("duration", 0))
         if a:
             L.append(age_trade_line(label, a))
+            if a["behind_at"] is not None:
+                bad.append(f"Late {label} ({mine} vs their {theirs}) cost you: at {fmt(a['behind_at'])} your army "
+                           f"was {a['you']} vs their {a['them']}. That should have gone into aging up.")
 
     # Villagers
     vil = [b for b in me["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")]
@@ -252,6 +256,13 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         L.append("- Production gaps over 40s: " + ", ".join(f"{int(g)}s at {fmt(a)}" for g, a in gaps[:5]))
     else:
         L.append("- No production gaps over 40s.")
+    if sum(g for g, _ in gaps) > 120:
+        bad.append(f"Villager production stopped for {int(sum(g for g, _ in gaps))}s in total: "
+                   + ", ".join(f"{int(g)}s at {fmt(a)}" for g, a in gaps[:3]))
+    else:
+        ok.append("villager production")
+    if lost >= 10:
+        bad.append(f"Lost {lost} villagers.")
 
     # Floating resources (aoe4world 20s samples), with what the coach would have advised
     res = me.get("resources", {})
@@ -275,8 +286,10 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
             line += (f" (vils F{rd.get('vils_food')} W{rd.get('vils_wood')} G{rd.get('vils_gold')}"
                      f" S{rd.get('vils_stone')}). Fix: {spend_advice(r, rd, age_at(pt, my_ages))}")
         L.append(line)
+        bad.append(line[2:])
     if not any_float:
         L.append("- Nothing banked for more than a minute.")
+        ok.append("spending")
     g, s = me.get("total_resources_gathered", {}), me.get("total_resources_spent", {})
     L.append(f"- Gathered {g.get('total', '?')}, spent {s.get('total', '?')}.")
 
@@ -292,6 +305,11 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         L.append("\n## Idle villagers (from the coach's reads)")
         L.append(f"- 2+ idle for about {int(idle_s // 60)}m{int(idle_s % 60):02d}s total; "
                  f"peak {peak[0]} at {fmt(peak[1])}.")
+        if idle_s > 120:
+            bad.append(f"2+ idle villagers for {int(idle_s // 60)}m{int(idle_s % 60):02d}s; "
+                       f"peak {peak[0]} at {fmt(peak[1])}.")
+        else:
+            ok.append("idle villagers")
 
     # Army vs army, checked against counters from game data
     mine = army(me)
@@ -314,6 +332,8 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         answers = [u for u in my_units if knowledge.beats(u, e)]
         made_ans = ", ".join(f"{nice(u)} ({mine.get(u['id'], [0])[0]} made)" for u in answers) or "none"
         L.append(f"- {n} {nice(e)} [{e['class']}]: {made_ans}")
+        if n >= 10 and answers and sum(mine.get(u["id"], [0])[0] for u in answers) < n / 2:
+            bad.append(f"They made {n} {nice(e)}; your answers: {made_ans}.")
     L.append("\nYour main units, and how many of their counters they made:")
     their_units = [u for f in foes for u in knowledge.units(f["civilization"])]
     for n, u in sorted(mine.values(), key=lambda x: -x[0]):
@@ -322,6 +342,11 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
         hits = [(theirs[c["id"]][0], nice(c)) for c in their_units if knowledge.beats(c, u) and c["id"] in theirs]
         made_c = ", ".join(f"{k} {name}" for k, name in sorted(hits, reverse=True)) or "none"
         L.append(f"- {n} {nice(u)} [{u['class']}]: they made {made_c}")
+        if n >= 10 and sum(k for k, _ in hits) >= 2 * n:
+            bad.append(f"You made {n} {nice(u)} into {made_c}, which counter them.")
+    if my_total and sum(1 for n, _ in mine.values() if n / my_total >= 0.08) >= 5:
+        bad.append("Army spread over 5+ unit types: " + ", ".join(
+            f"{n} {nice(u)}" for n, u in sorted(mine.values(), key=lambda x: -x[0])[:6]))
 
     # Fights, from when units died (both sides), valued at unit cost
     fs = fights(me, foes)
@@ -335,12 +360,18 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
             verdict = "won" if f["them"]["value"] > f["me"]["value"] else "lost"
             L.append(f"- {fmt(f['start'])}-{fmt(f['end'])} ({verdict}): you lost {_losses(f['me'])}; "
                      f"they lost {_losses(f['them'])}")
+        worst = max(fs, key=lambda f: f["me"]["value"] - f["them"]["value"])
+        if worst["me"]["value"] > 1.3 * worst["them"]["value"] and worst["me"]["value"] >= 800:
+            bad.append(f"Worst fight {fmt(worst['start'])}-{fmt(worst['end'])}: you lost {_losses(worst['me'])}; "
+                       f"they lost {_losses(worst['them'])}.")
+        elif lost <= killed:
+            ok.append("fights")
     else:
         L.append("- No fights found.")
 
     # How well the coach read the HUD
     if reads and ts:
-        ok = tot = 0
+        good = tot = 0
         for rd in reads:
             i = min(range(len(ts)), key=lambda k: abs(ts[k] - rd["t"]))
             if abs(ts[i] - rd["t"]) > 2:
@@ -348,10 +379,10 @@ def build(summary: dict, pid: str, reads: list[dict]) -> str:
             for r in ("food", "wood", "gold"):
                 if isinstance(rd.get(r), int):
                     tot += 1
-                    ok += abs(rd[r] - res[r][i]) <= max(30, 0.1 * res[r][i])
+                    good += abs(rd[r] - res[r][i]) <= max(30, 0.1 * res[r][i])
         if tot:
-            L.append(f"\n_Coach HUD reads: {ok}/{tot} stockpile reads within 10% of aoe4world._")
-    return "\n".join(L)
+            L.append(f"\n_Coach HUD reads: {good}/{tot} stockpile reads within 10% of aoe4world._")
+    return "\n".join(L), bad, ok
 
 
 def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
@@ -491,17 +522,31 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
         return None
     dirs = log_dirs or find_logs(summary.get("started_at", 0), summary.get("duration", 0))
     reads = load_reads(dirs)
-    report = build(summary, pid, reads)
+    full, bad, ok = build(summary, pid, reads)
     player_profile.add(metrics(summary, pid, reads))
-    report = with_trends(report, gid)
-    if ai:
-        fixes = ai_fixes(report)
-        if fixes:  # after the 2-line header
-            head, _, rest = report.partition("\n\n")
-            report = f"{head}\n\n## Fix next game (AI, from the numbers below)\n{fixes}\n\n{rest}"
+    full = with_trends(full, gid)
+    head = full.partition("\n\n")[0]
+    fixes = ai_fixes(full) if ai else None  # the model sees every number
+    if fixes:
+        full = f"{head}\n\n## Fix next game (AI, from the numbers below)\n{fixes}\n\n{full.partition(chr(10) * 2)[2]}"
     out_dir = dirs[-1] if dirs else LOGS / "reviews"
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / f"aoe4world_summary_{gid}.json").write_text(json.dumps(summary), encoding="utf-8")
+    full_path = out_dir / f"review_{gid}_full.md"
+    full_path.write_text(full + "\n", encoding="utf-8")
+
+    # What you read: only what to fix, and the numbers behind it.
+    S = [head]
+    if fixes:
+        S.append(f"## Fix next game\n{fixes}")
+    again = player_profile.repeated_in(gid)
+    if again:
+        S.append("**Keeps happening:** " + "; ".join(again))
+    S.append("## What went wrong\n" + ("\n".join(f"- {b}" for b in bad) if bad else "- Nothing stood out."))
+    if ok:
+        S.append("Fine this game: " + ", ".join(ok) + ".")
+    S.append(f"_All the numbers: {full_path.name}_")
+    report = "\n\n".join(S)
     path = out_dir / f"review_{gid}.md"
     path.write_text(report + "\n", encoding="utf-8")
     print("\n" + report + f"\n\n(saved to {path})")
