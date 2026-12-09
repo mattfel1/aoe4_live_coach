@@ -330,7 +330,8 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
             line += (f" (vils F{rd.get('vils_food')} W{rd.get('vils_wood')} G{rd.get('vils_gold')}"
                      f" S{rd.get('vils_stone')}). Fix: {spend_advice(r, rd, age_at(pt, my_ages), code)}")
         elif r == "stone":
-            line += f". Fix: {stone_advice(age_at(pt, my_ages), code)}"
+            i = ts.index(pt)
+            line += f". Fix: {stone_advice(age_at(pt, my_ages), code, int(res['stone'][i]), int(res['wood'][i]))}"
         L.append(line)
         bad.append(line[2:])
     if not any_float:

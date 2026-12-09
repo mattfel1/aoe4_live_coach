@@ -28,20 +28,46 @@ IDLE_ONE_NEED = 4  # reads a single idle villager must persist (~16s) before ale
 BACKOFF_MAX = 2  # cooldown doubles per repeat of a still-true alert, up to 4x
 
 
-def stone_advice(age: int, civ_code: str | None = None) -> str:
+KEEP_STONE, TC_STONE, TC_WOOD = 900, 300, 400
+MAX_TCS = 2  # never suggest more than 2 new TCs at once
+
+
+def stone_advice(age: int, civ_code: str | None = None, stone: int | None = None,
+                 wood: int | None = None) -> str:
     """Stone doesn't buy military production for most civs: it goes into keeps, towers,
-    outposts and extra TCs. Civ exceptions checked against data.aoe4world.com (2026-12-09):
-    Mongols' improved (Ovoo) techs, Golden Horde's Khan/Torguud and stone techs, Japanese
-    Daimyo Manor/Palace/Shogunate Castle TC upgrades."""
+    outposts and extra TCs. Given the bank, says how many keeps/TCs it pays for.
+    Costs and civ exceptions checked against data.aoe4world.com (2026-12-09): keep 900 stone,
+    TC 400 wood + 300 stone, KT Fortress (Feudal) 650 stone + 350 gold, Japanese Castle
+    (Imperial) 900 stone; Mongols' improved (Ovoo) techs, Golden Horde's Khan/Torguud and stone
+    techs, Japanese Daimyo Manor/Palace/Shogunate Castle TC upgrades."""
     if civ_code == "mo":
         return "SPEND STONE: OVOO TECHS / DOUBLE PRODUCTION"
     if civ_code == "gol":
         return "SPEND STONE: TORGUUD, KHAN, STONE TECHS"
     if civ_code == "ja" and age <= 3:
         return "SPEND STONE: DAIMYO TC UPGRADE"
-    if age >= 3:
-        return "SPEND STONE: KEEP OR EXTRA TC"
-    return "SPEND STONE: EXTRA TC OR TOWERS"
+    if stone is None:
+        return "SPEND STONE: KEEP OR EXTRA TC" if age >= 3 else "SPEND STONE: EXTRA TC OR TOWERS"
+    parts = []
+    big, big_cost = None, KEEP_STONE
+    if civ_code == "kt" and age >= 2:
+        big, big_cost = "FORTRESS", 650
+    elif civ_code == "ja" and age >= 4:
+        big = "CASTLE"
+    elif age >= 3:
+        big = "KEEP"
+    if big:
+        n = stone // big_cost
+        if n:
+            parts.append(f"{n} {big}{'S' if n > 1 else ''}")
+            stone -= n * big_cost
+    tcs = min(stone // TC_STONE, MAX_TCS, (wood // TC_WOOD) if wood is not None else MAX_TCS)
+    if tcs:
+        parts.append(f"{tcs} TC{'S' if tcs > 1 else ''}")
+        stone -= tcs * TC_STONE
+    if not parts or stone >= 250:
+        parts.append("TOWERS")
+    return "SPEND STONE: " + " + ".join(parts)
 
 
 def spend_advice(res: str, s: dict, age: int, civ_code: str | None = None) -> str:
@@ -65,7 +91,7 @@ def spend_advice(res: str, s: dict, age: int, civ_code: str | None = None) -> st
             to = min(starved, key=lambda r: vils[r])
             return f"{R} BANKED: MOVE ~{max(3, vils[res] // 3)} {R} VILS TO {to.upper()}"
     if res == "stone":
-        return stone_advice(age, civ_code)
+        return stone_advice(age, civ_code, stock["stone"], stock["wood"])
     pop, cap = _int(s.get("pop")), _int(s.get("pop_cap"))
     if pop is not None and cap is not None and cap >= 200 and pop >= cap - 5:
         return f"MAXED POP: SPEND {R} ON UPGRADES"

@@ -48,6 +48,13 @@ def test_stone_advice():
     for civ, age in ((None, 3), ("ru", 2), ("ja", 2), ("mo", 3), ("gol", 2)):
         assert "PRODUCTION" not in spend_advice("stone", s, age, civ) or civ == "mo"
     assert "KEEP" in spend_advice("stone", s, 3, "ru")
+    from rules import stone_advice as sa
+    assert sa(3, "ru", 1841, 1000) == "SPEND STONE: 2 KEEPS", sa(3, "ru", 1841, 1000)
+    assert sa(3, "ru", 1250, 1000) == "SPEND STONE: 1 KEEP + 1 TC"
+    assert sa(2, "ru", 700, 1000) == "SPEND STONE: 2 TCS"
+    assert sa(2, "ru", 700, 300) == "SPEND STONE: TOWERS"  # no wood for a TC
+    assert sa(2, "kt", 700, 0) == "SPEND STONE: 1 FORTRESS"
+    assert sa(2, "ru", 1500, 2000) == "SPEND STONE: 2 TCS + TOWERS"
     assert "DAIMYO" in spend_advice("stone", s, 2, "ja")
     assert "OVOO" in spend_advice("stone", s, 3, "mo")
     assert "TORGUUD" in spend_advice("stone", s, 3, "gol")
