@@ -304,8 +304,29 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
                    + ", ".join(f"{int(g)}s at {fmt(a)}" for g, a in gaps[:3]))
     else:
         ok.append("villager production")
-    if lost >= 10:
-        bad.append(f"Lost {lost} villagers.")
+    # Villager raiding, both ways: losing 11 means little if you killed 20.
+    def vil_deaths(p):
+        return sorted(t for b in p["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")
+                      for t in b.get("destroyed", []))
+    mine_d, theirs_d = vil_deaths(me), sorted(t for f in foes for t in vil_deaths(f))
+    killed = len(theirs_d)
+    events = sorted([(t, 1) for t in theirs_d] + [(t, -1) for t in mine_d])  # +1 = you're ahead
+    lead, flip = 0, None
+    best = (0, None)
+    for t, d in events:
+        lead += d
+        if lead > best[0]:
+            best = (lead, t)
+        if lead < 0 and best[0] > 0 and flip is None:
+            flip = t  # you were ahead on villager kills until here
+    L.append(f"- Villager kills: you killed {killed}, lost {lost}."
+             + (f" You were ahead by up to {best[0]} (at {fmt(best[1])})" if best[0] > 0 else "")
+             + (f", behind from {fmt(flip)}." if flip else ("." if best[0] > 0 else "")))
+    if lost >= 10 and lost > killed:
+        bad.append(f"Lost {lost} villagers and killed {killed}"
+                   + (f"; you were ahead until {fmt(flip)}" if flip else "") + ".")
+    elif killed >= 5 and killed >= lost:
+        ok.append(f"villager raiding ({killed} killed, {lost} lost)")
 
     # Floating resources (aoe4world 20s samples), with what the coach would have advised
     res = me.get("resources", {})
@@ -371,22 +392,30 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
         main = sum(1 for n, _ in top if total and n / total >= 0.08)
         L.append(f"- {label}: {total} units, {main} main types: "
                  + ", ".join(f"{n} {nice(u)}" for n, u in top[:8]))
-    my_units = knowledge.units(me["civilization"])
-    L.append("\nTheir main units, and your units with bonus damage against them:")
+    top_age = max([1] + list(my_ages))  # only units you could actually build count as answers
+    L.append(f"\nTheir main units, and your units with bonus damage against them "
+             f"(up to {knowledge.AGES[top_age]}, the age you reached):")
     for n, e in sorted(theirs.values(), key=lambda x: -x[0]):
         if not their_total or n / their_total < 0.10 or not e["class"]:
             continue
-        answers = [u for u in my_units if knowledge.beats(u, e)]
-        made_ans = ", ".join(f"{nice(u)} ({mine.get(u['id'], [0])[0]} made)" for u in answers) or "none"
-        L.append(f"- {n} {nice(e)} [{e['class']}]: {made_ans}")
-        if n >= 10 and answers and sum(mine.get(u["id"], [0])[0] for u in answers) < n / 2:
-            bad.append(f"They made {n} {nice(e)}; your answers: {made_ans}.")
+        ans = knowledge.answers(me["civilization"], e, top_age)
+        made_ans = ", ".join(f"{nice(u)} ({mine.get(u['id'], [0])[0]} made)" for u in ans) or "none"
+        later = [u for u in knowledge.answers(me["civilization"], e) if u["age"] > top_age]
+        nxt = (f" (next age: {', '.join(nice(u) for u in later if u['age'] == top_age + 1)})"
+               if any(u["age"] == top_age + 1 for u in later) else "")
+        L.append(f"- {n} {nice(e)} [{e['class']}]: {made_ans}{nxt}")
+        if n >= 10 and ans and sum(mine.get(u["id"], [0])[0] for u in ans) < n / 2:
+            bad.append(f"They made {n} {nice(e)}; your answers in {knowledge.AGES[top_age]}: {made_ans}.")
+        elif n >= 10 and not ans and nxt:
+            bad.append(f"They made {n} {nice(e)} and you had no answer in {knowledge.AGES[top_age]}"
+                       f"{nxt}: aging up was the fix.")
     L.append("\nYour main units, and how many of their counters they made:")
     their_units = [u for f in foes for u in knowledge.units(f["civilization"])]
     for n, u in sorted(mine.values(), key=lambda x: -x[0]):
         if not my_total or n / my_total < 0.10 or not u["class"]:
             continue
-        hits = [(theirs[c["id"]][0], nice(c)) for c in their_units if knowledge.beats(c, u) and c["id"] in theirs]
+        hits = [(theirs[c["id"]][0], nice(c)) for c in their_units
+                if c["id"] in theirs and c["id"] not in knowledge.NOT_ARMY_ANSWERS and knowledge.beats(c, u)]
         made_c = ", ".join(f"{k} {name}" for k, name in sorted(hits, reverse=True)) or "none"
         L.append(f"- {n} {nice(u)} [{u['class']}]: they made {made_c}")
         if n >= 10 and sum(k for k, _ in hits) >= 2 * n:
@@ -486,7 +515,7 @@ def metrics(summary: dict, pid: str, reads: list[dict]) -> dict:
     if their_total:
         n, e = max(theirs.values(), key=lambda x: x[0])
         if n >= 15 and n / their_total >= 0.25 and e["class"]:
-            answers = [u for u in knowledge.units(me["civilization"]) if knowledge.beats(u, e)]
+            answers = knowledge.answers(me["civilization"], e, max([1] + list(my_ages)))
             # How the fights went once their main unit was on the field: not building the
             # counter only matters if it cost you.
             first = min((t for f in foes for b in f["build_order"]

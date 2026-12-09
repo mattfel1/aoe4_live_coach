@@ -124,6 +124,20 @@ def units(civ: str | None) -> list[dict]:
     return _CIVS.get(civ_code(civ), [])
 
 
+# Gunpowder siege whose data lists a big "+N vs infantry" bonus, but which is an expensive
+# Imperial building/siege breaker, not an answer to an army (Matt flagged "Bombard counters
+# Palace Guard" as nonsense, 2026-12-09).
+NOT_ARMY_ANSWERS = {"bombard", "clocktower-bombard", "cannon", "royal-cannon", "great-bombard",
+                    "culverin"}
+
+
+def answers(my_civ: str | None, enemy: dict, max_age: int = 4) -> list[dict]:
+    """The player's units that counter an enemy unit: bonus damage vs its class, available by
+    max_age, excluding building-breaker siege."""
+    return [u for u in units(my_civ)
+            if u["age"] <= max_age and u["id"] not in NOT_ARMY_ANSWERS and beats(u, enemy)]
+
+
 def unit_by_pbgid(civ: str | None) -> dict[int, dict]:
     """Game id -> unit, for one civ (to read aoe4world game summaries)."""
     return {p: u for u in units(civ) for p in u.get("pbgids", [])}
@@ -139,7 +153,7 @@ def counter_table(my_civ: str | None, enemy_civ: str | None, max_age: int = 4) -
     for e in theirs:
         if e["age"] > max_age or "Religious" in e["class"]:
             continue
-        hits = [f"{u['name']} ({AGES[u['age']]})" for u in mine if u["age"] <= max_age and beats(u, e)]
+        hits = [f"{u['name']} ({AGES[u['age']]})" for u in answers(my_civ, e, max_age)]
         answer = ", ".join(hits) if hits else "none with bonus damage; see counter rules"
         lines.append(f"- {e['name']} [{e['class']}], from {AGES[e['age']]}: {answer}")
     return "\n".join(lines)

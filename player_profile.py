@@ -40,7 +40,8 @@ def _fmt(s) -> str:
 CHECKS = {
     "counter": (
         # Only games with fights once their main unit was out: no fights, no evidence.
-        lambda g: bool((g.get("counter") or {}).get("fights")),
+        # applies only if you had a counter available in the ages you reached
+        lambda g: bool((g.get("counter") or {}).get("fights") and g["counter"].get("answers")),
         # Too few counters AND it cost you: lost more than you killed in those fights.
         lambda g: (g["counter"]["made"] < 0.5 * g["counter"]["count"]
                    and g["counter"]["fight_lost"] > g["counter"]["fight_killed"]),
