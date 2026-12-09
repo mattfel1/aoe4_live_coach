@@ -20,10 +20,15 @@ FLOAT_BASE = {1: 300, 2: 500, 3: 800, 4: 1200}
 
 # How many consecutive reads a condition must hold before it fires
 # (filters out one-off misreads from the vision model).
-NEED = {"house": 1, "idle": 2, "age": 1}  # float_* default 2
-COOLDOWN = {"age": 45, "house": 40}  # others use Rules.cooldown
+NEED = {"house": 1, "idle": 2, "age": 1, "stone_sitting": 1}  # float_* default 2
+COOLDOWN = {"age": 45, "house": 40, "stone_sitting": 60}  # others use Rules.cooldown
 QUIET_START = 90  # no house/float nags in the scripted opening (game starts at 7/10 pop)
-PRIORITY = ["house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone"]
+PRIORITY = ["house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone",
+            "stone_sitting"]
+# A small stone bank that doesn't move for a minute was probably forgotten (or the stone
+# villagers got pulled). Emplacement costs from data.aoe4world.com (2026-12-09): arrowslits
+# 50 stone (Feudal), springald emplacement 125 (Castle), cannon emplacement 375 (Imperial).
+STONE_SITTING_MIN, STONE_SITTING_SECS, STONE_SITTING_JITTER = 125, 60, 15
 IDLE_ONE_NEED = 4  # reads a single idle villager must persist (~16s) before alerting
 BACKOFF_MAX = 2  # cooldown doubles per repeat of a still-true alert, up to 4x
 
@@ -141,6 +146,32 @@ class Rules:
         self.streak: dict[str, int] = {}
         self.repeats: dict[str, int] = {}  # times fired while the condition stayed true
         self.idle_now = 0
+        self.stone_held: tuple[float, int] | None = None  # (since, level) while stone sits still
+
+    def _stone_sitting(self, stone: int | None, wood: int | None, t: float, age: int,
+                       floating: bool) -> str | None:
+        if stone is None or floating or age < 2 or self.civ_code in ("mo", "gol"):
+            self.stone_held = None
+            return None
+        if stone < STONE_SITTING_MIN:
+            self.stone_held = None
+            return None
+        if self.stone_held is None or abs(stone - self.stone_held[1]) > STONE_SITTING_JITTER:
+            self.stone_held = (t, stone)  # moved (spent, or still saving up): start over
+            return None
+        if t - self.stone_held[0] < STONE_SITTING_SECS:
+            return None
+        if stone >= TC_STONE:  # enough for a keep/TC: same advice as a big bank
+            what = stone_advice(age, self.civ_code, stone, wood).removeprefix("SPEND STONE: ")
+            if what != "TOWERS":
+                return f"{stone} STONE UNSPENT: BUILD {what}"
+        if age >= 4 and stone >= 375:
+            what = "CANNON EMPLACEMENT"
+        elif age >= 3:
+            what = "SPRINGALD EMPLACEMENT"
+        else:
+            what = "ARROWSLITS ON A TOWER/OUTPOST"
+        return f"{stone} STONE UNSPENT: ADD {what}"
 
     def check(self, s: dict, t: float) -> dict[str, str]:
         """Conditions that are true right now (before streak/cooldown filtering)."""
@@ -165,6 +196,11 @@ class Rules:
             limit = FLOAT_BASE.get(age, 800) + NEXT_AGE_COST.get(age, {}).get(res, 0)
             if t >= QUIET_START and v is not None and v > limit:
                 found[f"float_{res}"] = spend_advice(res, s, age, self.civ_code)
+        if t >= QUIET_START:
+            msg = self._stone_sitting(_int(s.get("stone")), _int(s.get("wood")), t, age,
+                                      "float_stone" in found)
+            if msg:
+                found["stone_sitting"] = msg
 
         # Behind the plan's age-up benchmark (unless a landmark is already going up).
         for target_age, by in sorted(self.plan.get("age_targets", {}).items()):

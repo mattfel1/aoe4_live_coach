@@ -60,6 +60,21 @@ def test_stone_advice():
     assert "TORGUUD" in spend_advice("stone", s, 3, "gol")
 
 
+def test_stone_sitting():
+    from rules import Rules
+    r = Rules({})
+    hit = lambda s, t: [a.text for a in r.update(st(stone=s, age=2), t) if a.key == "stone_sitting"]
+    assert not hit(125, 200) and not hit(125, 240)
+    assert hit(125, 264) == ["125 STONE UNSPENT: ADD ARROWSLITS ON A TOWER/OUTPOST"]
+    r.reset()
+    # still mining towards a keep or TC: the bank keeps moving, no nag
+    assert not any(hit(125 + 40 * i, 200 + 4 * i) for i in range(30))
+    r.reset()
+    assert not hit(100, 200) and not hit(100, 300)  # below 125
+    r.reset(); r.civ_code = "mo"
+    assert not hit(200, 200) and not hit(200, 300)
+
+
 def test_spend_advice():
     # Matt's examples: 2k wood, 20 on wood. 50 on food + 0 food = food is being spent, no farms.
     a = advice(res="wood", wood=2000, food=0, vils_food=50, vils_wood=20, vils_gold=15, age=3)
