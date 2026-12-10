@@ -360,6 +360,16 @@ class Coach:
             self.post("plan", msg)
             self.say(msg)
 
+    def log_tip(self, tip):
+        """Log each tip with the frame it was based on, so its claims can be checked later."""
+        t, jpeg = getattr(self, "tip_req", (None, None))
+        if not self.log or t is None:
+            return
+        name = f"tip_{int(t):05d}.jpg"
+        (self.log_dir / name).write_bytes(jpeg)
+        self.log.write(json.dumps({"event": "tip", "game_time": int(t), "text": tip, "frame": name}) + "\n")
+        self.log.flush()
+
     def check_tip(self, jpeg, t):
         if self.team or not self.args.tip_every or t < TIPS_FROM:
             return
@@ -371,10 +381,12 @@ class Coach:
                 if tip:
                     self.post("tip", tip)
                     self.say(tip)
+                    self.log_tip(tip)
             except Exception as e:
                 print("tip error:", e)
         if self.tip_future is None and t - self.last_tip_t >= self.args.tip_every:
             self.last_tip_t = t
+            self.tip_req = (t, jpeg)
             plan = PLANS[self.plan_key or "feudal"]
             self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, self.my_civ,
                                                self.enemy_civ, self.age, list(self.history), self.context())

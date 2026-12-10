@@ -130,7 +130,9 @@ Recent state, oldest first:
 {chr(10).join(history)}
 
 Give ONE actionable tip for the next minute, max 14 words, imperative voice. Priorities:
-1. If enemy units are visible on screen, name the counter from the player's available units.
+1. If enemy units are clearly visible in the screenshot, name the counter from the player's
+   available units. The FACTS and the opening list what the enemy COULD build, not what is on
+   screen: never name an enemy unit you can't actually see. If unsure, skip to 2.
 2. Otherwise, if the player hasn't seen the enemy army or base recently, tell them to scout
    and what to look for.
 3. Otherwise macro: spending, production buildings, next landmark.
