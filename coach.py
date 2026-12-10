@@ -185,25 +185,12 @@ class Coach:
                     time.sleep(60)
                 path = review.run(PROFILE_ID, gid, dirs, wait=REVIEW_WAIT_SECS)
                 if path:
-                    self.post("tip", "Post-game review ready: opens when you leave the game")
-                    self.open_when_free(path)
+                    self.post("tip", "Post-game review ready: link in the terminal")
             except Exception as e:
                 print("review failed:", e, "(rerun with: python review.py)")
 
         print("Post-game review coming in a minute or two (or run: python review.py)")
         threading.Thread(target=job, daemon=True).start()
-
-    def open_when_free(self, path, give_up=3600):
-        """Open the review in the browser, but never over a game: wait until you're not in one
-        and AoE4 isn't the window in front (e.g. you alt-tabbed out or closed it)."""
-        end = time.time() + give_up
-        while time.time() < end:
-            if not self.in_game and "Age of Empires IV" not in foreground_title():
-                os.startfile(path)
-                self.post("tip", "")
-                return
-            time.sleep(5)
-        print(f"Review not opened (you stayed in AoE4); it's at {path}")
 
     # ---- main loop
     def run(self):
@@ -417,17 +404,6 @@ class Coach:
             plan = PLANS[self.plan_key or "feudal"]
             self.tip_future = self.pool.submit(samba.coaching_tip, jpeg, plan, self.my_civ,
                                                self.enemy_civ, self.age, list(self.history), self.context())
-
-
-def foreground_title() -> str:
-    try:
-        u = ctypes.windll.user32
-        h = u.GetForegroundWindow()
-        buf = ctypes.create_unicode_buffer(256)
-        u.GetWindowTextW(h, buf, 256)
-        return buf.value
-    except Exception:
-        return ""
 
 
 def _dpi_aware():

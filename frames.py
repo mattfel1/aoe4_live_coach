@@ -73,16 +73,22 @@ def prune(dirs: list[Path], keep: set[Path]) -> int:
 
 
 def sweep(days: float = KEEP_DAYS, root: Path = LOGS) -> int:
-    """Delete screenshots older than `days` from every game folder (reviews keep theirs embedded)."""
+    """Delete leftover screenshots older than `days`: every frame of a game that never got a
+    review, and tip frames. A reviewed game's frames were already pruned to the few it shows,
+    and they stay so the review can be regenerated."""
     if not root.exists():
         return 0
     cutoff, n = time.time() - days * 86400, 0
     for d in root.iterdir():
-        if d.is_dir() and GAME_DIR.match(d.name):
-            for f in d.glob("*.jpg"):
-                if f.stat().st_mtime < cutoff:
-                    f.unlink(missing_ok=True)
-                    n += 1
+        if not (d.is_dir() and GAME_DIR.match(d.name)):
+            continue
+        reviewed = any(d.glob("review_*.html"))
+        for f in d.glob("*.jpg"):
+            if reviewed and FRAME.match(f.name):
+                continue
+            if f.stat().st_mtime < cutoff:
+                f.unlink(missing_ok=True)
+                n += 1
     return n
 
 
@@ -131,18 +137,23 @@ def _img(path: Path, t: int) -> str:
 
 
 CSS = """
-body{background:#15171a;color:#e6e6e6;font:16px/1.5 system-ui,Segoe UI,sans-serif;max-width:1500px;margin:24px auto;padding:0 20px}
-h1{font-size:26px;margin-bottom:4px} h2{font-size:20px;margin-top:28px;border-bottom:1px solid #333;padding-bottom:4px}
-.fix{background:#1f2a1f;border-left:4px solid #5c5;padding:8px 14px}
-.again{background:#2a2418;border-left:4px solid #db3;padding:8px 14px}
-.problem{margin:18px 0 26px} .problem p{margin:0 0 8px}
-.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:8px}
-figure{margin:0} figcaption{text-align:center;color:#999;font-size:13px}
-img{width:100%;height:auto;border-radius:4px;cursor:zoom-in;display:block}
-#big{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);align-items:center;justify-content:center;cursor:zoom-out}
-#big img{height:auto;max-width:96vw;max-height:94vh;cursor:zoom-out}
-details{margin-top:30px} summary{cursor:pointer;color:#aaa}
-code{background:#2a2d31;padding:1px 4px;border-radius:3px} .muted{color:#999}
+body{background:#262a31;color:#c9ced6;font:15px/1.65 'Segoe UI',system-ui,sans-serif;max-width:1150px;margin:0 auto;padding:28px 24px 60px}
+h1{color:#e4e7ec;font-size:24px;font-weight:600;margin:0 0 2px} h1+p,h1+p+p{margin:0;color:#9aa1ac}
+h2{color:#dfe3e8;font-size:17px;font-weight:600;margin:30px 0 12px}
+p{margin:6px 0}
+.card{background:#2e333b;border-radius:10px;padding:14px 18px;margin:12px 0}
+.fix{border-left:3px solid #7fa98a} .fix p{margin:4px 0}
+.again{border-left:3px solid #c9a96b}
+.problem p.what{margin:0 0 10px;color:#dfe3e8}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+figure{margin:0} figcaption{text-align:center;color:#8b929d;font-size:12px;margin-top:3px}
+img{width:100%;height:auto;border-radius:6px;cursor:zoom-in;display:block;opacity:.95}
+img:hover{opacity:1}
+#big{display:none;position:fixed;inset:0;background:rgba(20,22,26,.94);align-items:center;justify-content:center;cursor:zoom-out}
+#big img{width:auto;max-width:96vw;max-height:94vh;opacity:1}
+details{margin-top:34px} summary{cursor:pointer;color:#9aa1ac}
+details h1{font-size:18px} details h2{font-size:15px}
+code{background:#353b44;padding:1px 5px;border-radius:4px} .muted{color:#8b929d}
 """
 JS = """
 document.querySelectorAll('.shots img').forEach(i=>i.onclick=()=>{const b=document.getElementById('big');
@@ -157,15 +168,15 @@ def page(title: str, head: str, fixes: str | None, again: list[str],
     P = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>{html.escape(title)}</title>"
          f"<style>{CSS}</style></head><body>", md(head)]
     if fixes:
-        P.append("<h2>Fix next game</h2><div class='fix'>"
+        P.append("<h2>Fix next game</h2><div class='card fix'>"
                  + "".join(f"<p>{_inline(l)}</p>" for l in fixes.splitlines() if l.strip()) + "</div>")
     if again:
-        P.append(f"<p class='again'><b>Keeps happening:</b> {_inline('; '.join(again))}</p>")
+        P.append(f"<div class='card again'><b>Keeps happening:</b> {_inline('; '.join(again))}</div>")
     P.append("<h2>What went wrong</h2>")
     if not problems:
         P.append("<p>Nothing stood out.</p>")
     for text, shots in problems:
-        P.append(f"<div class='problem'><p>{_inline(text)}</p>")
+        P.append(f"<div class='card problem'><p class='what'>{_inline(text)}</p>")
         if shots:
             P.append("<div class='shots'>" + "".join(_img(f, t) for t, f in shots) + "</div>")
         P.append("</div>")

@@ -724,7 +724,7 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
     if idx:
         n = frames.prune(dirs, keep)
         print(f"Kept {len(keep)} screenshots for the review, deleted {n}.")
-    print("\n" + report + f"\n\n(saved to {path}, with screenshots: {page})")
+    print("\n" + report + f"\n\nReview with screenshots (paste into your browser, or ctrl+click):\n{page.resolve().as_uri()}")
     return page
 
 
@@ -736,7 +736,6 @@ def main():
     ap.add_argument("--log", action="append", type=Path, help="coach log folder(s) to use")
     ap.add_argument("--no-ai", action="store_true", help="skip the model's 3 things to fix")
     ap.add_argument("--wait", type=float, default=0, help="seconds to wait for aoe4world's summary")
-    ap.add_argument("--no-open", action="store_true", help="don't open the review in the browser")
     ap.add_argument("--ago", type=int, default=0, help="review the game N games before your last (1 = the one before)")
     ap.add_argument("--rebuild-profile", action="store_true",
                     help="recompute logs/profile.json from all saved game summaries")
@@ -755,10 +754,8 @@ def main():
         g = games[args.ago]
         print(f"Game {args.ago} ago: {g['game_id']} on {g.get('map', '?')}, {g.get('started_at', '')[:16]}")
         gid = g["game_id"]
-    page = run(pid, gid, args.log, args.wait, ai=not args.no_ai)
+    run(pid, gid, args.log, args.wait, ai=not args.no_ai)
     frames.sweep()  # after the review: a game you review late still gets its screenshots
-    if page and not args.no_open:
-        os.startfile(page)
 
 
 if __name__ == "__main__":

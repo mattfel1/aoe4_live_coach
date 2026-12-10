@@ -64,7 +64,7 @@ python coach.py                       # 1v1: opening pick, alerts, tips, post-ga
 python coach.py --team                # team game outside ranked/QM: macro alerts only
 python coach.py --plan fc             # pick the opening yourself (feudal, fc, 2tc)
 python coach.py --debug               # also print every HUD read
-python review.py                      # breakdown of your last ranked/QM game (opens in the browser)
+python review.py                      # breakdown of your last ranked/QM game (prints a link to the page)
 python review.py --ago 2              # ...or the game 2 before that (--game <id> also works)
 python coach.py --image shot.png      # test the HUD read on a screenshot (writes hud_debug.jpg)
 ```
@@ -75,7 +75,7 @@ Options: `--interval 4` (seconds between screenshots), `--tip-every 90` (0 turns
 
 Each game's HUD reads are logged to `logs/<timestamp>/states.jsonl` for post-game review.
 
-**Screenshots in the review.** The coach saves a 720p screenshot with every read (about 100 MB for a 25-minute game). The review (`review_<game>.html`, opens in your browser once you've left the game) shows the frames around each problem, like the worst fight or the peak of banked resources. After that it keeps only those frames (a few MB) and deletes the rest. Leftover screenshots, such as from games that never got a review, are deleted after 3 days (`COACH_FRAME_DAYS` in `.env` to change). The HTML has the pictures built in, so old reviews keep theirs. `--no-frames` turns screenshots off.
+**Screenshots in the review.** The coach saves a 720p screenshot with every read (about 100 MB for a 25-minute game). The review (`review_<game>.html`; the terminal prints a link to paste into your browser) shows the frames around each problem, like the worst fight or the peak of banked resources. After that it keeps only those frames (a few MB) and deletes the rest. A reviewed game keeps those few. Leftovers, like games that never got a review, are deleted after 3 days (`COACH_FRAME_DAYS` in `.env` to change). The HTML has the pictures built in, so old reviews keep theirs. `--no-frames` turns screenshots off.
 
 ## Known limits
 

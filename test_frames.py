@@ -47,8 +47,18 @@ def test_prune_and_sweep():
         for f in d.glob("*.jpg"):
             os.utime(f, (old, old))
         (d / "00048.jpg").write_bytes(b"new")
-        assert frames.sweep(3, root) == 3
+        assert frames.sweep(3, root) == 3  # never reviewed: all old frames go
         assert [p.name for p in d.glob("*.jpg")] == ["00048.jpg"]
+        # A reviewed game keeps its (already pruned) frames, however old; tip frames still go
+        r = root / "20261201-090000"
+        r.mkdir()
+        _game(r, [40, 44])
+        (r / "tip_00050.jpg").write_bytes(b"x")
+        (r / "review_1.html").write_text("x")
+        for f in r.glob("*.jpg"):
+            os.utime(f, (old, old))
+        assert frames.sweep(3, root) == 1
+        assert sorted(p.name for p in r.glob("*.jpg")) == ["00040.jpg", "00044.jpg"]
 
 
 def test_page():
