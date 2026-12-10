@@ -3,10 +3,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-# No villager-production alert: the HUD only counts villagers that are gathering or idle
-# (garrisoned, building, walking and brand-new ones vanish), so it can't tell whether the TC
-# is producing. Checked against aoe4world's villager timestamps on 2026-12-06: Matt produced
-# nonstop all game and every QUEUE VILLAGERS alert would have been false.
+# Villager production is judged from the global production queue (a villager icon there means
+# a TC is training one), NOT from the villager count: the HUD only counts villagers that are
+# gathering or idle, so a count-based alert was always false (checked 2026-12-06).
+NO_VIL_NEED = 3  # reads (~12s) with no villager icon in the queue before alerting
 
 # Approximate standard age-up costs (a few civs differ). Saving up for the next
 # age shouldn't count as floating.
@@ -20,10 +20,10 @@ FLOAT_BASE = {1: 300, 2: 500, 3: 800, 4: 1200}
 
 # How many consecutive reads a condition must hold before it fires
 # (filters out one-off misreads from the vision model).
-NEED = {"house": 1, "idle": 2, "age": 1, "stone_sitting": 1}  # float_* default 2
+NEED = {"house": 1, "idle": 2, "age": 1, "stone_sitting": 1, "vils": NO_VIL_NEED}  # float_* default 2
 COOLDOWN = {"age": 45, "house": 40, "stone_sitting": 60}  # others use Rules.cooldown
 QUIET_START = 90  # no house/float nags in the scripted opening (game starts at 7/10 pop)
-PRIORITY = ["house", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone",
+PRIORITY = ["house", "vils", "idle", "age", "float_wood", "float_food", "float_gold", "float_stone",
             "stone_sitting"]
 # A small stone bank that doesn't move for a minute was probably forgotten (or the stone
 # villagers got pulled). Emplacement costs from data.aoe4world.com (2026-12-09): arrowslits
@@ -183,6 +183,14 @@ class Rules:
         if (t >= QUIET_START and pop is not None and cap is not None
                 and cap < 200 and cap - pop <= 3):
             found["house"] = "BUILD HOUSE"
+
+        # No villager in the production queue (only when the model actually answered, pop isn't
+        # maxed or housed, and the plan's villager target isn't reached yet).
+        vils = _int(s.get("villagers"))
+        if (s.get("vil_queued") is False and t >= 20
+                and not (pop is not None and cap is not None and pop >= cap)
+                and not (vils is not None and vils >= self.plan.get("vil_target", 999))):
+            found["vils"] = "QUEUE VILLAGERS"
 
         # Idle villagers.
         idle = _int(s.get("idle_villagers")) or 0

@@ -60,6 +60,22 @@ def test_stone_advice():
     assert "TORGUUD" in spend_advice("stone", s, 3, "gol")
 
 
+def test_queue_villagers():
+    from rules import Rules
+    r = Rules({"vil_target": 100})
+    fire = lambda t, **kw: [a.text for a in r.update(st(**kw), t) if a.key == "vils"]
+    assert not fire(100, vil_queued=False) and not fire(104, vil_queued=False)
+    assert fire(108, vil_queued=False) == ["QUEUE VILLAGERS"]
+    r.reset()
+    assert not any(fire(100 + 4 * i, vil_queued=True) for i in range(5))
+    r.reset()
+    assert not any(fire(100 + 4 * i, vil_queued=None) for i in range(5))  # model didn't say
+    r.reset()
+    assert not any(fire(100 + 4 * i, vil_queued=False, pop=10, pop_cap=10) for i in range(5))  # housed
+    r.reset()
+    assert not any(fire(100 + 4 * i, vil_queued=False, villagers=100) for i in range(5))  # at target
+
+
 def test_stone_sitting():
     from rules import Rules
     r = Rules({})

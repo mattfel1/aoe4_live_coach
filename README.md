@@ -22,6 +22,7 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
 
 **Alerts** (instant, local, `rules.py`; house and spend alerts stay quiet for the first 1:30):
 - **BUILD HOUSE**: within 3 of pop cap
+- **QUEUE VILLAGERS**: no villager icon in the global production queue (left of the screen, above the age panel) for ~12s. Needs the global production queue visible in AoE4's settings. It's matched locally, pixel by pixel: in the first ~40s of each game it saves your civ's villager icon to `logs/vil_icons/`, and it only alerts after it has seen that icon once in the game. If it ever learned the wrong icon, delete that file.
 - **IDLE VILLAGER**
 - **SPEND X**: floating resources beyond what the next age-up needs
 - **AGE UP**: behind your plan's age-up benchmark
@@ -79,4 +80,4 @@ Each game's HUD reads are logged to `logs/<timestamp>/states.jsonl` for post-gam
 - Every alert depends on the model reading the HUD correctly, so run `--image` on a few screenshots first. If the model misreads things, try `COACH_VISION_MODEL=MiniMax-M3.1-Flash`.
 - No villager-production alert: the HUD only counts gathering and idle villagers (garrisoned, building and walking ones vanish), so it can't tell whether your TC is producing.
 - AGE UP keeps nagging (on a 45s cooldown) while your landmark is under construction.
-- `python test_rules.py` runs offline tests of the alert logic (also `test_knowledge.py`, `test_profile.py`, `test_buildorder.py`).
+- `python test_rules.py` runs offline tests of the alert logic (also `test_knowledge.py`, `test_profile.py`, `test_buildorder.py`, `test_vilqueue.py`).

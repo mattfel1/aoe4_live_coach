@@ -23,6 +23,7 @@ import knowledge
 import player_profile
 import review
 import samba
+import vilqueue
 from plans import PLANS
 from rules import Rules, fmt, parse_clock
 
@@ -68,10 +69,13 @@ class Coach:
         self.custom_build = build  # chosen with --build; otherwise the opening's community build
         self.pool = ThreadPoolExecutor(2)
         self.api_pool = ThreadPoolExecutor(1)
+        self.vq_pool = ThreadPoolExecutor(1)  # villager-queue matching (local CPU)
+        self.vq = vilqueue.VilQueue()
         self.done_games: set = set()  # aoe4world game ids already coached (API can lag the end)
         self.reset()
 
     def reset(self):
+        self.vq.reset()
         try:  # recurring weaknesses from past reviews (logs/profile.json)
             prof = player_profile.load()
             self.notes = player_profile.coach_notes(prof)
@@ -190,10 +194,14 @@ class Coach:
             time.sleep(max(0.0, self.args.interval - (time.time() - t0)))
 
     def step(self):
-        comp, jpeg = capture.encode(capture.grab(self.args.monitor))
+        img = capture.grab(self.args.monitor)
+        comp, jpeg = capture.encode(img)
+        vq_score = self.vq_pool.submit(self.vq.score, img)  # local, runs while the API call waits
         s = samba.read_state(comp)
         if not s:
             return
+        t_now = parse_clock(s.get("game_time"))
+        s["vil_queued"] = self.vq.check(img, t_now, self.my_civ, vq_score.result()) if s.get("in_game") else None
         if self.args.debug:
             print(json.dumps(s))
 
@@ -417,8 +425,12 @@ def main():
             sys.exit(f"Couldn't load build {args.build!r}: {e}")
 
     if args.image:
-        comp, jpeg = capture.encode(capture.load(args.image))
+        img = capture.load(args.image)
+        comp, jpeg = capture.encode(img)
         Path("hud_debug.jpg").write_bytes(comp)  # what the model sees (gitignored)
+        sc = vilqueue.VilQueue().score(img)
+        print(f"Villager icon in production queue: {'yes' if sc < vilqueue.THRESHOLD else 'no'} "
+              f"(match {sc:.1f}, under {vilqueue.THRESHOLD} = yes)")
         t0 = time.time()
         s = samba.read_state(comp)
         print(f"HUD read ({time.time() - t0:.1f}s):", json.dumps(s, indent=2))
