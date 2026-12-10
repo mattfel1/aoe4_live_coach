@@ -144,7 +144,7 @@ p{margin:6px 0}
 .card{background:#2e333b;border-radius:10px;padding:14px 18px;margin:12px 0}
 .fix{border-left:3px solid #7fa98a} .fix p{margin:4px 0}
 .again{border-left:3px solid #c9a96b}
-.problem p.what{margin:0 0 10px;color:#dfe3e8}
+.problem p.what{margin:0 0 6px;color:#dfe3e8} .problem p.what:last-child{margin:0}
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 figure{margin:0} figcaption{text-align:center;color:#8b929d;font-size:12px;margin-top:3px}
 img{width:100%;height:auto;border-radius:6px;cursor:zoom-in;display:block;opacity:.95}
@@ -152,6 +152,8 @@ img:hover{opacity:1}
 #big{display:none;position:fixed;inset:0;background:rgba(20,22,26,.94);align-items:center;justify-content:center;cursor:zoom-out}
 #big img{width:auto;max-width:96vw;max-height:94vh;opacity:1}
 details{margin-top:34px} summary{cursor:pointer;color:#9aa1ac}
+details.ev{margin:0} details.ev summary{font-size:13px;color:#8fa6c4;user-select:none}
+details.ev summary:hover{color:#b3c6de} details.ev[open] summary{margin-bottom:10px}
 details h1{font-size:18px} details h2{font-size:15px}
 code{background:#353b44;padding:1px 5px;border-radius:4px} .muted{color:#8b929d}
 """
@@ -178,7 +180,9 @@ def page(title: str, head: str, fixes: str | None, again: list[str],
     for text, shots in problems:
         P.append(f"<div class='card problem'><p class='what'>{_inline(text)}</p>")
         if shots:
-            P.append("<div class='shots'>" + "".join(_img(f, t) for t, f in shots) + "</div>")
+            P.append(f"<details class='ev'><summary>Click for evidence ({len(shots)} screenshot"
+                     f"{'s' if len(shots) > 1 else ''})</summary><div class='shots'>"
+                     + "".join(_img(f, t) for t, f in shots) + "</div></details>")
         P.append("</div>")
     if ok:
         P.append(f"<p class='muted'>Fine this game: {_inline(', '.join(ok))}.</p>")
