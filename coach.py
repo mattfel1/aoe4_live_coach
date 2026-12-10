@@ -19,6 +19,7 @@ from pathlib import Path
 import aoe4world
 import buildorder
 import capture
+import frames
 import knowledge
 import player_profile
 import review
@@ -72,6 +73,13 @@ class Coach:
         self.vq_pool = ThreadPoolExecutor(1)  # villager-queue matching (local CPU)
         self.vq = vilqueue.VilQueue()
         self.done_games: set = set()  # aoe4world game ids already coached (API can lag the end)
+        self.frames_on = not getattr(args, "no_frames", False)  # screenshots for the review, pruned after it
+        try:
+            n = frames.sweep()
+            if n:
+                print(f"Deleted {n} screenshots older than {frames.KEEP_DAYS:g} days.")
+        except Exception as e:
+            print("screenshot cleanup:", e)
         self.reset()
 
     def reset(self):
@@ -91,6 +99,7 @@ class Coach:
         self.last_game_seen = 0.0
         self.start_wall = None
         self.last_t = 0.0
+        self.last_read_wall = None
         self.last_tip_t = 0.0
         self.history: list[str] = []
         self.log = None
@@ -176,12 +185,25 @@ class Coach:
                     time.sleep(60)
                 path = review.run(PROFILE_ID, gid, dirs, wait=REVIEW_WAIT_SECS)
                 if path:
-                    self.post("tip", "Post-game review is in the terminal")
+                    self.post("tip", "Post-game review ready: opens when you leave the game")
+                    self.open_when_free(path)
             except Exception as e:
                 print("review failed:", e, "(rerun with: python review.py)")
 
         print("Post-game review coming in a minute or two (or run: python review.py)")
         threading.Thread(target=job, daemon=True).start()
+
+    def open_when_free(self, path, give_up=3600):
+        """Open the review in the browser, but never over a game: wait until you're not in one
+        and AoE4 isn't the window in front (e.g. you alt-tabbed out or closed it)."""
+        end = time.time() + give_up
+        while time.time() < end:
+            if not self.in_game and "Age of Empires IV" not in foreground_title():
+                os.startfile(path)
+                self.post("tip", "")
+                return
+            time.sleep(5)
+        print(f"Review not opened (you stayed in AoE4); it's at {path}")
 
     # ---- main loop
     def run(self):
@@ -199,6 +221,10 @@ class Coach:
         vq_score = self.vq_pool.submit(self.vq.score, img)  # local, runs while the API call waits
         s = samba.read_state(comp)
         if not s:
+            # Failed read (slow API): still keep the screenshot for the review, timed from the last good read
+            if self.in_game and self.frames_on and self.last_read_wall:
+                t_est = self.last_t + time.time() - self.last_read_wall
+                self.vq_pool.submit(frames.save, img, t_est, self.log_dir)
             return
         t_now = parse_clock(s.get("game_time"))
         s["vil_queued"] = self.vq.check(img, t_now, self.my_civ, vq_score.result()) if s.get("in_game") else None
@@ -230,14 +256,15 @@ class Coach:
             self.end_game()
             self.start_game()
         self.last_t = t
+        self.last_read_wall = time.time()
         s["t"] = t
         if isinstance(s.get("age"), int):
             self.age = s["age"]
 
         self.log.write(json.dumps(s) + "\n")
         self.log.flush()
-        if self.args.save_frames:
-            (self.log_dir / f"{int(t):05d}.jpg").write_bytes(jpeg)
+        if self.frames_on:
+            self.vq_pool.submit(frames.save, img, t, self.log_dir)
 
         self.history.append(
             f"{fmt(t)} age{s.get('age')} vils{s.get('villagers')} pop{s.get('pop')}/{s.get('pop_cap')} "
@@ -392,6 +419,17 @@ class Coach:
                                                self.enemy_civ, self.age, list(self.history), self.context())
 
 
+def foreground_title() -> str:
+    try:
+        u = ctypes.windll.user32
+        h = u.GetForegroundWindow()
+        buf = ctypes.create_unicode_buffer(256)
+        u.GetWindowTextW(h, buf, 256)
+        return buf.value
+    except Exception:
+        return ""
+
+
 def _dpi_aware():
     """With Windows display scaling (125%/150%), make capture and overlay use real pixels."""
     if sys.platform == "win32":
@@ -420,7 +458,9 @@ def main():
     ap.add_argument("--monitor", type=int, default=1)
     ap.add_argument("--voice", action="store_true", help="also speak alerts and tips")
     ap.add_argument("--no-overlay", action="store_true", help="console only")
-    ap.add_argument("--save-frames", action="store_true", help="save every screenshot to logs/")
+    ap.add_argument("--no-frames", action="store_true",
+                    help="don't save screenshots for the review (normally saved, then pruned after the review)")
+    ap.add_argument("--save-frames", action="store_true", help=argparse.SUPPRESS)  # old flag, now the default
     ap.add_argument("--debug", action="store_true", help="print every HUD read")
     ap.add_argument("--no-review", action="store_true", help="no automatic post-game review")
     ap.add_argument("--build", help="walk this aoe4guides build order step by step (its URL or id)")

@@ -19,6 +19,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import frames
 import knowledge
 import player_profile
 import samba  # also loads .env
@@ -28,6 +29,14 @@ LOGS = Path(__file__).resolve().parent / "logs"
 API = "https://aoe4world.com/api/v0/players/{pid}/games/last"
 SUMMARY = "https://aoe4world.com/players/{pid}/games/{gid}/summary"
 EXCLUDE = re.compile(r"villager|scout|trader|fishing|caravan|ship|boat|dhow|junk|galley|hulk|canoe")
+
+
+class Problem(str):
+    """A problem line, plus when it happened (start, end or None) for the review's screenshots."""
+    def __new__(cls, text: str, t0: float | None = None, t1: float | None = None):
+        p = super().__new__(cls, text)
+        p.at = None if t0 is None else (t0, t1)
+        return p
 
 
 def _get(url: str):
@@ -265,6 +274,7 @@ def nearest(reads: list[dict], t: float, within: float = 10) -> dict | None:
 
 # ---------------------------------------------------------------- report
 GAME = "https://aoe4world.com/api/v0/players/{pid}/games/{gid}"
+GAMES = "https://aoe4world.com/api/v0/players/{pid}/games?limit={n}"
 
 
 def win_chance(pid: str, gid, result: str | None) -> str | None:
@@ -322,8 +332,9 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
         if a:
             L.append(age_trade_line(label, a))
             if a["behind_at"] is not None:
-                bad.append(f"Late {label} ({mine} vs their {theirs}) cost you: at {fmt(a['behind_at'])} your army "
-                           f"was {a['you']} vs their {a['them']}. That should have gone into aging up.")
+                bad.append(Problem(f"Late {label} ({mine} vs their {theirs}) cost you: at {fmt(a['behind_at'])} your army "
+                                   f"was {a['you']} vs their {a['them']}. That should have gone into aging up.",
+                                   a["behind_at"]))
 
     # Villagers
     vil = [b for b in me["build_order"] if b.get("type") == "Unit" and "villager" in b.get("icon", "")]
@@ -337,8 +348,9 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
     else:
         L.append("- No production gaps over 40s.")
     if sum(g for g, _ in gaps) > 120:
-        bad.append(f"Villager production stopped for {int(sum(g for g, _ in gaps))}s in total: "
-                   + ", ".join(f"{int(g)}s at {fmt(a)}" for g, a in gaps[:3]))
+        bad.append(Problem(f"Villager production stopped for {int(sum(g for g, _ in gaps))}s in total: "
+                           + ", ".join(f"{int(g)}s at {fmt(a)}" for g, a in gaps[:3]),
+                           gaps[0][1], gaps[0][1] + gaps[0][0]))
     else:
         ok.append("villager production")
     # Villager raiding, both ways: losing 11 means little if you killed 20.
@@ -360,8 +372,11 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
              + (f" You were ahead by up to {best[0]} (at {fmt(best[1])})" if best[0] > 0 else "")
              + (f", behind from {fmt(flip)}." if flip else ("." if best[0] > 0 else "")))
     if lost >= 10 and lost > killed:
-        bad.append(f"Lost {lost} villagers and killed {killed}"
-                   + (f"; you were ahead until {fmt(flip)}" if flip else "") + ".")
+        # Show the worst burst of villager deaths (most within 30s)
+        burst = max(mine_d, key=lambda t: sum(t <= u <= t + 30 for u in mine_d)) if mine_d else None
+        bad.append(Problem(f"Lost {lost} villagers and killed {killed}"
+                           + (f"; you were ahead until {fmt(flip)}" if flip else "") + ".",
+                           burst, None if burst is None else burst + 30))
     elif killed >= 5 and killed >= lost:
         ok.append(f"villager raiding ({killed} killed, {lost} lost)")
 
@@ -391,7 +406,7 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
             i = ts.index(pt)
             line += f". Fix: {stone_advice(age_at(pt, my_ages), code, int(res['stone'][i]), int(res['wood'][i]))}"
         L.append(line)
-        bad.append(line[2:])
+        bad.append(Problem(line[2:], pt))
     if not any_float:
         L.append("- Nothing banked for more than a minute.")
         ok.append("spending")
@@ -411,8 +426,8 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
         L.append(f"- 2+ idle for about {int(idle_s // 60)}m{int(idle_s % 60):02d}s total; "
                  f"peak {peak[0]} at {fmt(peak[1])}.")
         if idle_s > 120:
-            bad.append(f"2+ idle villagers for {int(idle_s // 60)}m{int(idle_s % 60):02d}s; "
-                       f"peak {peak[0]} at {fmt(peak[1])}.")
+            bad.append(Problem(f"2+ idle villagers for {int(idle_s // 60)}m{int(idle_s % 60):02d}s; "
+                               f"peak {peak[0]} at {fmt(peak[1])}.", peak[1]))
         else:
             ok.append("idle villagers")
 
@@ -478,8 +493,8 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
                 since = f" from {fmt(tw['docks'][0])}" if tw["docks"] else ""
                 yours = (f"your first warship came at {fmt(mw['war'][0])}" if mw["war"]
                          else "you never built a warship")
-                bad.append(f"They boomed on water ({len(tw['docks'])} docks{since}, {len(tw['fish'])} fishing "
-                           f"boats, the 8th at {fmt(tw['fish'][7])}) and {yours}.")
+                bad.append(Problem(f"They boomed on water ({len(tw['docks'])} docks{since}, {len(tw['fish'])} fishing "
+                                   f"boats, the 8th at {fmt(tw['fish'][7])}) and {yours}.", tw["fish"][7]))
 
     # Fights, from when units died (both sides), valued at unit cost
     fs = fights(me, foes)
@@ -495,8 +510,8 @@ def build(summary: dict, pid: str, reads: list[dict]) -> tuple[str, list[str], l
                      f"they lost {_losses(f['them'])}")
         worst = max(fs, key=lambda f: f["me"]["value"] - f["them"]["value"])
         if worst["me"]["value"] > 1.3 * worst["them"]["value"] and worst["me"]["value"] >= 800:
-            bad.append(f"Worst fight {fmt(worst['start'])}-{fmt(worst['end'])}: you lost {_losses(worst['me'])}; "
-                       f"they lost {_losses(worst['them'])}.")
+            bad.append(Problem(f"Worst fight {fmt(worst['start'])}-{fmt(worst['end'])}: you lost {_losses(worst['me'])}; "
+                               f"they lost {_losses(worst['them'])}.", worst["start"], worst["end"]))
         elif lost <= killed:
             ok.append("fights")
     else:
@@ -693,8 +708,24 @@ def run(pid: str, gid: int | None = None, log_dirs: list[Path] | None = None,
     report = "\n\n".join(S)
     path = out_dir / f"review_{gid}.md"
     path.write_text(report + "\n", encoding="utf-8")
-    print("\n" + report + f"\n\n(saved to {path})")
-    return path
+
+    # The same review as a web page, with screenshots of each problem's moment embedded.
+    # Then keep only those frames and delete the rest of the game's screenshots.
+    idx = frames.index(dirs)
+    problems, keep = [], set()
+    for b in bad:
+        at = getattr(b, "at", None)
+        shots = frames.pick(idx, *at) if at and idx else []
+        keep |= {f for _, f in shots}
+        problems.append((str(b), shots))
+    page = out_dir / f"review_{gid}.html"
+    page.write_text(frames.page(head.splitlines()[0].lstrip("# "), head, fixes, again, problems, ok, full),
+                    encoding="utf-8")
+    if idx:
+        n = frames.prune(dirs, keep)
+        print(f"Kept {len(keep)} screenshots for the review, deleted {n}.")
+    print("\n" + report + f"\n\n(saved to {path}, with screenshots: {page})")
+    return page
 
 
 def main():
@@ -705,6 +736,8 @@ def main():
     ap.add_argument("--log", action="append", type=Path, help="coach log folder(s) to use")
     ap.add_argument("--no-ai", action="store_true", help="skip the model's 3 things to fix")
     ap.add_argument("--wait", type=float, default=0, help="seconds to wait for aoe4world's summary")
+    ap.add_argument("--no-open", action="store_true", help="don't open the review in the browser")
+    ap.add_argument("--ago", type=int, default=0, help="review the game N games before your last (1 = the one before)")
     ap.add_argument("--rebuild-profile", action="store_true",
                     help="recompute logs/profile.json from all saved game summaries")
     args = ap.parse_args()
@@ -714,7 +747,18 @@ def main():
     if args.rebuild_profile:
         rebuild_profile(pid)
         return
-    run(pid, args.game, args.log, args.wait, ai=not args.no_ai)
+    gid = args.game
+    if gid is None and args.ago:
+        games = _get(GAMES.format(pid=pid, n=args.ago + 1)).get("games", [])
+        if len(games) <= args.ago:
+            raise SystemExit(f"aoe4world only lists {len(games)} recent games.")
+        g = games[args.ago]
+        print(f"Game {args.ago} ago: {g['game_id']} on {g.get('map', '?')}, {g.get('started_at', '')[:16]}")
+        gid = g["game_id"]
+    page = run(pid, gid, args.log, args.wait, ai=not args.no_ai)
+    frames.sweep()  # after the review: a game you review late still gets its screenshots
+    if page and not args.no_open:
+        os.startfile(page)
 
 
 if __name__ == "__main__":
