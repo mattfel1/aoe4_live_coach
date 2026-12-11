@@ -10,6 +10,8 @@ import tkinter as tk
 
 TRANS = "#010101"  # this color becomes fully transparent
 RED, WHITE, YELLOW, CYAN = "#ff3b30", "#ffffff", "#ffd60a", "#64d2ff"
+GREY, GREEN, AMBER = "#8e8e93", "#30d158", "#ff9f0a"
+STATUS = {"ok": GREEN, "slow": AMBER, "idle": GREY}
 BUILD_SECS = 12  # a build order step shows this long, then hides until the next step
 
 
@@ -40,8 +42,14 @@ class Overlay:
         self.build = self._text(self.BUILD_Y, ("Segoe UI", 15, "bold"), CYAN, anchor="n")
         self._alert_gen = 0
         self._tip_gen = 0
+        # Status dot, top centre: green = reading your game, amber = reads failing (API slow),
+        # grey = running but not in a game. It blinks on each successful read.
+        r, x = 6, self.W // 2
+        self.dot = self.c.create_oval(x - r, 2, x + r, 2 + 2 * r, fill=GREY, outline="#000000", width=2)
+        self._status = "idle"
 
         self.root.after(100, self._win_setup)
+        self.root.after(500, lambda: self.show_tip("Coach running", 5))
         self.root.after(50, self._poll)
 
     def _text(self, y, font, color, anchor="center"):
@@ -102,6 +110,14 @@ class Overlay:
         if text:
             self.root.after(secs * 1000, lambda: gen == self._build_gen and self._set(self.build, ""))
 
+    def show_status(self, status):
+        color = STATUS.get(status, GREY)
+        self.c.itemconfigure(self.dot, fill=color)
+        if status == "ok":  # heartbeat: brief white blink on each good read
+            self.c.itemconfigure(self.dot, fill=WHITE)
+            self.root.after(250, lambda: self.c.itemconfigure(self.dot, fill=STATUS.get(self._status, GREY)))
+        self._status = status
+
     def _poll(self):
         try:
             while True:
@@ -114,6 +130,8 @@ class Overlay:
                     self.show_tip(text, secs=60)
                 elif kind == "build":  # new build order step: shown for BUILD_SECS
                     self.show_build(text)
+                elif kind == "status":  # ok / slow / idle
+                    self.show_status(text)
         except queue.Empty:
             pass
         self.root.after(50, self._poll)

@@ -200,6 +200,7 @@ class Coach:
                 self.step()
             except Exception as e:  # network hiccup, 429, bad JSON: just keep going
                 print("step error:", e)
+                self.ui.put(("status", "slow"))
             time.sleep(max(0.0, self.args.interval - (time.time() - t0)))
 
     def step(self):
@@ -207,6 +208,7 @@ class Coach:
         comp, jpeg = capture.encode(img)
         vq_score = self.vq_pool.submit(self.vq.score, img)  # local, runs while the API call waits
         s = samba.read_state(comp)
+        self.ui.put(("status", "slow" if not s else "ok" if s.get("in_game") else "idle"))
         if not s:
             # Failed read (slow API): still keep the screenshot for the review, timed from the last good read
             if self.in_game and self.frames_on and self.last_read_wall:

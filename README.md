@@ -53,7 +53,7 @@ screenshot every N s ──> SambaNova vision model ──> HUD as JSON ──> 
    - `SAMBANOVA_API_KEY=` your key. Never commit or share this file.
    - `COACH_PLAYER=` your in-game name (without emoji), so the model knows which player is you.
    - `COACH_PROFILE_ID=` the number in your aoe4world profile URL (`aoe4world.com/players/<number>-YourName`). Use your own, not someone else's. It gives exact civs, detects team games, and powers the post-game review. Only ranked/quick match games show up there.
-4. **Set AoE4 to borderless fullscreen** (Settings > Graphics > Display Mode). Exclusive fullscreen hides the overlay.
+4. **Set AoE4 to borderless fullscreen** (Settings > Graphics > Display Mode). Exclusive fullscreen hides the overlay. A small dot at the top of the overlay shows the coach is alive: green = reading your game (blinks on each read), amber = reads failing (SambaNova slow), grey = running, not in a game.
 
 ## Run
 
