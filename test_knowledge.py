@@ -65,6 +65,13 @@ if __name__ == "__main__":
             print("ok", name)
 
 
+def test_every_civ_has_a_name():
+    """A data code with no name means its games get no counters, unit names or fight values."""
+    missing = [c for c in k._CIVS if c not in k.CIV_NAMES]
+    assert not missing, missing
+    assert k.civ_code("vikings") == "vik"
+
+
 def test_ribauldequin():
     en, ru = {u["id"]: u for u in k.units("English")}, {u["id"]: u for u in k.units("Rus")}
     assert k.beats(en["ribauldequin"], ru["man-at-arms"])  # shreds infantry

@@ -37,6 +37,7 @@ CIV_NAMES = {
     "sco": ["scots", "scottish", "scot"],
     "sen": ["sengoku", "sengoku daimyo"],
     "tug": ["tughlaq", "tughlaq dynasty"],
+    "vik": ["vikings", "viking"],
     "zx": ["zhu xi", "zhu xis legacy", "zhu xi s legacy"],
 }
 AGES = {1: "Dark (I)", 2: "Feudal (II)", 3: "Castle (III)", 4: "Imperial (IV)"}
